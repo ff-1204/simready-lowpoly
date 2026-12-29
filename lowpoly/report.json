@@ -18,6 +18,2031 @@
   "depthMatch": 0.985
  },
  {
+  "name": "appliance_dishwasher_a01",
+  "group": "kitchen",
+  "sourceTriangles": 1457439,
+  "triangles": 1702,
+  "sourceBytes": 8968012,
+  "bytes": 23068,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "appliance_extractor_a01",
+  "group": "kitchen",
+  "sourceTriangles": 9875,
+  "triangles": 275,
+  "sourceBytes": 1208708,
+  "bytes": 5312,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "appliance_refrigerator_a01",
+  "group": "kitchen",
+  "sourceTriangles": 218693,
+  "triangles": 1560,
+  "sourceBytes": 2496260,
+  "bytes": 25496,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "appliance_toaster_a01",
+  "group": "kitchen",
+  "sourceTriangles": 38594,
+  "triangles": 2409,
+  "sourceBytes": 541668,
+  "bytes": 37680,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "dishware_bowl_a01",
+  "group": "kitchen",
+  "sourceTriangles": 11008,
+  "triangles": 1000,
+  "sourceBytes": 147952,
+  "bytes": 13204,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "dishware_cup_paper_a01",
+  "group": "kitchen",
+  "sourceTriangles": 4224,
+  "triangles": 500,
+  "sourceBytes": 116560,
+  "bytes": 7952,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "dishware_cup_paper_stacked_a01",
+  "group": "kitchen",
+  "sourceTriangles": 41542,
+  "triangles": 2926,
+  "sourceBytes": 354228,
+  "bytes": 37252,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "dishware_cup_tea_a01",
+  "group": "kitchen",
+  "sourceTriangles": 6760,
+  "triangles": 1000,
+  "sourceBytes": 89600,
+  "bytes": 13096,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "dishware_glass_8oz_a01",
+  "group": "kitchen",
+  "sourceTriangles": 11520,
+  "triangles": 1000,
+  "sourceBytes": 53004,
+  "bytes": 13732,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "dishware_glass_tumbler_a01",
+  "group": "kitchen",
+  "sourceTriangles": 11840,
+  "triangles": 999,
+  "sourceBytes": 54392,
+  "bytes": 13600,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "dishware_glass_wineFlute_a01",
+  "group": "kitchen",
+  "sourceTriangles": 22080,
+  "triangles": 1000,
+  "sourceBytes": 83916,
+  "bytes": 13536,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "dishware_glass_wine_a01",
+  "group": "kitchen",
+  "sourceTriangles": 10368,
+  "triangles": 999,
+  "sourceBytes": 39056,
+  "bytes": 13624,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "dishware_mug_a01",
+  "group": "kitchen",
+  "sourceTriangles": 11876,
+  "triangles": 1000,
+  "sourceBytes": 131808,
+  "bytes": 13120,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "dishware_mug_coffee_a01",
+  "group": "kitchen",
+  "sourceTriangles": 11764,
+  "triangles": 499,
+  "sourceBytes": 125580,
+  "bytes": 7668,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "dishware_mug_coffee_b01",
+  "group": "kitchen",
+  "sourceTriangles": 14544,
+  "triangles": 893,
+  "sourceBytes": 165956,
+  "bytes": 12456,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "dishware_plastic_bigPlate_a01",
+  "group": "kitchen",
+  "sourceTriangles": 19224,
+  "triangles": 300,
+  "sourceBytes": 111432,
+  "bytes": 4696,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "dishware_plastic_cup_a01",
+  "group": "kitchen",
+  "sourceTriangles": 10078,
+  "triangles": 499,
+  "sourceBytes": 67340,
+  "bytes": 7096,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "dishware_plastic_fork_a01",
+  "group": "kitchen",
+  "sourceTriangles": 28126,
+  "triangles": 299,
+  "sourceBytes": 150060,
+  "bytes": 4712,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "dishware_plastic_smallPlate_a01",
+  "group": "kitchen",
+  "sourceTriangles": 18160,
+  "triangles": 1000,
+  "sourceBytes": 109568,
+  "bytes": 13104,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "dishware_plastic_spoon_a01",
+  "group": "kitchen",
+  "sourceTriangles": 10496,
+  "triangles": 300,
+  "sourceBytes": 65688,
+  "bytes": 4736,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "dishware_plastic_tray_a01",
+  "group": "kitchen",
+  "sourceTriangles": 29332,
+  "triangles": 500,
+  "sourceBytes": 176304,
+  "bytes": 7292,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "dishware_thermos_a01",
+  "group": "kitchen",
+  "sourceTriangles": 72208,
+  "triangles": 2623,
+  "sourceBytes": 886700,
+  "bytes": 39116,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "fixture_cabinet_a01",
+  "group": "kitchen",
+  "sourceTriangles": 483074,
+  "triangles": 167,
+  "sourceBytes": 3326372,
+  "bytes": 3664,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "fixture_cabinet_b01",
+  "group": "kitchen",
+  "sourceTriangles": 73852,
+  "triangles": 289,
+  "sourceBytes": 864424,
+  "bytes": 5556,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "fixture_cabinet_d01",
+  "group": "kitchen",
+  "sourceTriangles": 217608,
+  "triangles": 372,
+  "sourceBytes": 1828668,
+  "bytes": 6752,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "fixture_counter_a01",
+  "group": "kitchen",
+  "sourceTriangles": 620940,
+  "triangles": 597,
+  "sourceBytes": 4529840,
+  "bytes": 8972,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "fixture_island_a01",
+  "group": "kitchen",
+  "sourceTriangles": 56836,
+  "triangles": 430,
+  "sourceBytes": 566148,
+  "bytes": 7712,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_bowl_b01",
+  "group": "kitchen",
+  "sourceTriangles": 5360,
+  "triangles": 1000,
+  "sourceBytes": 77896,
+  "bytes": 13148,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "kitchenware_bowl_c01",
+  "group": "kitchen",
+  "sourceTriangles": 8800,
+  "triangles": 1000,
+  "sourceBytes": 111692,
+  "bytes": 14480,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "kitchenware_bowl_d01",
+  "group": "kitchen",
+  "sourceTriangles": 15680,
+  "triangles": 1000,
+  "sourceBytes": 252156,
+  "bytes": 15292,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "kitchenware_bowl_e01",
+  "group": "kitchen",
+  "sourceTriangles": 7040,
+  "triangles": 500,
+  "sourceBytes": 61816,
+  "bytes": 7152,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_bowl_f01",
+  "group": "kitchen",
+  "sourceTriangles": 3776,
+  "triangles": 500,
+  "sourceBytes": 58132,
+  "bytes": 7100,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_bowl_g01",
+  "group": "kitchen",
+  "sourceTriangles": 46592,
+  "triangles": 1000,
+  "sourceBytes": 311924,
+  "bytes": 13952,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_bowl_h01",
+  "group": "kitchen",
+  "sourceTriangles": 7936,
+  "triangles": 500,
+  "sourceBytes": 107348,
+  "bytes": 7140,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "kitchenware_bowl_i01",
+  "group": "kitchen",
+  "sourceTriangles": 5376,
+  "triangles": 500,
+  "sourceBytes": 329004,
+  "bytes": 7120,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "kitchenware_bowl_j01",
+  "group": "kitchen",
+  "sourceTriangles": 5360,
+  "triangles": 500,
+  "sourceBytes": 301100,
+  "bytes": 7136,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "kitchenware_bowl_k01",
+  "group": "kitchen",
+  "sourceTriangles": 4096,
+  "triangles": 1000,
+  "sourceBytes": 114892,
+  "bytes": 13112,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "kitchenware_bowl_l01",
+  "group": "kitchen",
+  "sourceTriangles": 10496,
+  "triangles": 2000,
+  "sourceBytes": 89160,
+  "bytes": 27752,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "kitchenware_bowl_m01",
+  "group": "kitchen",
+  "sourceTriangles": 2560,
+  "triangles": 1000,
+  "sourceBytes": 39452,
+  "bytes": 14764,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "kitchenware_bowl_n01",
+  "group": "kitchen",
+  "sourceTriangles": 7488,
+  "triangles": 500,
+  "sourceBytes": 123504,
+  "bytes": 9360,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "kitchenware_bowl_o01",
+  "group": "kitchen",
+  "sourceTriangles": 7040,
+  "triangles": 1000,
+  "sourceBytes": 100436,
+  "bytes": 13148,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "kitchenware_bowl_p01",
+  "group": "kitchen",
+  "sourceTriangles": 5760,
+  "triangles": 500,
+  "sourceBytes": 285280,
+  "bytes": 7100,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_bowl_q01",
+  "group": "kitchen",
+  "sourceTriangles": 5760,
+  "triangles": 967,
+  "sourceBytes": 64636,
+  "bytes": 14704,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "kitchenware_bowl_r01",
+  "group": "kitchen",
+  "sourceTriangles": 8704,
+  "triangles": 500,
+  "sourceBytes": 97852,
+  "bytes": 7648,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "kitchenware_bowl_s01",
+  "group": "kitchen",
+  "sourceTriangles": 13952,
+  "triangles": 500,
+  "sourceBytes": 170264,
+  "bytes": 7568,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "kitchenware_bowl_u01",
+  "group": "kitchen",
+  "sourceTriangles": 32256,
+  "triangles": 1000,
+  "sourceBytes": 203312,
+  "bytes": 13584,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_cup_a01",
+  "group": "kitchen",
+  "sourceTriangles": 3200,
+  "triangles": 2000,
+  "sourceBytes": 124980,
+  "bytes": 30296,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "kitchenware_cup_b01",
+  "group": "kitchen",
+  "sourceTriangles": 2392,
+  "triangles": 496,
+  "sourceBytes": 95376,
+  "bytes": 7160,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_cup_c01",
+  "group": "kitchen",
+  "sourceTriangles": 8634,
+  "triangles": 2000,
+  "sourceBytes": 83524,
+  "bytes": 27264,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "kitchenware_cup_d01",
+  "group": "kitchen",
+  "sourceTriangles": 3840,
+  "triangles": 500,
+  "sourceBytes": 57604,
+  "bytes": 7344,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "kitchenware_cuttingBoard_a01",
+  "group": "kitchen",
+  "sourceTriangles": 2360,
+  "triangles": 300,
+  "sourceBytes": 99168,
+  "bytes": 4692,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "kitchenware_cuttingBoard_b01",
+  "group": "kitchen",
+  "sourceTriangles": 3932,
+  "triangles": 300,
+  "sourceBytes": 164264,
+  "bytes": 4748,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "kitchenware_cuttingBoard_c01",
+  "group": "kitchen",
+  "sourceTriangles": 2552,
+  "triangles": 300,
+  "sourceBytes": 384528,
+  "bytes": 4892,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "kitchenware_cuttingBoard_d01",
+  "group": "kitchen",
+  "sourceTriangles": 1044,
+  "triangles": 300,
+  "sourceBytes": 64160,
+  "bytes": 4712,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "kitchenware_cuttingBoard_e01",
+  "group": "kitchen",
+  "sourceTriangles": 988,
+  "triangles": 300,
+  "sourceBytes": 97376,
+  "bytes": 4688,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "kitchenware_cuttingBoard_f01",
+  "group": "kitchen",
+  "sourceTriangles": 1612,
+  "triangles": 300,
+  "sourceBytes": 278964,
+  "bytes": 4784,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "kitchenware_cuttingBoard_g01",
+  "group": "kitchen",
+  "sourceTriangles": 864,
+  "triangles": 300,
+  "sourceBytes": 159668,
+  "bytes": 4812,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "kitchenware_cuttingBoard_h01",
+  "group": "kitchen",
+  "sourceTriangles": 2926,
+  "triangles": 300,
+  "sourceBytes": 148552,
+  "bytes": 4764,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "kitchenware_cuttingBoard_i01",
+  "group": "kitchen",
+  "sourceTriangles": 1426,
+  "triangles": 300,
+  "sourceBytes": 164712,
+  "bytes": 5224,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "kitchenware_cuttingBoard_j01",
+  "group": "kitchen",
+  "sourceTriangles": 4920,
+  "triangles": 300,
+  "sourceBytes": 115892,
+  "bytes": 4712,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "kitchenware_cuttingBoard_k01",
+  "group": "kitchen",
+  "sourceTriangles": 1476,
+  "triangles": 298,
+  "sourceBytes": 170132,
+  "bytes": 5536,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "kitchenware_cuttingBoard_l01",
+  "group": "kitchen",
+  "sourceTriangles": 1460,
+  "triangles": 300,
+  "sourceBytes": 90024,
+  "bytes": 4716,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "kitchenware_fork_a01",
+  "group": "kitchen",
+  "sourceTriangles": 5350,
+  "triangles": 433,
+  "sourceBytes": 50908,
+  "bytes": 7192,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "kitchenware_fork_b01",
+  "group": "kitchen",
+  "sourceTriangles": 8548,
+  "triangles": 300,
+  "sourceBytes": 62136,
+  "bytes": 4740,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "kitchenware_fork_c01",
+  "group": "kitchen",
+  "sourceTriangles": 4850,
+  "triangles": 300,
+  "sourceBytes": 40612,
+  "bytes": 4736,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "kitchenware_fork_d01",
+  "group": "kitchen",
+  "sourceTriangles": 3964,
+  "triangles": 300,
+  "sourceBytes": 36884,
+  "bytes": 4736,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "kitchenware_fork_e01",
+  "group": "kitchen",
+  "sourceTriangles": 8650,
+  "triangles": 498,
+  "sourceBytes": 62448,
+  "bytes": 7112,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "kitchenware_fork_f01",
+  "group": "kitchen",
+  "sourceTriangles": 7328,
+  "triangles": 300,
+  "sourceBytes": 55144,
+  "bytes": 4736,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "kitchenware_fork_g01",
+  "group": "kitchen",
+  "sourceTriangles": 6664,
+  "triangles": 300,
+  "sourceBytes": 62940,
+  "bytes": 5116,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "kitchenware_fork_h01",
+  "group": "kitchen",
+  "sourceTriangles": 4706,
+  "triangles": 300,
+  "sourceBytes": 39792,
+  "bytes": 4732,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "kitchenware_fork_i01",
+  "group": "kitchen",
+  "sourceTriangles": 4650,
+  "triangles": 500,
+  "sourceBytes": 39248,
+  "bytes": 7136,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_fork_j01",
+  "group": "kitchen",
+  "sourceTriangles": 4820,
+  "triangles": 300,
+  "sourceBytes": 51600,
+  "bytes": 4736,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "kitchenware_fork_k01",
+  "group": "kitchen",
+  "sourceTriangles": 8064,
+  "triangles": 300,
+  "sourceBytes": 57856,
+  "bytes": 4732,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "kitchenware_jug_a01",
+  "group": "kitchen",
+  "sourceTriangles": 16968,
+  "triangles": 2000,
+  "sourceBytes": 212608,
+  "bytes": 27440,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "kitchenware_jug_b01",
+  "group": "kitchen",
+  "sourceTriangles": 8456,
+  "triangles": 987,
+  "sourceBytes": 115432,
+  "bytes": 13308,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "kitchenware_jug_c01",
+  "group": "kitchen",
+  "sourceTriangles": 7456,
+  "triangles": 999,
+  "sourceBytes": 177584,
+  "bytes": 13112,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_jug_d01",
+  "group": "kitchen",
+  "sourceTriangles": 17074,
+  "triangles": 500,
+  "sourceBytes": 169008,
+  "bytes": 7392,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "kitchenware_jug_e01",
+  "group": "kitchen",
+  "sourceTriangles": 17696,
+  "triangles": 1773,
+  "sourceBytes": 196252,
+  "bytes": 25144,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_jug_f01",
+  "group": "kitchen",
+  "sourceTriangles": 18924,
+  "triangles": 999,
+  "sourceBytes": 143412,
+  "bytes": 13072,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "kitchenware_jug_g01",
+  "group": "kitchen",
+  "sourceTriangles": 6662,
+  "triangles": 1000,
+  "sourceBytes": 130996,
+  "bytes": 14268,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "kitchenware_jug_h01",
+  "group": "kitchen",
+  "sourceTriangles": 8360,
+  "triangles": 807,
+  "sourceBytes": 366088,
+  "bytes": 11436,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "kitchenware_jug_i01",
+  "group": "kitchen",
+  "sourceTriangles": 17310,
+  "triangles": 983,
+  "sourceBytes": 284836,
+  "bytes": 13584,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "kitchenware_kettle_a01",
+  "group": "kitchen",
+  "sourceTriangles": 61902,
+  "triangles": 1643,
+  "sourceBytes": 422116,
+  "bytes": 28468,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "kitchenware_kettle_b01",
+  "group": "kitchen",
+  "sourceTriangles": 64018,
+  "triangles": 1862,
+  "sourceBytes": 494928,
+  "bytes": 26788,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_kettle_c01",
+  "group": "kitchen",
+  "sourceTriangles": 53810,
+  "triangles": 1670,
+  "sourceBytes": 402324,
+  "bytes": 23448,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "kitchenware_kettle_d01",
+  "group": "kitchen",
+  "sourceTriangles": 69808,
+  "triangles": 998,
+  "sourceBytes": 498684,
+  "bytes": 14892,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "kitchenware_kettle_e01",
+  "group": "kitchen",
+  "sourceTriangles": 71219,
+  "triangles": 1810,
+  "sourceBytes": 480452,
+  "bytes": 28988,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_kettle_f01",
+  "group": "kitchen",
+  "sourceTriangles": 77821,
+  "triangles": 2107,
+  "sourceBytes": 512980,
+  "bytes": 34860,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "kitchenware_kettle_g01",
+  "group": "kitchen",
+  "sourceTriangles": 74308,
+  "triangles": 1765,
+  "sourceBytes": 497068,
+  "bytes": 24816,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_kettle_h01",
+  "group": "kitchen",
+  "sourceTriangles": 74612,
+  "triangles": 1573,
+  "sourceBytes": 506612,
+  "bytes": 24832,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_kettle_i01",
+  "group": "kitchen",
+  "sourceTriangles": 82410,
+  "triangles": 1536,
+  "sourceBytes": 531132,
+  "bytes": 23908,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_kettle_j01",
+  "group": "kitchen",
+  "sourceTriangles": 69325,
+  "triangles": 1568,
+  "sourceBytes": 506228,
+  "bytes": 23860,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_kettle_k01",
+  "group": "kitchen",
+  "sourceTriangles": 52712,
+  "triangles": 1349,
+  "sourceBytes": 431476,
+  "bytes": 19344,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_kettle_l01",
+  "group": "kitchen",
+  "sourceTriangles": 73014,
+  "triangles": 1357,
+  "sourceBytes": 838292,
+  "bytes": 20976,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "kitchenware_kettle_m01",
+  "group": "kitchen",
+  "sourceTriangles": 80025,
+  "triangles": 1516,
+  "sourceBytes": 606048,
+  "bytes": 25804,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "kitchenware_kettle_n01",
+  "group": "kitchen",
+  "sourceTriangles": 64057,
+  "triangles": 1575,
+  "sourceBytes": 432320,
+  "bytes": 25016,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_kettle_o01",
+  "group": "kitchen",
+  "sourceTriangles": 69206,
+  "triangles": 1741,
+  "sourceBytes": 494220,
+  "bytes": 24732,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_kettle_p01",
+  "group": "kitchen",
+  "sourceTriangles": 50212,
+  "triangles": 1347,
+  "sourceBytes": 368252,
+  "bytes": 19788,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_kettle_q01",
+  "group": "kitchen",
+  "sourceTriangles": 71830,
+  "triangles": 1467,
+  "sourceBytes": 454232,
+  "bytes": 21864,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_kettle_r01",
+  "group": "kitchen",
+  "sourceTriangles": 76752,
+  "triangles": 1633,
+  "sourceBytes": 489308,
+  "bytes": 24636,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_kettle_s01",
+  "group": "kitchen",
+  "sourceTriangles": 55501,
+  "triangles": 1549,
+  "sourceBytes": 370244,
+  "bytes": 22496,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "kitchenware_kettle_t01",
+  "group": "kitchen",
+  "sourceTriangles": 79298,
+  "triangles": 1524,
+  "sourceBytes": 512348,
+  "bytes": 22080,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "kitchenware_kettle_u01",
+  "group": "kitchen",
+  "sourceTriangles": 82116,
+  "triangles": 1524,
+  "sourceBytes": 508876,
+  "bytes": 21124,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_kettle_v01",
+  "group": "kitchen",
+  "sourceTriangles": 63974,
+  "triangles": 969,
+  "sourceBytes": 434112,
+  "bytes": 14588,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "kitchenware_kettle_w01",
+  "group": "kitchen",
+  "sourceTriangles": 83051,
+  "triangles": 1729,
+  "sourceBytes": 539428,
+  "bytes": 25176,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "kitchenware_kettle_x01",
+  "group": "kitchen",
+  "sourceTriangles": 89150,
+  "triangles": 1528,
+  "sourceBytes": 547436,
+  "bytes": 24984,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_kettle_y01",
+  "group": "kitchen",
+  "sourceTriangles": 80800,
+  "triangles": 1670,
+  "sourceBytes": 500392,
+  "bytes": 25636,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "kitchenware_knife_a01",
+  "group": "kitchen",
+  "sourceTriangles": 9442,
+  "triangles": 300,
+  "sourceBytes": 86440,
+  "bytes": 5092,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_knife_b01",
+  "group": "kitchen",
+  "sourceTriangles": 7660,
+  "triangles": 291,
+  "sourceBytes": 77456,
+  "bytes": 4932,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_knife_c01",
+  "group": "kitchen",
+  "sourceTriangles": 2646,
+  "triangles": 267,
+  "sourceBytes": 27560,
+  "bytes": 4776,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_knife_d01",
+  "group": "kitchen",
+  "sourceTriangles": 7464,
+  "triangles": 264,
+  "sourceBytes": 59484,
+  "bytes": 5744,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_knife_e01",
+  "group": "kitchen",
+  "sourceTriangles": 6792,
+  "triangles": 299,
+  "sourceBytes": 56776,
+  "bytes": 4988,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_knife_f01",
+  "group": "kitchen",
+  "sourceTriangles": 10666,
+  "triangles": 291,
+  "sourceBytes": 96272,
+  "bytes": 5928,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "kitchenware_knife_g01",
+  "group": "kitchen",
+  "sourceTriangles": 7146,
+  "triangles": 300,
+  "sourceBytes": 107908,
+  "bytes": 5200,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "kitchenware_knife_h01",
+  "group": "kitchen",
+  "sourceTriangles": 4518,
+  "triangles": 295,
+  "sourceBytes": 45712,
+  "bytes": 5112,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_knife_i01",
+  "group": "kitchen",
+  "sourceTriangles": 11112,
+  "triangles": 265,
+  "sourceBytes": 96664,
+  "bytes": 5808,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "kitchenware_knife_j01",
+  "group": "kitchen",
+  "sourceTriangles": 10116,
+  "triangles": 499,
+  "sourceBytes": 77420,
+  "bytes": 7672,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "kitchenware_knife_k01",
+  "group": "kitchen",
+  "sourceTriangles": 5288,
+  "triangles": 254,
+  "sourceBytes": 50556,
+  "bytes": 5328,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "kitchenware_knife_l01",
+  "group": "kitchen",
+  "sourceTriangles": 6855,
+  "triangles": 499,
+  "sourceBytes": 60332,
+  "bytes": 7536,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "kitchenware_knife_m01",
+  "group": "kitchen",
+  "sourceTriangles": 6630,
+  "triangles": 300,
+  "sourceBytes": 51764,
+  "bytes": 5144,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_knife_n01",
+  "group": "kitchen",
+  "sourceTriangles": 7372,
+  "triangles": 486,
+  "sourceBytes": 86468,
+  "bytes": 7672,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_knife_o01",
+  "group": "kitchen",
+  "sourceTriangles": 4972,
+  "triangles": 293,
+  "sourceBytes": 47504,
+  "bytes": 5484,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_knife_p01",
+  "group": "kitchen",
+  "sourceTriangles": 13657,
+  "triangles": 1380,
+  "sourceBytes": 97900,
+  "bytes": 24600,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "kitchenware_knife_q01",
+  "group": "kitchen",
+  "sourceTriangles": 7550,
+  "triangles": 878,
+  "sourceBytes": 87108,
+  "bytes": 14280,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "kitchenware_knife_r01",
+  "group": "kitchen",
+  "sourceTriangles": 9296,
+  "triangles": 408,
+  "sourceBytes": 76660,
+  "bytes": 8272,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "kitchenware_knife_s01",
+  "group": "kitchen",
+  "sourceTriangles": 6930,
+  "triangles": 834,
+  "sourceBytes": 85888,
+  "bytes": 15300,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "kitchenware_knife_t01",
+  "group": "kitchen",
+  "sourceTriangles": 11733,
+  "triangles": 444,
+  "sourceBytes": 127876,
+  "bytes": 8032,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_knife_u01",
+  "group": "kitchen",
+  "sourceTriangles": 10722,
+  "triangles": 290,
+  "sourceBytes": 88348,
+  "bytes": 5992,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "kitchenware_knife_v01",
+  "group": "kitchen",
+  "sourceTriangles": 8488,
+  "triangles": 290,
+  "sourceBytes": 90548,
+  "bytes": 4984,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_knife_w01",
+  "group": "kitchen",
+  "sourceTriangles": 11000,
+  "triangles": 299,
+  "sourceBytes": 115080,
+  "bytes": 5200,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "kitchenware_knife_x01",
+  "group": "kitchen",
+  "sourceTriangles": 7412,
+  "triangles": 472,
+  "sourceBytes": 67692,
+  "bytes": 7852,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_knife_y01",
+  "group": "kitchen",
+  "sourceTriangles": 9950,
+  "triangles": 464,
+  "sourceBytes": 90656,
+  "bytes": 8972,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "kitchenware_knife_z01",
+  "group": "kitchen",
+  "sourceTriangles": 10944,
+  "triangles": 732,
+  "sourceBytes": 95444,
+  "bytes": 12368,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_ladle_a01",
+  "group": "kitchen",
+  "sourceTriangles": 12718,
+  "triangles": 500,
+  "sourceBytes": 102780,
+  "bytes": 7168,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "kitchenware_ladle_b01",
+  "group": "kitchen",
+  "sourceTriangles": 12240,
+  "triangles": 497,
+  "sourceBytes": 145092,
+  "bytes": 7164,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "kitchenware_ladle_c01",
+  "group": "kitchen",
+  "sourceTriangles": 7920,
+  "triangles": 500,
+  "sourceBytes": 63036,
+  "bytes": 7136,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_ladle_d01",
+  "group": "kitchen",
+  "sourceTriangles": 13538,
+  "triangles": 500,
+  "sourceBytes": 118628,
+  "bytes": 7112,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "kitchenware_mug_a01",
+  "group": "kitchen",
+  "sourceTriangles": 16192,
+  "triangles": 1000,
+  "sourceBytes": 249680,
+  "bytes": 13932,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_mug_b01",
+  "group": "kitchen",
+  "sourceTriangles": 17530,
+  "triangles": 979,
+  "sourceBytes": 156664,
+  "bytes": 13896,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "kitchenware_mug_c01",
+  "group": "kitchen",
+  "sourceTriangles": 14784,
+  "triangles": 999,
+  "sourceBytes": 110344,
+  "bytes": 13500,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "kitchenware_mug_d01",
+  "group": "kitchen",
+  "sourceTriangles": 18644,
+  "triangles": 1000,
+  "sourceBytes": 143560,
+  "bytes": 14164,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "kitchenware_mug_e01",
+  "group": "kitchen",
+  "sourceTriangles": 17460,
+  "triangles": 999,
+  "sourceBytes": 141452,
+  "bytes": 14660,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "kitchenware_mug_f01",
+  "group": "kitchen",
+  "sourceTriangles": 18618,
+  "triangles": 999,
+  "sourceBytes": 147516,
+  "bytes": 13748,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_mug_g01",
+  "group": "kitchen",
+  "sourceTriangles": 20224,
+  "triangles": 1000,
+  "sourceBytes": 134436,
+  "bytes": 14016,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "kitchenware_mug_h01",
+  "group": "kitchen",
+  "sourceTriangles": 19136,
+  "triangles": 1000,
+  "sourceBytes": 148836,
+  "bytes": 14320,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "kitchenware_mug_i01",
+  "group": "kitchen",
+  "sourceTriangles": 18304,
+  "triangles": 995,
+  "sourceBytes": 122648,
+  "bytes": 13844,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "kitchenware_mug_j01",
+  "group": "kitchen",
+  "sourceTriangles": 17280,
+  "triangles": 998,
+  "sourceBytes": 255724,
+  "bytes": 13232,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_mug_k01",
+  "group": "kitchen",
+  "sourceTriangles": 17664,
+  "triangles": 993,
+  "sourceBytes": 132584,
+  "bytes": 14036,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "kitchenware_mug_l01",
+  "group": "kitchen",
+  "sourceTriangles": 18230,
+  "triangles": 1000,
+  "sourceBytes": 130164,
+  "bytes": 13152,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "kitchenware_mug_m01",
+  "group": "kitchen",
+  "sourceTriangles": 16836,
+  "triangles": 956,
+  "sourceBytes": 135732,
+  "bytes": 13668,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_mug_n01",
+  "group": "kitchen",
+  "sourceTriangles": 17664,
+  "triangles": 991,
+  "sourceBytes": 137396,
+  "bytes": 15284,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_mug_o01",
+  "group": "kitchen",
+  "sourceTriangles": 17568,
+  "triangles": 1000,
+  "sourceBytes": 134208,
+  "bytes": 13596,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_mug_p01",
+  "group": "kitchen",
+  "sourceTriangles": 14486,
+  "triangles": 2000,
+  "sourceBytes": 126568,
+  "bytes": 27476,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "kitchenware_mug_q01",
+  "group": "kitchen",
+  "sourceTriangles": 16824,
+  "triangles": 999,
+  "sourceBytes": 131660,
+  "bytes": 13672,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_mug_r01",
+  "group": "kitchen",
+  "sourceTriangles": 18304,
+  "triangles": 996,
+  "sourceBytes": 145108,
+  "bytes": 14968,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_pan_a01",
+  "group": "kitchen",
+  "sourceTriangles": 12202,
+  "triangles": 300,
+  "sourceBytes": 248192,
+  "bytes": 5852,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_pan_b01",
+  "group": "kitchen",
+  "sourceTriangles": 18672,
+  "triangles": 972,
+  "sourceBytes": 184080,
+  "bytes": 14204,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_pan_c01",
+  "group": "kitchen",
+  "sourceTriangles": 15096,
+  "triangles": 999,
+  "sourceBytes": 227716,
+  "bytes": 15448,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "kitchenware_pan_d01",
+  "group": "kitchen",
+  "sourceTriangles": 14552,
+  "triangles": 497,
+  "sourceBytes": 182640,
+  "bytes": 9084,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_pan_e01",
+  "group": "kitchen",
+  "sourceTriangles": 11882,
+  "triangles": 296,
+  "sourceBytes": 217260,
+  "bytes": 5084,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "kitchenware_pan_f01",
+  "group": "kitchen",
+  "sourceTriangles": 23548,
+  "triangles": 498,
+  "sourceBytes": 241160,
+  "bytes": 8024,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "kitchenware_pan_g01",
+  "group": "kitchen",
+  "sourceTriangles": 15698,
+  "triangles": 500,
+  "sourceBytes": 267540,
+  "bytes": 7092,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_pan_h01",
+  "group": "kitchen",
+  "sourceTriangles": 16884,
+  "triangles": 984,
+  "sourceBytes": 251776,
+  "bytes": 14664,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_pan_i01",
+  "group": "kitchen",
+  "sourceTriangles": 15664,
+  "triangles": 300,
+  "sourceBytes": 274968,
+  "bytes": 4712,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "kitchenware_pan_j01",
+  "group": "kitchen",
+  "sourceTriangles": 17198,
+  "triangles": 994,
+  "sourceBytes": 284272,
+  "bytes": 15660,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "kitchenware_pan_k01",
+  "group": "kitchen",
+  "sourceTriangles": 15616,
+  "triangles": 300,
+  "sourceBytes": 272352,
+  "bytes": 4708,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_pan_l01",
+  "group": "kitchen",
+  "sourceTriangles": 26288,
+  "triangles": 496,
+  "sourceBytes": 329076,
+  "bytes": 7904,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "kitchenware_pan_m01",
+  "group": "kitchen",
+  "sourceTriangles": 19572,
+  "triangles": 300,
+  "sourceBytes": 321336,
+  "bytes": 4688,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "kitchenware_pan_n01",
+  "group": "kitchen",
+  "sourceTriangles": 15392,
+  "triangles": 998,
+  "sourceBytes": 199264,
+  "bytes": 15320,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "kitchenware_pan_o01",
+  "group": "kitchen",
+  "sourceTriangles": 18048,
+  "triangles": 1000,
+  "sourceBytes": 137416,
+  "bytes": 13184,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "kitchenware_pan_p01",
+  "group": "kitchen",
+  "sourceTriangles": 12632,
+  "triangles": 994,
+  "sourceBytes": 160804,
+  "bytes": 14580,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "kitchenware_pan_q01",
+  "group": "kitchen",
+  "sourceTriangles": 18016,
+  "triangles": 1000,
+  "sourceBytes": 159364,
+  "bytes": 15156,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_pan_r01",
+  "group": "kitchen",
+  "sourceTriangles": 18168,
+  "triangles": 300,
+  "sourceBytes": 159724,
+  "bytes": 4716,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "kitchenware_pan_s01",
+  "group": "kitchen",
+  "sourceTriangles": 13994,
+  "triangles": 499,
+  "sourceBytes": 166348,
+  "bytes": 7720,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "kitchenware_pan_t01",
+  "group": "kitchen",
+  "sourceTriangles": 17176,
+  "triangles": 1000,
+  "sourceBytes": 141924,
+  "bytes": 13896,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "kitchenware_pan_u01",
+  "group": "kitchen",
+  "sourceTriangles": 17720,
+  "triangles": 989,
+  "sourceBytes": 168364,
+  "bytes": 14344,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_pan_v01",
+  "group": "kitchen",
+  "sourceTriangles": 19941,
+  "triangles": 997,
+  "sourceBytes": 287984,
+  "bytes": 15024,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_rollingPin_a01",
+  "group": "kitchen",
+  "sourceTriangles": 8400,
+  "triangles": 500,
+  "sourceBytes": 89492,
+  "bytes": 7116,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_rollingPin_b01",
+  "group": "kitchen",
+  "sourceTriangles": 9408,
+  "triangles": 296,
+  "sourceBytes": 173132,
+  "bytes": 4760,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_rollingPin_c01",
+  "group": "kitchen",
+  "sourceTriangles": 5600,
+  "triangles": 300,
+  "sourceBytes": 93932,
+  "bytes": 4740,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_rollingPin_d01",
+  "group": "kitchen",
+  "sourceTriangles": 6400,
+  "triangles": 279,
+  "sourceBytes": 59656,
+  "bytes": 5268,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "kitchenware_rollingPin_e01",
+  "group": "kitchen",
+  "sourceTriangles": 7744,
+  "triangles": 499,
+  "sourceBytes": 68040,
+  "bytes": 7108,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "kitchenware_rollingPin_f01",
+  "group": "kitchen",
+  "sourceTriangles": 8824,
+  "triangles": 300,
+  "sourceBytes": 238304,
+  "bytes": 4868,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "kitchenware_shaker_a01",
+  "group": "kitchen",
+  "sourceTriangles": 11576,
+  "triangles": 611,
+  "sourceBytes": 105708,
+  "bytes": 10092,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "kitchenware_shaker_b01",
+  "group": "kitchen",
+  "sourceTriangles": 9718,
+  "triangles": 886,
+  "sourceBytes": 87376,
+  "bytes": 13520,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_shaker_c01",
+  "group": "kitchen",
+  "sourceTriangles": 12382,
+  "triangles": 719,
+  "sourceBytes": 105852,
+  "bytes": 12228,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "kitchenware_shaker_d01",
+  "group": "kitchen",
+  "sourceTriangles": 10064,
+  "triangles": 751,
+  "sourceBytes": 95428,
+  "bytes": 11820,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "kitchenware_spatula_b01",
+  "group": "kitchen",
+  "sourceTriangles": 2228,
+  "triangles": 300,
+  "sourceBytes": 41320,
+  "bytes": 4732,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "kitchenware_spatula_c01",
+  "group": "kitchen",
+  "sourceTriangles": 6216,
+  "triangles": 300,
+  "sourceBytes": 62812,
+  "bytes": 4708,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "kitchenware_spatula_d01",
+  "group": "kitchen",
+  "sourceTriangles": 5824,
+  "triangles": 300,
+  "sourceBytes": 54344,
+  "bytes": 4736,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_spatula_e01",
+  "group": "kitchen",
+  "sourceTriangles": 12148,
+  "triangles": 300,
+  "sourceBytes": 102656,
+  "bytes": 4932,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "kitchenware_spatula_f01",
+  "group": "kitchen",
+  "sourceTriangles": 12298,
+  "triangles": 300,
+  "sourceBytes": 81792,
+  "bytes": 4708,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "kitchenware_spatula_g01",
+  "group": "kitchen",
+  "sourceTriangles": 2888,
+  "triangles": 297,
+  "sourceBytes": 57960,
+  "bytes": 4984,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "kitchenware_spatula_h01",
+  "group": "kitchen",
+  "sourceTriangles": 3078,
+  "triangles": 300,
+  "sourceBytes": 42788,
+  "bytes": 6116,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "kitchenware_spatula_i01",
+  "group": "kitchen",
+  "sourceTriangles": 11846,
+  "triangles": 487,
+  "sourceBytes": 81040,
+  "bytes": 6976,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "kitchenware_spatula_i02",
+  "group": "kitchen",
+  "sourceTriangles": 11846,
+  "triangles": 488,
+  "sourceBytes": 96616,
+  "bytes": 7360,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "kitchenware_spatula_l01",
+  "group": "kitchen",
+  "sourceTriangles": 15928,
+  "triangles": 946,
+  "sourceBytes": 112612,
+  "bytes": 14664,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "kitchenware_spatula_m01",
+  "group": "kitchen",
+  "sourceTriangles": 14750,
+  "triangles": 499,
+  "sourceBytes": 104580,
+  "bytes": 7624,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "kitchenware_spoon_b01",
+  "group": "kitchen",
+  "sourceTriangles": 6208,
+  "triangles": 500,
+  "sourceBytes": 44316,
+  "bytes": 7136,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "kitchenware_spoon_c01",
+  "group": "kitchen",
+  "sourceTriangles": 8352,
+  "triangles": 300,
+  "sourceBytes": 68024,
+  "bytes": 4732,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "kitchenware_spoon_d01",
+  "group": "kitchen",
+  "sourceTriangles": 8066,
+  "triangles": 300,
+  "sourceBytes": 64208,
+  "bytes": 4732,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "kitchenware_spoon_e01",
+  "group": "kitchen",
+  "sourceTriangles": 12382,
+  "triangles": 500,
+  "sourceBytes": 91332,
+  "bytes": 7136,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "kitchenware_spoon_f01",
+  "group": "kitchen",
+  "sourceTriangles": 7368,
+  "triangles": 300,
+  "sourceBytes": 52652,
+  "bytes": 4736,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "kitchenware_spoon_h01",
+  "group": "kitchen",
+  "sourceTriangles": 12056,
+  "triangles": 300,
+  "sourceBytes": 76680,
+  "bytes": 4736,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "kitchenware_spoon_k01",
+  "group": "kitchen",
+  "sourceTriangles": 14420,
+  "triangles": 500,
+  "sourceBytes": 102212,
+  "bytes": 7184,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "kitchenware_tray_a01",
+  "group": "kitchen",
+  "sourceTriangles": 6152,
+  "triangles": 300,
+  "sourceBytes": 70188,
+  "bytes": 4740,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "refrigerator_a01",
+  "group": "kitchen",
+  "sourceTriangles": 952432,
+  "triangles": 2904,
+  "sourceBytes": 6534580,
+  "bytes": 36848,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "refrigerator_b01",
+  "group": "kitchen",
+  "sourceTriangles": 1631064,
+  "triangles": 1462,
+  "sourceBytes": 10653704,
+  "bytes": 19528,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "refrigerator_c01",
+  "group": "kitchen",
+  "sourceTriangles": 517930,
+  "triangles": 839,
+  "sourceBytes": 3643240,
+  "bytes": 11348,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "refrigerator_d01",
+  "group": "kitchen",
+  "sourceTriangles": 531116,
+  "triangles": 1610,
+  "sourceBytes": 3695016,
+  "bytes": 19200,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "refrigerator_e01",
+  "group": "kitchen",
+  "sourceTriangles": 594358,
+  "triangles": 1154,
+  "sourceBytes": 4203864,
+  "bytes": 15064,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "refrigerator_f01",
+  "group": "kitchen",
+  "sourceTriangles": 1212586,
+  "triangles": 1796,
+  "sourceBytes": 6216032,
+  "bytes": 22568,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "trolley_catering_a01",
+  "group": "kitchen",
+  "sourceTriangles": 302170,
+  "triangles": 1767,
+  "sourceBytes": 2091528,
+  "bytes": 26168,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "trolley_catering_b01",
+  "group": "kitchen",
+  "sourceTriangles": 200530,
+  "triangles": 1869,
+  "sourceBytes": 1155772,
+  "bytes": 26960,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "utensil_fork_wooden_b01",
+  "group": "kitchen",
+  "sourceTriangles": 10570,
+  "triangles": 300,
+  "sourceBytes": 290048,
+  "bytes": 4952,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "utensil_spatula_silicone_a01",
+  "group": "kitchen",
+  "sourceTriangles": 19256,
+  "triangles": 290,
+  "sourceBytes": 219132,
+  "bytes": 4904,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "utensil_spatula_silicone_b01",
+  "group": "kitchen",
+  "sourceTriangles": 22620,
+  "triangles": 292,
+  "sourceBytes": 239180,
+  "bytes": 4884,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "utensil_spatula_silicone_c01",
+  "group": "kitchen",
+  "sourceTriangles": 11804,
+  "triangles": 286,
+  "sourceBytes": 183912,
+  "bytes": 4800,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "utensil_spatula_silicone_d01",
+  "group": "kitchen",
+  "sourceTriangles": 14485,
+  "triangles": 287,
+  "sourceBytes": 197824,
+  "bytes": 4872,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "utensil_spatula_wooden_a01",
+  "group": "kitchen",
+  "sourceTriangles": 15040,
+  "triangles": 300,
+  "sourceBytes": 263440,
+  "bytes": 4912,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "utensil_spatula_wooden_b01",
+  "group": "kitchen",
+  "sourceTriangles": 9618,
+  "triangles": 300,
+  "sourceBytes": 284736,
+  "bytes": 4916,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "utensil_spoon_slotted_a01",
+  "group": "kitchen",
+  "sourceTriangles": 32344,
+  "triangles": 999,
+  "sourceBytes": 214768,
+  "bytes": 12964,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "utensil_spoon_slotted_wooden_a01",
+  "group": "kitchen",
+  "sourceTriangles": 17562,
+  "triangles": 500,
+  "sourceBytes": 358476,
+  "bytes": 7056,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "utensil_spoon_wooden_a01",
+  "group": "kitchen",
+  "sourceTriangles": 7190,
+  "triangles": 300,
+  "sourceBytes": 114036,
+  "bytes": 4736,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "utensil_spoon_wooden_b01",
+  "group": "kitchen",
+  "sourceTriangles": 8726,
+  "triangles": 300,
+  "sourceBytes": 279920,
+  "bytes": 4904,
+  "depthMatch": 0.968
+ },
+ {
   "name": "box_cardboard_a01",
   "group": "packaging",
   "sourceTriangles": 554,
