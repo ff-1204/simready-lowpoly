@@ -2221,5 +2221,995 @@
   "sourceBytes": 266732,
   "bytes": 14008,
   "depthMatch": 0.979
+ },
+ {
+  "name": "appliance_handDryer_automatic_a01",
+  "group": "facility",
+  "sourceTriangles": 69136,
+  "triangles": 1598,
+  "sourceBytes": 632836,
+  "bytes": 22860,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "appliance_handDryer_automatic_b01",
+  "group": "facility",
+  "sourceTriangles": 68560,
+  "triangles": 2519,
+  "sourceBytes": 806132,
+  "bytes": 34204,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "blinds_window_2m_closed_a01",
+  "group": "facility",
+  "sourceTriangles": 319822,
+  "triangles": 1938,
+  "sourceBytes": 2783884,
+  "bytes": 24996,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "blinds_window_2m_closed_a02",
+  "group": "facility",
+  "sourceTriangles": 147002,
+  "triangles": 1959,
+  "sourceBytes": 1853560,
+  "bytes": 24956,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "blinds_window_2m_closed_a03",
+  "group": "facility",
+  "sourceTriangles": 168842,
+  "triangles": 1906,
+  "sourceBytes": 1989692,
+  "bytes": 25128,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "blinds_window_2m_open_a01",
+  "group": "facility",
+  "sourceTriangles": 166660,
+  "triangles": 2738,
+  "sourceBytes": 1926504,
+  "bytes": 35796,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "blinds_window_2m_open_a02",
+  "group": "facility",
+  "sourceTriangles": 146766,
+  "triangles": 3622,
+  "sourceBytes": 1819408,
+  "bytes": 49000,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "blinds_window_4m_closed_a01",
+  "group": "facility",
+  "sourceTriangles": 585056,
+  "triangles": 3683,
+  "sourceBytes": 4692856,
+  "bytes": 41804,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "blinds_window_4m_closed_a02",
+  "group": "facility",
+  "sourceTriangles": 243278,
+  "triangles": 2952,
+  "sourceBytes": 2773428,
+  "bytes": 32976,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "blinds_window_4m_closed_a03",
+  "group": "facility",
+  "sourceTriangles": 281596,
+  "triangles": 2952,
+  "sourceBytes": 2998520,
+  "bytes": 34048,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "blinds_window_4m_open_a01",
+  "group": "facility",
+  "sourceTriangles": 273948,
+  "triangles": 3742,
+  "sourceBytes": 2888280,
+  "bytes": 44592,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "blinds_window_4m_open_a02",
+  "group": "facility",
+  "sourceTriangles": 239130,
+  "triangles": 3800,
+  "sourceBytes": 2623548,
+  "bytes": 42720,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "climate_heater_dieselTorpedo_a01",
+  "group": "facility",
+  "sourceTriangles": 399144,
+  "triangles": 2713,
+  "sourceBytes": 3182472,
+  "bytes": 36252,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "climate_heater_electricBox_a01",
+  "group": "facility",
+  "sourceTriangles": 392320,
+  "triangles": 31683,
+  "sourceBytes": 4083132,
+  "bytes": 385280,
+  "depthMatch": 0.922
+ },
+ {
+  "name": "climate_heater_portableElectric_a01",
+  "group": "facility",
+  "sourceTriangles": 585918,
+  "triangles": 3335,
+  "sourceBytes": 3927548,
+  "bytes": 46488,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "climate_shopFan_airMover_a01",
+  "group": "facility",
+  "sourceTriangles": 309343,
+  "triangles": 6623,
+  "sourceBytes": 2536452,
+  "bytes": 86416,
+  "depthMatch": 0.959
+ },
+ {
+  "name": "climate_shopFan_floorAxial_a01",
+  "group": "facility",
+  "sourceTriangles": 229022,
+  "triangles": 33321,
+  "sourceBytes": 1662256,
+  "bytes": 411668,
+  "depthMatch": 0.942
+ },
+ {
+  "name": "climate_shopFan_pedestal_a01",
+  "group": "facility",
+  "sourceTriangles": 1023826,
+  "triangles": 7733,
+  "sourceBytes": 5482232,
+  "bytes": 93676,
+  "depthMatch": 0.95
+ },
+ {
+  "name": "dispenser_a01",
+  "group": "facility",
+  "sourceTriangles": 31740,
+  "triangles": 347,
+  "sourceBytes": 526920,
+  "bytes": 6192,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "electrical_cable_a01",
+  "group": "facility",
+  "sourceTriangles": 110632,
+  "triangles": 7125,
+  "sourceBytes": 1286400,
+  "bytes": 92964,
+  "depthMatch": 0.947
+ },
+ {
+  "name": "electrical_cable_a02",
+  "group": "facility",
+  "sourceTriangles": 66966,
+  "triangles": 6688,
+  "sourceBytes": 923500,
+  "bytes": 88448,
+  "depthMatch": 0.925
+ },
+ {
+  "name": "electrical_main_terminal_a01",
+  "group": "facility",
+  "sourceTriangles": 243713,
+  "triangles": 2069,
+  "sourceBytes": 2144388,
+  "bytes": 30340,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "electrical_power_shutoff_a01",
+  "group": "facility",
+  "sourceTriangles": 230167,
+  "triangles": 4925,
+  "sourceBytes": 3312096,
+  "bytes": 69512,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "electrical_power_terminal_a01",
+  "group": "facility",
+  "sourceTriangles": 315428,
+  "triangles": 6664,
+  "sourceBytes": 3029748,
+  "bytes": 88664,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "environment_barricade_a01",
+  "group": "facility",
+  "sourceTriangles": 110622,
+  "triangles": 768,
+  "sourceBytes": 1152492,
+  "bytes": 14420,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "environment_fence_a01",
+  "group": "facility",
+  "sourceTriangles": 1686088,
+  "triangles": 34835,
+  "sourceBytes": 12849028,
+  "bytes": 380428,
+  "depthMatch": 0.923
+ },
+ {
+  "name": "environment_fence_b01",
+  "group": "facility",
+  "sourceTriangles": 2910012,
+  "triangles": 34559,
+  "sourceBytes": 21151992,
+  "bytes": 352044,
+  "depthMatch": 0.673
+ },
+ {
+  "name": "environment_fence_c01",
+  "group": "facility",
+  "sourceTriangles": 558436,
+  "triangles": 475,
+  "sourceBytes": 4157480,
+  "bytes": 7708,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "environment_floor_a01",
+  "group": "facility",
+  "sourceTriangles": 8736,
+  "triangles": 234,
+  "sourceBytes": 306540,
+  "bytes": 4868,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "extractor_ceiling_a01",
+  "group": "facility",
+  "sourceTriangles": 15603,
+  "triangles": 269,
+  "sourceBytes": 118708,
+  "bytes": 4560,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "facilityEquipment_beverageFridge_display_a01",
+  "group": "facility",
+  "sourceTriangles": 95690,
+  "triangles": 474,
+  "sourceBytes": 969136,
+  "bytes": 7808,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "facilitySystem_beverageStation_breakArea_a01",
+  "group": "facility",
+  "sourceTriangles": 66094,
+  "triangles": 460,
+  "sourceBytes": 706408,
+  "bytes": 7540,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "facilitySystem_kitchenette_module_a01",
+  "group": "facility",
+  "sourceTriangles": 773817,
+  "triangles": 1620,
+  "sourceBytes": 5817380,
+  "bytes": 23952,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "fauset_bathroom_a01",
+  "group": "facility",
+  "sourceTriangles": 80553,
+  "triangles": 1512,
+  "sourceBytes": 879936,
+  "bytes": 19592,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "fixture_faucet_singleLever_a01",
+  "group": "facility",
+  "sourceTriangles": 26766,
+  "triangles": 830,
+  "sourceBytes": 1351832,
+  "bytes": 11904,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "fixture_mirror_wallMounted_a01",
+  "group": "facility",
+  "sourceTriangles": 16544,
+  "triangles": 286,
+  "sourceBytes": 180360,
+  "bytes": 4972,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "fixture_sink_basin_a01",
+  "group": "facility",
+  "sourceTriangles": 109866,
+  "triangles": 1832,
+  "sourceBytes": 734100,
+  "bytes": 21508,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "fixture_soapDispenser_wallMounted_a01",
+  "group": "facility",
+  "sourceTriangles": 31466,
+  "triangles": 882,
+  "sourceBytes": 340256,
+  "bytes": 12072,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "fixture_toiletPaperHolder_double_a01",
+  "group": "facility",
+  "sourceTriangles": 21956,
+  "triangles": 421,
+  "sourceBytes": 206488,
+  "bytes": 6592,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "fixture_trashBin_wallMounted_a01",
+  "group": "facility",
+  "sourceTriangles": 7486,
+  "triangles": 284,
+  "sourceBytes": 64252,
+  "bytes": 4596,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "fixture_trashBin_withDispenser_a01",
+  "group": "facility",
+  "sourceTriangles": 82604,
+  "triangles": 1392,
+  "sourceBytes": 580632,
+  "bytes": 25628,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "grid_ceiling_a01",
+  "group": "facility",
+  "sourceTriangles": 4680,
+  "triangles": 266,
+  "sourceBytes": 70936,
+  "bytes": 4436,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "hvac_vent_system_a01",
+  "group": "facility",
+  "sourceTriangles": 69074,
+  "triangles": 1520,
+  "sourceBytes": 924416,
+  "bytes": 22876,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "hvac_vent_system_center_a01",
+  "group": "facility",
+  "sourceTriangles": 23684,
+  "triangles": 961,
+  "sourceBytes": 324928,
+  "bytes": 15524,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "hvac_vent_system_corner_a01",
+  "group": "facility",
+  "sourceTriangles": 14020,
+  "triangles": 471,
+  "sourceBytes": 217296,
+  "bytes": 7472,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "hvac_vent_system_mount_a01",
+  "group": "facility",
+  "sourceTriangles": 11084,
+  "triangles": 966,
+  "sourceBytes": 128872,
+  "bytes": 14088,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "hvac_vent_system_straight_a01",
+  "group": "facility",
+  "sourceTriangles": 9104,
+  "triangles": 484,
+  "sourceBytes": 181768,
+  "bytes": 7888,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "hvac_vent_system_straight_a02",
+  "group": "facility",
+  "sourceTriangles": 18208,
+  "triangles": 913,
+  "sourceBytes": 269412,
+  "bytes": 14052,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "lamp_ceiling_1m_rectangle_a01",
+  "group": "facility",
+  "sourceTriangles": 26892,
+  "triangles": 264,
+  "sourceBytes": 243284,
+  "bytes": 5152,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "lamp_ceiling_1m_rectangle_a02",
+  "group": "facility",
+  "sourceTriangles": 42760,
+  "triangles": 216,
+  "sourceBytes": 324292,
+  "bytes": 4504,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "lamp_ceiling_50cm_square_a01",
+  "group": "facility",
+  "sourceTriangles": 24308,
+  "triangles": 284,
+  "sourceBytes": 230280,
+  "bytes": 5436,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "lamp_ceiling_50cm_square_a02",
+  "group": "facility",
+  "sourceTriangles": 40184,
+  "triangles": 420,
+  "sourceBytes": 344808,
+  "bytes": 6876,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "lamp_ceiling_corner_a01",
+  "group": "facility",
+  "sourceTriangles": 67440,
+  "triangles": 432,
+  "sourceBytes": 458504,
+  "bytes": 7344,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "lighting_candles_tea_a01",
+  "group": "facility",
+  "sourceTriangles": 43213,
+  "triangles": 586,
+  "sourceBytes": 343496,
+  "bytes": 8576,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "lighting_main_light_a01",
+  "group": "facility",
+  "sourceTriangles": 230504,
+  "triangles": 3601,
+  "sourceBytes": 2047464,
+  "bytes": 54708,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "lighting_main_mount_a01",
+  "group": "facility",
+  "sourceTriangles": 99148,
+  "triangles": 3491,
+  "sourceBytes": 726584,
+  "bytes": 47420,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "lighting_overheadLed_hexGrid_a01",
+  "group": "facility",
+  "sourceTriangles": 174810,
+  "triangles": 1761,
+  "sourceBytes": 1008888,
+  "bytes": 25436,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "lighting_overheadLed_hexGrid_a02",
+  "group": "facility",
+  "sourceTriangles": 188674,
+  "triangles": 1870,
+  "sourceBytes": 1126820,
+  "bytes": 26268,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "lighting_overheadLed_hexGrid_a03",
+  "group": "facility",
+  "sourceTriangles": 196690,
+  "triangles": 2788,
+  "sourceBytes": 1218620,
+  "bytes": 38344,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "lighting_overheadLed_hexGrid_a04",
+  "group": "facility",
+  "sourceTriangles": 180596,
+  "triangles": 1770,
+  "sourceBytes": 1066672,
+  "bytes": 26040,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "lighting_overheadLed_lightPanel_a01",
+  "group": "facility",
+  "sourceTriangles": 26712,
+  "triangles": 261,
+  "sourceBytes": 840288,
+  "bytes": 5088,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "lighting_overheadLed_rectangularFrame_a01",
+  "group": "facility",
+  "sourceTriangles": 112260,
+  "triangles": 1672,
+  "sourceBytes": 1416344,
+  "bytes": 23204,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "lighting_taskLight_adjustableArmBench_a01",
+  "group": "facility",
+  "sourceTriangles": 65026,
+  "triangles": 919,
+  "sourceBytes": 464400,
+  "bytes": 13420,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "lighting_taskLight_cordedInspection_a01",
+  "group": "facility",
+  "sourceTriangles": 183888,
+  "triangles": 7666,
+  "sourceBytes": 1192720,
+  "bytes": 98712,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "lighting_taskLight_foldableCeiling_a01",
+  "group": "facility",
+  "sourceTriangles": 557098,
+  "triangles": 17786,
+  "sourceBytes": 3229668,
+  "bytes": 226636,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "lighting_taskLight_linearStripBench_a01",
+  "group": "facility",
+  "sourceTriangles": 16634,
+  "triangles": 251,
+  "sourceBytes": 203608,
+  "bytes": 5160,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "lighting_taskLight_portableWork_a01",
+  "group": "facility",
+  "sourceTriangles": 61680,
+  "triangles": 1764,
+  "sourceBytes": 842084,
+  "bytes": 23704,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "lighting_taskLight_rigidInspection_a01",
+  "group": "facility",
+  "sourceTriangles": 83090,
+  "triangles": 1609,
+  "sourceBytes": 810008,
+  "bytes": 22940,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "lighting_taskLight_suspendedLinearBench_a01",
+  "group": "facility",
+  "sourceTriangles": 4110,
+  "triangles": 239,
+  "sourceBytes": 76848,
+  "bytes": 4868,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "lighting_taskLight_tripodFlood_a01",
+  "group": "facility",
+  "sourceTriangles": 448064,
+  "triangles": 6429,
+  "sourceBytes": 3225428,
+  "bytes": 83888,
+  "depthMatch": 0.953
+ },
+ {
+  "name": "machine_coffee_vending_a01",
+  "group": "facility",
+  "sourceTriangles": 192312,
+  "triangles": 749,
+  "sourceBytes": 2140768,
+  "bytes": 11680,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "machine_vending_snacksDrinks_a01",
+  "group": "facility",
+  "sourceTriangles": 989982,
+  "triangles": 887,
+  "sourceBytes": 5547788,
+  "bytes": 13056,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "mirror_bathroom_a01",
+  "group": "facility",
+  "sourceTriangles": 53794,
+  "triangles": 393,
+  "sourceBytes": 594748,
+  "bytes": 7008,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "modular_warehouse_h10m_center_a01",
+  "group": "facility",
+  "sourceTriangles": 157647,
+  "triangles": 5526,
+  "sourceBytes": 4091240,
+  "bytes": 84272,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "modular_warehouse_h10m_corner_in_a01",
+  "group": "facility",
+  "sourceTriangles": 453836,
+  "triangles": 1669,
+  "sourceBytes": 6472492,
+  "bytes": 28464,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "modular_warehouse_h10m_corner_out_a01",
+  "group": "facility",
+  "sourceTriangles": 698633,
+  "triangles": 5398,
+  "sourceBytes": 10083916,
+  "bytes": 85740,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "modular_warehouse_h10m_straight_a04",
+  "group": "facility",
+  "sourceTriangles": 313764,
+  "triangles": 1864,
+  "sourceBytes": 5734656,
+  "bytes": 30672,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "pipe_plastic_black_b06",
+  "group": "facility",
+  "sourceTriangles": 68976,
+  "triangles": 816,
+  "sourceBytes": 618584,
+  "bytes": 11684,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "pipe_plastic_gray_b06",
+  "group": "facility",
+  "sourceTriangles": 68976,
+  "triangles": 813,
+  "sourceBytes": 614668,
+  "bytes": 11644,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "pipe_plastic_gray_b08",
+  "group": "facility",
+  "sourceTriangles": 46888,
+  "triangles": 880,
+  "sourceBytes": 477688,
+  "bytes": 12668,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "power_battery_9v_a01",
+  "group": "facility",
+  "sourceTriangles": 17578,
+  "triangles": 1981,
+  "sourceBytes": 275636,
+  "bytes": 30740,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "power_battery_9v_case_a01",
+  "group": "facility",
+  "sourceTriangles": 92174,
+  "triangles": 417,
+  "sourceBytes": 638380,
+  "bytes": 7120,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "sanitary_sink_wallMounted_a01",
+  "group": "facility",
+  "sourceTriangles": 29020,
+  "triangles": 354,
+  "sourceBytes": 352600,
+  "bytes": 6136,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "sanitary_toilet_wallMounted_a01",
+  "group": "facility",
+  "sourceTriangles": 132592,
+  "triangles": 1537,
+  "sourceBytes": 1065048,
+  "bytes": 21704,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "sanitary_urinal_wallMounted_a01",
+  "group": "facility",
+  "sourceTriangles": 46444,
+  "triangles": 868,
+  "sourceBytes": 435856,
+  "bytes": 12444,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "structure_beam_a01",
+  "group": "facility",
+  "sourceTriangles": 11732,
+  "triangles": 493,
+  "sourceBytes": 807712,
+  "bytes": 8212,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "structure_beam_center_a01",
+  "group": "facility",
+  "sourceTriangles": 30266,
+  "triangles": 1967,
+  "sourceBytes": 972700,
+  "bytes": 27436,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "structure_beam_center_a02",
+  "group": "facility",
+  "sourceTriangles": 20549,
+  "triangles": 989,
+  "sourceBytes": 877028,
+  "bytes": 14792,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "structure_beam_center_a03",
+  "group": "facility",
+  "sourceTriangles": 15042,
+  "triangles": 495,
+  "sourceBytes": 826984,
+  "bytes": 8204,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "structure_beam_center_a04",
+  "group": "facility",
+  "sourceTriangles": 26058,
+  "triangles": 1954,
+  "sourceBytes": 932364,
+  "bytes": 27344,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "structure_beam_center_b01",
+  "group": "facility",
+  "sourceTriangles": 1648,
+  "triangles": 298,
+  "sourceBytes": 46764,
+  "bytes": 4656,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "structure_beam_center_b02",
+  "group": "facility",
+  "sourceTriangles": 3812,
+  "triangles": 298,
+  "sourceBytes": 63856,
+  "bytes": 4648,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "structure_beam_center_b03",
+  "group": "facility",
+  "sourceTriangles": 3148,
+  "triangles": 300,
+  "sourceBytes": 58316,
+  "bytes": 4660,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "structure_beam_mount_b01",
+  "group": "facility",
+  "sourceTriangles": 17670,
+  "triangles": 497,
+  "sourceBytes": 172612,
+  "bytes": 7384,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "structure_beam_wallMount_b01",
+  "group": "facility",
+  "sourceTriangles": 28060,
+  "triangles": 488,
+  "sourceBytes": 423596,
+  "bytes": 7360,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "structure_ceiling_a01",
+  "group": "facility",
+  "sourceTriangles": 12564,
+  "triangles": 278,
+  "sourceBytes": 317904,
+  "bytes": 5008,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "structure_wall_column_a01",
+  "group": "facility",
+  "sourceTriangles": 9486,
+  "triangles": 283,
+  "sourceBytes": 646548,
+  "bytes": 4852,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "structure_wall_corner_a01",
+  "group": "facility",
+  "sourceTriangles": 192554,
+  "triangles": 434,
+  "sourceBytes": 3083656,
+  "bytes": 7500,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "structure_wall_entrance_a01",
+  "group": "facility",
+  "sourceTriangles": 451064,
+  "triangles": 1637,
+  "sourceBytes": 6219996,
+  "bytes": 25728,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "structure_wall_straight_a01",
+  "group": "facility",
+  "sourceTriangles": 102882,
+  "triangles": 842,
+  "sourceBytes": 2352760,
+  "bytes": 13224,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "toilet_a01",
+  "group": "facility",
+  "sourceTriangles": 156118,
+  "triangles": 860,
+  "sourceBytes": 1153816,
+  "bytes": 12612,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "ventilation_ceilingFan_hvls_a01",
+  "group": "facility",
+  "sourceTriangles": 377564,
+  "triangles": 1546,
+  "sourceBytes": 3820372,
+  "bytes": 22204,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "ventilation_exhaustExtractor_hoseReel_a01",
+  "group": "facility",
+  "sourceTriangles": 767235,
+  "triangles": 5959,
+  "sourceBytes": 6000264,
+  "bytes": 79316,
+  "depthMatch": 0.912
+ },
+ {
+  "name": "ventilation_exhaustExtractor_portable_a01",
+  "group": "facility",
+  "sourceTriangles": 971539,
+  "triangles": 33865,
+  "sourceBytes": 6106652,
+  "bytes": 421276,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "warehouse_h10m_corner_in_a01",
+  "group": "facility",
+  "sourceTriangles": 1181317,
+  "triangles": 4012,
+  "sourceBytes": 13447992,
+  "bytes": 67248,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "warehouse_h10m_straight_90_a04",
+  "group": "facility",
+  "sourceTriangles": 1033307,
+  "triangles": 4564,
+  "sourceBytes": 12601156,
+  "bytes": 72964,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "warehouse_h10m_straight_a04",
+  "group": "facility",
+  "sourceTriangles": 1041518,
+  "triangles": 4552,
+  "sourceBytes": 12243496,
+  "bytes": 73076,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "washBasin_a01",
+  "group": "facility",
+  "sourceTriangles": 22586,
+  "triangles": 482,
+  "sourceBytes": 203760,
+  "bytes": 7508,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "washBasin_long_a01",
+  "group": "facility",
+  "sourceTriangles": 27860,
+  "triangles": 428,
+  "sourceBytes": 252776,
+  "bytes": 7024,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "water_cooler_a01",
+  "group": "facility",
+  "sourceTriangles": 94889,
+  "triangles": 3836,
+  "sourceBytes": 1058344,
+  "bytes": 57184,
+  "depthMatch": 0.985
  }
 ]
