@@ -1,0 +1,92 @@
+[
+ {
+  "name": "food_beverage_beerBottle_a01",
+  "group": "food",
+  "sourceTriangles": 8856,
+  "triangles": 300,
+  "sourceBytes": 124876,
+  "bytes": 4932,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_eggplant_a01",
+  "group": "food",
+  "sourceTriangles": 1884,
+  "triangles": 500,
+  "sourceBytes": 137448,
+  "bytes": 7396,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "box_cardboard_a01",
+  "group": "packaging",
+  "sourceTriangles": 554,
+  "triangles": 300,
+  "sourceBytes": 55852,
+  "bytes": 4720,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "drum_plastic_blue_a01",
+  "group": "packaging",
+  "sourceTriangles": 27858,
+  "triangles": 498,
+  "sourceBytes": 235812,
+  "bytes": 7156,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "pallet_a01",
+  "group": "logistics",
+  "sourceTriangles": 2052,
+  "triangles": 300,
+  "sourceBytes": 248648,
+  "bytes": 5124,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "rack_bulk_storage_a03",
+  "group": "logistics",
+  "sourceTriangles": 323200,
+  "triangles": 5846,
+  "sourceBytes": 3471016,
+  "bytes": 62732,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "vehicle_forklift_blue_a01",
+  "group": "logistics",
+  "sourceTriangles": 329784,
+  "triangles": 5026,
+  "sourceBytes": 2550780,
+  "bytes": 96228,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "powerTool_drill_b01",
+  "group": "tools",
+  "sourceTriangles": 151101,
+  "triangles": 1684,
+  "sourceBytes": 1202716,
+  "bytes": 22548,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "engineAssembly_v8_engine_a01",
+  "group": "automotive",
+  "sourceTriangles": 958715,
+  "triangles": 7611,
+  "sourceBytes": 7396128,
+  "bytes": 99088,
+  "depthMatch": 0.916
+ },
+ {
+  "name": "chair_office_fabric_manager_a01",
+  "group": "furniture",
+  "sourceTriangles": 91424,
+  "triangles": 1963,
+  "sourceBytes": 1719156,
+  "bytes": 27468,
+  "depthMatch": 0.965
+ }
+]

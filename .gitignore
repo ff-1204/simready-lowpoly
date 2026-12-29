@@ -1,0 +1,3 @@
+node_modules/
+# 원본 모델과 텍스처가 통째로 들어 있는 로컬 확인용 화면 (24MB)
+compare.html
