@@ -88,5 +88,599 @@
   "sourceBytes": 1719156,
   "bytes": 27468,
   "depthMatch": 0.965
+ },
+ {
+  "name": "bin_waste_a01",
+  "group": "cleaning",
+  "sourceTriangles": 44276,
+  "triangles": 876,
+  "sourceBytes": 370736,
+  "bytes": 13692,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "bin_waste_a02",
+  "group": "cleaning",
+  "sourceTriangles": 44703,
+  "triangles": 884,
+  "sourceBytes": 371316,
+  "bytes": 13768,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "bin_waste_a03",
+  "group": "cleaning",
+  "sourceTriangles": 44727,
+  "triangles": 882,
+  "sourceBytes": 396048,
+  "bytes": 13828,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "bin_waste_a04",
+  "group": "cleaning",
+  "sourceTriangles": 44751,
+  "triangles": 881,
+  "sourceBytes": 395364,
+  "bytes": 13796,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "bin_waste_b01",
+  "group": "cleaning",
+  "sourceTriangles": 13769,
+  "triangles": 411,
+  "sourceBytes": 208192,
+  "bytes": 7304,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "bucket_mop_a01",
+  "group": "cleaning",
+  "sourceTriangles": 351982,
+  "triangles": 7234,
+  "sourceBytes": 3192064,
+  "bytes": 105144,
+  "depthMatch": 0.945
+ },
+ {
+  "name": "bucket_mop_yellow_b01",
+  "group": "cleaning",
+  "sourceTriangles": 33236,
+  "triangles": 1629,
+  "sourceBytes": 288668,
+  "bytes": 22352,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "cleaning_abrasivePowder_a01",
+  "group": "cleaning",
+  "sourceTriangles": 32504,
+  "triangles": 1238,
+  "sourceBytes": 319232,
+  "bytes": 19824,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "cleaning_barSoap_a01",
+  "group": "cleaning",
+  "sourceTriangles": 6024,
+  "triangles": 500,
+  "sourceBytes": 118936,
+  "bytes": 8176,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "cleaning_barSoap_b01",
+  "group": "cleaning",
+  "sourceTriangles": 6855,
+  "triangles": 500,
+  "sourceBytes": 60460,
+  "bytes": 7540,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "cleaning_barSoap_c01",
+  "group": "cleaning",
+  "sourceTriangles": 6208,
+  "triangles": 500,
+  "sourceBytes": 63676,
+  "bytes": 7144,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "cleaning_barSoap_d01",
+  "group": "cleaning",
+  "sourceTriangles": 9288,
+  "triangles": 500,
+  "sourceBytes": 73692,
+  "bytes": 7140,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "cleaning_brush_a01",
+  "group": "cleaning",
+  "sourceTriangles": 203554,
+  "triangles": 6647,
+  "sourceBytes": 1631620,
+  "bytes": 111288,
+  "depthMatch": 0.861
+ },
+ {
+  "name": "cleaning_bucket_iron_a01",
+  "group": "cleaning",
+  "sourceTriangles": 84498,
+  "triangles": 997,
+  "sourceBytes": 559284,
+  "bytes": 13324,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "cleaning_bucket_painted_a01",
+  "group": "cleaning",
+  "sourceTriangles": 84498,
+  "triangles": 1000,
+  "sourceBytes": 585076,
+  "bytes": 13268,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "cleaning_caddy_a01",
+  "group": "cleaning",
+  "sourceTriangles": 29292,
+  "triangles": 500,
+  "sourceBytes": 124416,
+  "bytes": 7044,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "cleaning_cloth_a01",
+  "group": "cleaning",
+  "sourceTriangles": 107211,
+  "triangles": 231,
+  "sourceBytes": 1230476,
+  "bytes": 4416,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "cleaning_cloth_a02",
+  "group": "cleaning",
+  "sourceTriangles": 107720,
+  "triangles": 303,
+  "sourceBytes": 1254636,
+  "bytes": 5332,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "cleaning_dishSoap_a01",
+  "group": "cleaning",
+  "sourceTriangles": 88328,
+  "triangles": 2971,
+  "sourceBytes": 587404,
+  "bytes": 40612,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "cleaning_soapDispenser_a01",
+  "group": "cleaning",
+  "sourceTriangles": 81848,
+  "triangles": 2906,
+  "sourceBytes": 558008,
+  "bytes": 38872,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "cleaning_soapDispenser_a02",
+  "group": "cleaning",
+  "sourceTriangles": 17871,
+  "triangles": 722,
+  "sourceBytes": 196028,
+  "bytes": 12292,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "cleaning_soapDispenser_b01",
+  "group": "cleaning",
+  "sourceTriangles": 18780,
+  "triangles": 563,
+  "sourceBytes": 215056,
+  "bytes": 9344,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "cleaning_soapDispenser_c01",
+  "group": "cleaning",
+  "sourceTriangles": 15406,
+  "triangles": 679,
+  "sourceBytes": 189496,
+  "bytes": 10640,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "cleaning_soapDispenser_d01",
+  "group": "cleaning",
+  "sourceTriangles": 12430,
+  "triangles": 346,
+  "sourceBytes": 130564,
+  "bytes": 5880,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "cleaning_soapDispenser_e01",
+  "group": "cleaning",
+  "sourceTriangles": 13757,
+  "triangles": 1152,
+  "sourceBytes": 169016,
+  "bytes": 16992,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "cleaning_sponge_b01",
+  "group": "cleaning",
+  "sourceTriangles": 10166,
+  "triangles": 300,
+  "sourceBytes": 239732,
+  "bytes": 4984,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "cleaning_sponge_c01",
+  "group": "cleaning",
+  "sourceTriangles": 3552,
+  "triangles": 300,
+  "sourceBytes": 183428,
+  "bytes": 5232,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "cleaning_sponge_e01",
+  "group": "cleaning",
+  "sourceTriangles": 10170,
+  "triangles": 298,
+  "sourceBytes": 204756,
+  "bytes": 5124,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "cleaning_sponge_f01",
+  "group": "cleaning",
+  "sourceTriangles": 4800,
+  "triangles": 300,
+  "sourceBytes": 181080,
+  "bytes": 4776,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "cleaning_sponge_g01",
+  "group": "cleaning",
+  "sourceTriangles": 3184,
+  "triangles": 300,
+  "sourceBytes": 218720,
+  "bytes": 4984,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "cleaning_sponge_h01",
+  "group": "cleaning",
+  "sourceTriangles": 12272,
+  "triangles": 286,
+  "sourceBytes": 264100,
+  "bytes": 4836,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "cleaning_squeegee_a01",
+  "group": "cleaning",
+  "sourceTriangles": 106500,
+  "triangles": 1850,
+  "sourceBytes": 741672,
+  "bytes": 25020,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "cleaning_towel_a01",
+  "group": "cleaning",
+  "sourceTriangles": 96568,
+  "triangles": 893,
+  "sourceBytes": 671552,
+  "bytes": 12396,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "cleaning_windowSpray_a01",
+  "group": "cleaning",
+  "sourceTriangles": 66998,
+  "triangles": 2749,
+  "sourceBytes": 484624,
+  "bytes": 37300,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "cleaning_wipes_a01",
+  "group": "cleaning",
+  "sourceTriangles": 113624,
+  "triangles": 825,
+  "sourceBytes": 718640,
+  "bytes": 12752,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "fixture_napkinDisposal_wallMounted_a01",
+  "group": "cleaning",
+  "sourceTriangles": 25278,
+  "triangles": 257,
+  "sourceBytes": 177248,
+  "bytes": 4380,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "furniture_trashBin_lid_a01",
+  "group": "cleaning",
+  "sourceTriangles": 28840,
+  "triangles": 400,
+  "sourceBytes": 291784,
+  "bytes": 6316,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "hopper_dumpling_steel_blue_a04",
+  "group": "cleaning",
+  "sourceTriangles": 71382,
+  "triangles": 487,
+  "sourceBytes": 1250252,
+  "bytes": 8176,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "hopper_dumpling_steel_red_a07",
+  "group": "cleaning",
+  "sourceTriangles": 69844,
+  "triangles": 299,
+  "sourceBytes": 1229536,
+  "bytes": 5748,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "hopper_dumpling_steel_red_a08",
+  "group": "cleaning",
+  "sourceTriangles": 70272,
+  "triangles": 290,
+  "sourceBytes": 1237688,
+  "bytes": 5644,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "prop_cleaning_barSoap_b01",
+  "group": "cleaning",
+  "sourceTriangles": 6855,
+  "triangles": 500,
+  "sourceBytes": 60480,
+  "bytes": 7540,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "prop_cleaning_barSoap_c01",
+  "group": "cleaning",
+  "sourceTriangles": 6208,
+  "triangles": 500,
+  "sourceBytes": 63696,
+  "bytes": 7144,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "purifier_clothes_a01",
+  "group": "cleaning",
+  "sourceTriangles": 262141,
+  "triangles": 499,
+  "sourceBytes": 2431556,
+  "bytes": 8640,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "purifier_clothes_a02",
+  "group": "cleaning",
+  "sourceTriangles": 519300,
+  "triangles": 504,
+  "sourceBytes": 4230744,
+  "bytes": 8620,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "trashCan_domed_blue_b01",
+  "group": "cleaning",
+  "sourceTriangles": 7330,
+  "triangles": 794,
+  "sourceBytes": 384756,
+  "bytes": 11732,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "trashCan_fireResistant_a03",
+  "group": "cleaning",
+  "sourceTriangles": 3680,
+  "triangles": 300,
+  "sourceBytes": 33892,
+  "bytes": 4700,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "trashCan_office_beige_a03",
+  "group": "cleaning",
+  "sourceTriangles": 15424,
+  "triangles": 300,
+  "sourceBytes": 96864,
+  "bytes": 4700,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "trashCan_office_black_a03",
+  "group": "cleaning",
+  "sourceTriangles": 15424,
+  "triangles": 300,
+  "sourceBytes": 100048,
+  "bytes": 4700,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "trashCan_office_gray_a03",
+  "group": "cleaning",
+  "sourceTriangles": 15424,
+  "triangles": 300,
+  "sourceBytes": 108864,
+  "bytes": 4700,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "trashCan_safety_black_a01",
+  "group": "cleaning",
+  "sourceTriangles": 22052,
+  "triangles": 499,
+  "sourceBytes": 138096,
+  "bytes": 7512,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "trashCan_thin_gray_a03",
+  "group": "cleaning",
+  "sourceTriangles": 241350,
+  "triangles": 2906,
+  "sourceBytes": 1700144,
+  "bytes": 39692,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "trashCan_wheeled_black_a01",
+  "group": "cleaning",
+  "sourceTriangles": 88262,
+  "triangles": 1786,
+  "sourceBytes": 801516,
+  "bytes": 24588,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "trashCan_wheeled_green_a01",
+  "group": "cleaning",
+  "sourceTriangles": 88246,
+  "triangles": 1783,
+  "sourceBytes": 761120,
+  "bytes": 24500,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "trash_a01",
+  "group": "cleaning",
+  "sourceTriangles": 46600,
+  "triangles": 616,
+  "sourceBytes": 1132976,
+  "bytes": 11440,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "trash_a02",
+  "group": "cleaning",
+  "sourceTriangles": 54478,
+  "triangles": 517,
+  "sourceBytes": 1135500,
+  "bytes": 10164,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "trash_a03",
+  "group": "cleaning",
+  "sourceTriangles": 61106,
+  "triangles": 1340,
+  "sourceBytes": 1173620,
+  "bytes": 22160,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "trolley_cleaning_a01",
+  "group": "cleaning",
+  "sourceTriangles": 197102,
+  "triangles": 5519,
+  "sourceBytes": 2327328,
+  "bytes": 69392,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "trolley_cleaning_b01",
+  "group": "cleaning",
+  "sourceTriangles": 184909,
+  "triangles": 7801,
+  "sourceBytes": 1172012,
+  "bytes": 104216,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "wasteManagement_oilyWasteCan_fireSafe_a01",
+  "group": "cleaning",
+  "sourceTriangles": 9558,
+  "triangles": 493,
+  "sourceBytes": 108296,
+  "bytes": 7420,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "wasteManagement_oilyWasteCan_metal_a01",
+  "group": "cleaning",
+  "sourceTriangles": 85807,
+  "triangles": 4127,
+  "sourceBytes": 758740,
+  "bytes": 58336,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "wasteManagement_recyclingBin_multiStream_a01",
+  "group": "cleaning",
+  "sourceTriangles": 38734,
+  "triangles": 742,
+  "sourceBytes": 341380,
+  "bytes": 10704,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "wasteManagement_trashBin_wheeled_a01",
+  "group": "cleaning",
+  "sourceTriangles": 303489,
+  "triangles": 820,
+  "sourceBytes": 2086696,
+  "bytes": 11876,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "wasteManagement_trashCan_roundPlastic_a01",
+  "group": "cleaning",
+  "sourceTriangles": 74872,
+  "triangles": 1608,
+  "sourceBytes": 589472,
+  "bytes": 23816,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "waste_recycling_container_a01",
+  "group": "cleaning",
+  "sourceTriangles": 171334,
+  "triangles": 984,
+  "sourceBytes": 1020888,
+  "bytes": 13508,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "waste_recycling_container_b01",
+  "group": "cleaning",
+  "sourceTriangles": 403493,
+  "triangles": 1635,
+  "sourceBytes": 2781216,
+  "bytes": 22328,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "waste_recycling_container_c01",
+  "group": "cleaning",
+  "sourceTriangles": 27944,
+  "triangles": 996,
+  "sourceBytes": 266732,
+  "bytes": 14008,
+  "depthMatch": 0.979
  }
 ]

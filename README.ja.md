@@ -2,7 +2,7 @@
 
 [English](README.md) | [한국어](README.ko.md) | 日本語
 
-NVIDIA SimReady の3Dモデル10点をローポリ化したファイルです。17.14 MB を 337.4 KB に縮小しました。テクスチャを使わず頂点カラーだけを持つGLBなので、three.js など `KHR_mesh_quantization` に対応した glTF 2.0 ビューアーでそのまま開けます。
+NVIDIA SimReady の3Dモデル76点をローポリ化したファイルです。64.3 MB を 1.6 MB に縮小しました。テクスチャを使わず頂点カラーだけを持つGLBなので、three.js など `KHR_mesh_quantization` に対応した glTF 2.0 ビューアーでそのまま開けます。
 
 ![左が元のモデル、右がローポリ](compare.png)
 
@@ -24,41 +24,30 @@ NVIDIA SimReady の3Dモデル10点をローポリ化したファイルです。
 - 三角形の数を減らし、外側から見えない面を削除
 - テクスチャと法線を削除し、色を頂点に保存
 - すべての部品を1つのメッシュに統合し、ジョイント、質量、衝突判定のデータを削除
-- ビール瓶のガラスを不透明にし、ラベルを除外
+- 透過率の低いガラスを不透明に変更し、ラベルや印刷はぼかすか除外
 
 ## モデル
 
-| 分類 | モデル | 三角形 | サイズ |
-|---|---|---|---|
-| 食品・飲料 | [ビール瓶](lowpoly/food/food_beverage_beerBottle_a01.glb) | 8,856 → 300 | 124.9 KB → 4.9 KB |
-| 食品・飲料 | [ナス](lowpoly/food/food_produce_eggplant_a01.glb) | 1,884 → 500 | 137.4 KB → 7.4 KB |
-| 梱包・容器 | [段ボール箱](lowpoly/packaging/box_cardboard_a01.glb) | 554 → 300 | 55.9 KB → 4.7 KB |
-| 梱包・容器 | [プラスチックドラム](lowpoly/packaging/drum_plastic_blue_a01.glb) | 27,858 → 498 | 235.8 KB → 7.2 KB |
-| 物流・保管 | [パレット](lowpoly/logistics/pallet_a01.glb) | 2,052 → 300 | 248.6 KB → 5.1 KB |
-| 物流・保管 | [大型ラック](lowpoly/logistics/rack_bulk_storage_a03.glb) | 323,200 → 5,846 | 3.47 MB → 62.7 KB |
-| 物流・保管 | [フォークリフト](lowpoly/logistics/vehicle_forklift_blue_a01.glb) | 329,784 → 5,026 | 2.55 MB → 96.2 KB |
-| 工具・整備 | [電動ドリル](lowpoly/tools/powerTool_drill_b01.glb) | 151,101 → 1,684 | 1.20 MB → 22.5 KB |
-| 自動車部品 | [V8エンジン](lowpoly/automotive/engineAssembly_v8_engine_a01.glb) | 958,715 → 7,611 | 7.40 MB → 99.1 KB |
-| 家具・オフィス | [オフィスチェア](lowpoly/furniture/chair_office_fabric_manager_a01.glb) | 91,424 → 1,963 | 1.72 MB → 27.5 KB |
+モデルごとのサイズと三角形の数は [lowpoly/report.json](lowpoly/report.json) にあります。
 
 ## 分類
 
-[catalog.csv](catalog.csv) に、元のデータセットの全2,595モデルを12の分類に整理しました。ローポリのファイルは上記の10点のみです。
+[catalog.csv](catalog.csv) に、元のデータセットの全2,595モデルを12の分類に整理しました。ローポリ化は分類ごとに順次進めています。
 
-| フォルダー | 分類 | 元のモデル数 | 収録数 |
-|---|---|---:|---:|
-| `food` | 食品・飲料 | 531 | 2 |
-| `kitchen` | キッチン・食器 | 225 | 0 |
-| `packaging` | 梱包・容器 | 255 | 2 |
-| `logistics` | 物流・保管 | 157 | 3 |
-| `tools` | 工具・整備 | 403 | 1 |
-| `automotive` | 自動車部品 | 283 | 1 |
-| `medical` | 医療 | 215 | 0 |
-| `furniture` | 家具・オフィス | 78 | 1 |
-| `safety` | 安全・標識 | 95 | 0 |
-| `cleaning` | 清掃・廃棄物 | 66 | 0 |
-| `facility` | 建築・設備 | 110 | 0 |
-| `hobby` | 文具・画材・その他 | 177 | 0 |
+| フォルダー | 分類 | 元のモデル数 | 収録数 | サイズ | プレビュー |
+|---|---|---:|---:|---:|---|
+| `food` | 食品・飲料 | 531 | 2 | 12 KB | - |
+| `kitchen` | キッチン・食器 | 225 | 0 | - | - |
+| `packaging` | 梱包・容器 | 255 | 2 | 12 KB | - |
+| `logistics` | 物流・保管 | 157 | 3 | 164 KB | - |
+| `tools` | 工具・整備 | 403 | 1 | 23 KB | - |
+| `automotive` | 自動車部品 | 283 | 1 | 99 KB | - |
+| `medical` | 医療 | 215 | 0 | - | - |
+| `furniture` | 家具・オフィス | 78 | 1 | 27 KB | - |
+| `safety` | 安全・標識 | 95 | 0 | - | - |
+| `cleaning` | 清掃・廃棄物 | 66 | 66 | 1.2 MB | [表示](preview/cleaning.png) |
+| `facility` | 建築・設備 | 110 | 0 | - | - |
+| `hobby` | 文具・画材・その他 | 177 | 0 | - | - |
 
 ## 注意事項
 

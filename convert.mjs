@@ -1,9 +1,9 @@
-// 사용: node convert.mjs <원본 glb 폴더> <결과 폴더>
+// 사용: node convert.mjs <원본 glb 폴더> <결과 폴더> [변환할 이름 목록 파일] [report 파일 이름]
 import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';
 import {MeshoptDecoder,MeshoptSimplifier as MS} from 'meshoptimizer';import sharp from 'sharp';import fs from 'fs';import path from 'path';import zlib from 'zlib';
 await MeshoptDecoder.ready;await MS.ready;
-const [,,IN,OUT]=process.argv;fs.mkdirSync(OUT,{recursive:true});
-const TIERS=[300,500,1000,2000,3000,4000,6000,8000],MAXERR=0.012,MINIOU=0.96,VIEWS=80,RES=512;
+const [,,IN,OUT,LIST,REP='report.json']=process.argv;const only=LIST&&new Set(fs.readFileSync(LIST,'utf8').split(/\s+/).filter(Boolean));fs.mkdirSync(OUT,{recursive:true});
+const TIERS=[300,500,1000,2000,3000,4000,6000,8000],MINIOU=0.96,MINCOL=.93,COLTIER=2000,LAYERED=.9,LAYERFIT=.985,LAYERTIER=6000,CW=+(process.env.CW??.2),VIEWS=80,RES=512;
 const io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.decoder':MeshoptDecoder});
 const lin=c=>c<=.04045?c/12.92:((c+.055)/1.055)**2.4;
 const LUT=Float32Array.from({length:256},(_,i)=>lin(i/255));
@@ -28,6 +28,21 @@ async function load(f){ // 모든 부품을 한 좌표계로 합치고 (위치, 
         if(id[a]===id[b]||id[b]===id[d]||id[a]===id[d])continue;idx.push(id[a],id[b],id[d]);tris.push(uv[a*2],uv[a*2+1],uv[b*2],uv[b*2+1],uv[d*2],uv[d*2+1])}}}
   return {pos:Float32Array.from(pos),mat:Int32Array.from(mat),idx:Uint32Array.from(idx),uv:Float32Array.from(tris),mats}}
 
+function subdivide(g){ // 텍스처가 있는 긴 면을 나눠, 라벨 같은 무늬의 경계에도 꼭짓점이 생기게 한다
+  let {idx,uv}=g;const pos=[...g.pos],mat=[...g.mat],lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];for(let i=0;i<pos.length;i++){const k=i%3;if(pos[i]<lo[k])lo[k]=pos[i];if(pos[i]>hi[k])hi[k]=pos[i]}
+  const lim=(Math.hypot(...hi.map((h,k)=>h-lo[k]))/2*.1)**2;
+  const varied=g.mats.map(o=>{if(!o.t)return false;const n=o.t.length/3,m=[0,0,0],q=[0,0,0];for(let i=0;i<4000;i++){const j=Math.floor(i/4000*n)*3;for(let k=0;k<3;k++){m[k]+=o.t[j+k]/4000;q[k]+=o.t[j+k]**2/4000}}return m.some((v,k)=>q[k]-v*v>60)});
+  for(let it=0;it<6;it++){const mid=new Map(),ni=[],nu=[];let did=0;const len=(a,b)=>(pos[a*3]-pos[b*3])**2+(pos[a*3+1]-pos[b*3+1])**2+(pos[a*3+2]-pos[b*3+2])**2;
+    const M=(a,b)=>{const k=a<b?a*4194304+b:b*4194304+a;let v=mid.get(k);if(v===undefined){v=mat.length;mid.set(k,v);mat.push(mat[a]);for(let j=0;j<3;j++)pos.push((pos[a*3+j]+pos[b*3+j])/2)}return v};
+    for(let t=0;t<idx.length/3;t++){const V=[idx[t*3],idx[t*3+1],idx[t*3+2]],U=[0,1,2].map(k=>[uv[t*6+k*2],uv[t*6+k*2+1]]);const S=varied[mat[V[0]]]?[0,1,2].map(i=>len(V[i],V[(i+1)%3])>lim):[false,false,false],n=S[0]+S[1]+S[2];
+      const put=(...c)=>{for(const [v,u] of c){ni.push(v);nu.push(u[0],u[1])}},C=i=>[V[i%3],U[i%3]],H=i=>{const a=i%3,b=(i+1)%3;return [M(V[a],V[b]),[(U[a][0]+U[b][0])/2,(U[a][1]+U[b][1])/2]]};
+      if(!n){put(C(0),C(1),C(2));continue}did++;
+      if(n===3){const a=H(0),b=H(1),c=H(2);put(C(0),a,c);put(a,C(1),b);put(c,b,C(2));put(a,b,c)}
+      else if(n===1){const i=S.indexOf(true),h=H(i);put(C(i),h,C(i+2));put(h,C(i+1),C(i+2))}
+      else{const i=(S.indexOf(false)+1)%3,a=H(i),b=H(i+1);put(a,C(i+1),b);put(C(i),a,b);put(C(i),b,C(i+2))}}
+    idx=Uint32Array.from(ni);uv=Float32Array.from(nu);if(!did||idx.length>9e6)break}
+  return {...g,idx,uv,pos:Float32Array.from(pos),mat:Int32Array.from(mat)}}
+
 function visible(g){ // 여러 방향에서 그려 보고 한 번이라도 보인 삼각형만 남긴다
   const {pos,idx,mats,mat}=g,nt=idx.length/3,seen=new Uint8Array(nt),hit=new Uint8Array(nt),last=new Int16Array(nt).fill(-1),nv=pos.length/3;
   const c=[0,0,0],lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];for(let i=0;i<nv;i++)for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],pos[i*3+k]);hi[k]=Math.max(hi[k],pos[i*3+k])}
@@ -51,16 +66,17 @@ function visible(g){ // 여러 방향에서 그려 보고 한 번이라도 보�
   const key=v=>[0,1,2].map(k=>Math.round(pos[v*3+k]*2e4)).join(),on=new Set(),shell=t=>{const o=mats[mat[idx[t*3]]];return o.shell&&!o.glass};
   for(let t=0;t<nt;t++)if(shell(t))for(let k=0;k<3;k++)on.add(key(idx[t*3+k]));
   if(on.size)for(let t=0;t<nt;t++)if(!mats[mat[idx[t*3]]].shell&&[0,1,2].every(k=>on.has(key(idx[t*3+k]))))seen[t]=0;
-  return {seen,lo,hi}}
+  return {seen,hit,lo,hi}}
 
-function masks(g,idx,lo,hi){ // 14방향 깊이 그림
+function masks(g,idx,lo,hi,col){ // 14방향 깊이 그림. col(꼭짓점 색)을 주면 유리를 뺀 색 그림
   const c=hi.map((h,k)=>(h+lo[k])/2),R=Math.hypot(...hi.map((h,k)=>h-lo[k]))/2,s=RES/2/R,out=[],p=g.pos;
-  for(let q=0;q<14;q++){const y=1-2*(q+.5)/14,r=Math.sqrt(1-y*y),a=q*2.39996323,d=[r*Math.cos(a),y,r*Math.sin(a)];let X=[d[2],0,-d[0]];const l=Math.hypot(...X);X=X.map(v=>v/l);const Y=[d[1]*X[2]-d[2]*X[1],d[2]*X[0]-d[0]*X[2],d[0]*X[1]-d[1]*X[0]];const M=new Float32Array(RES*RES).fill(-9);
+  for(let q=0;q<14;q++){const y=1-2*(q+.5)/14,r=Math.sqrt(1-y*y),a=q*2.39996323,d=[r*Math.cos(a),y,r*Math.sin(a)];let X=[d[2],0,-d[0]];const l=Math.hypot(...X);X=X.map(v=>v/l);const Y=[d[1]*X[2]-d[2]*X[1],d[2]*X[0]-d[0]*X[2],d[0]*X[1]-d[1]*X[0]];const M=new Float32Array(RES*RES).fill(-9),K=col&&new Uint8Array(RES*RES*3);
     const pr=v=>{const x=p[v*3]-c[0],y=p[v*3+1]-c[1],z=p[v*3+2]-c[2];return [(x*X[0]+y*X[1]+z*X[2])*s+RES/2,(x*Y[0]+y*Y[1]+z*Y[2])*s+RES/2,(x*d[0]+y*d[1]+z*d[2])/R]};
-    for(let t=0;t<idx.length;t+=3){const [ax,ay,az]=pr(idx[t]),[bx,by,bz]=pr(idx[t+1]),[cx,cy,cz]=pr(idx[t+2]),ar=(bx-ax)*(cy-ay)-(by-ay)*(cx-ax);if(Math.abs(ar)<1e-6)continue;
+    for(let t=0;t<idx.length;t+=3){if(col&&g.mats[g.mat[idx[t]]].glass)continue;const [ax,ay,az]=pr(idx[t]),[bx,by,bz]=pr(idx[t+1]),[cx,cy,cz]=pr(idx[t+2]),ar=(bx-ax)*(cy-ay)-(by-ay)*(cx-ax);if(Math.abs(ar)<1e-6)continue;
       const x0=Math.max(0,Math.ceil(Math.min(ax,bx,cx)-.5)),x1=Math.min(RES-1,Math.floor(Math.max(ax,bx,cx)-.5)),y0=Math.max(0,Math.ceil(Math.min(ay,by,cy)-.5)),y1=Math.min(RES-1,Math.floor(Math.max(ay,by,cy)-.5));
-      for(let py=y0;py<=y1;py++)for(let px=x0;px<=x1;px++){const fx=px+.5,fy=py+.5,w1=((fx-ax)*(cy-ay)-(fy-ay)*(cx-ax))/ar,w2=((bx-ax)*(fy-ay)-(by-ay)*(fx-ax))/ar;if(w1>=0&&w2>=0&&w1+w2<=1){const z=az*(1-w1-w2)+bz*w1+cz*w2,o=py*RES+px;if(z>M[o])M[o]=z}}}
-    out.push(M)}return out}
+      for(let py=y0;py<=y1;py++)for(let px=x0;px<=x1;px++){const fx=px+.5,fy=py+.5,w1=((fx-ax)*(cy-ay)-(fy-ay)*(cx-ax))/ar,w2=((bx-ax)*(fy-ay)-(by-ay)*(fx-ax))/ar;if(w1>=0&&w2>=0&&w1+w2<=1){const z=az*(1-w1-w2)+bz*w1+cz*w2,o=py*RES+px;if(z>M[o]){M[o]=z;if(col)for(let k=0;k<3;k++)K[o*3+k]=255*(col[idx[t]*3+k]*(1-w1-w2)+col[idx[t+1]*3+k]*w1+col[idx[t+2]*3+k]*w2)}}}}
+    out.push(col?{M,K}:M)}return out}
+const seenColor=(A,B)=>{let bad=0,n=0;A.forEach((a,q)=>{const b=B[q];for(let i=0;i<a.M.length;i++)if(a.M[i]>-9&&b.M[i]>-9){n++;if(Math.max(Math.abs(a.K[i*3]-b.K[i*3]),Math.abs(a.K[i*3+1]-b.K[i*3+1]),Math.abs(a.K[i*3+2]-b.K[i*3+2]))>50)bad++}});return n?1-bad/n:1};
 const iou=(A,B)=>{let i=0,u=0;A.forEach((a,q)=>{const b=B[q];for(let k=0;k<a.length;k++){if(a[k]>-9||b[k]>-9){u++;if(Math.abs(a[k]-b[k])<.03)i++}}});return i/u};
 
 function compact(g,seen){const {idx,uv}=g,ni=[],nu=[];for(let t=0;t<seen.length;t++)if(seen[t]){ni.push(idx[t*3],idx[t*3+1],idx[t*3+2]);for(let k=0;k<6;k++)nu.push(uv[t*6+k])}
@@ -70,49 +86,72 @@ function compact(g,seen){const {idx,uv}=g,ni=[],nu=[];for(let t=0;t<seen.length;
 function sample(o,u,v){let c=[o.f[0],o.f[1],o.f[2]];if(o.t){if(o.x){const [of,sc,r]=o.x;const a=u*sc[0],b=v*sc[1];u=Math.cos(r)*a+Math.sin(r)*b+of[0];v=-Math.sin(r)*a+Math.cos(r)*b+of[1]}
   const x=Math.min(o.w-1,((u%1+1)%1*o.w)|0),y=Math.min(o.h-1,((v%1+1)%1*o.h)|0),i=(y*o.w+x)*3;c=c.map((f,k)=>f*LUT[o.t[i+k]])}return c}
 
-function bake(g,sim){ // 원본 표면에서 색을 뽑아 가장 가까운 새 꼭짓점(같은 재질)에 평균낸다
-  const N=150000,nt=g.idx.length/3,cum=new Float64Array(nt);let tot=0;const p=g.pos;
-  for(let t=0;t<nt;t++){const [a,b,c]=[g.idx[t*3]*3,g.idx[t*3+1]*3,g.idx[t*3+2]*3];const u=[0,1,2].map(k=>p[b+k]-p[a+k]),v=[0,1,2].map(k=>p[c+k]-p[a+k]);tot+=Math.hypot(u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]);cum[t]=tot}
-  const used=[...new Set(sim)],by=new Map();for(const v of used){const m=g.mat[v];(by.get(m)??by.set(m,[]).get(m)).push(v)}
-  const acc=new Map(used.map(v=>[v,[0,0,0,0]]));let seed=1;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;const S=[];let t=0;
-  for(let i=0;i<N;i++){const r=(i+rnd())/N*tot;while(t<nt-1&&cum[t]<r)t++;const m=g.mat[g.idx[t*3]],L=by.get(m);if(!L)continue;let a=rnd(),b=rnd();if(a+b>1){a=1-a;b=1-b}const w=[1-a-b,a,b],q=[0,0,0];let u=0,v=0;
-    for(let k=0;k<3;k++){const V=g.idx[t*3+k]*3;for(let j=0;j<3;j++)q[j]+=p[V+j]*w[k];u+=g.uv[t*6+k*2]*w[k];v+=g.uv[t*6+k*2+1]*w[k]}
-    const c=sample(g.mats[m],u,v);let best=1e9,bv=-1;for(const V of L){const d=(p[V*3]-q[0])**2+(p[V*3+1]-q[1])**2+(p[V*3+2]-q[2])**2;if(d<best){best=d;bv=V}}
-    const o=acc.get(bv);o[0]+=c[0];o[1]+=c[1];o[2]+=c[2];o[3]++;if(i%20===0)S.push([m,...q,...c])}
-  const out=new Map();for(const [v,o] of acc){if(o[3]){out.set(v,[o[0]/o[3],o[1]/o[3],o[2]/o[3]]);continue}let best=1e9,c=g.mats[g.mat[v]].t?[.2,.2,.2]:g.mats[g.mat[v]].f.slice(0,3);for(const s of S)if(s[0]===g.mat[v]){const d=(p[v*3]-s[1])**2+(p[v*3+1]-s[2])**2+(p[v*3+2]-s[3])**2;if(d<best){best=d;c=s.slice(4)}}out.set(v,c)}
-  return out}
+const enc=c=>c.map(v=>Math.sqrt(Math.max(0,Math.min(1,v)))); // 눈에 보이는 밝기에 가깝게
+function surface(g,lo,hi){ // 원본의 보이는 표면에서 색과 방향을 뽑아 격자에 담는다
+  const N=200000,nt=g.idx.length/3,p=g.pos,R=Math.hypot(...hi.map((h,k)=>h-lo[k]))/2,cell=R*.035,cum=new Float64Array(nt),nor=new Float32Array(nt*3);let tot=0;
+  for(let t=0;t<nt;t++){const [a,b,c]=[g.idx[t*3]*3,g.idx[t*3+1]*3,g.idx[t*3+2]*3],n=cross(p,a,b,c),l=Math.hypot(...n);for(let k=0;k<3;k++)nor[t*3+k]=n[k]/(l||1);tot+=l;cum[t]=tot}
+  const P=new Float32Array(N*3),C=new Float32Array(N*3),T=new Int32Array(N),grid=new Map(),mean=new Map();let seed=1,t=0;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const key=(m,x,y,z)=>((m*512+x)*512+y)*512+z,cl=(v,k)=>Math.floor((v-lo[k])/cell)+8;
+  for(let i=0;i<N;i++){const r=(i+rnd())/N*tot;while(t<nt-1&&cum[t]<r)t++;let a=rnd(),b=rnd();if(a+b>1){a=1-a;b=1-b}const w=[1-a-b,a,b];let u=0,v=0;
+    for(let k=0;k<3;k++){const V=g.idx[t*3+k]*3;for(let j=0;j<3;j++)P[i*3+j]+=p[V+j]*w[k];u+=g.uv[t*6+k*2]*w[k];v+=g.uv[t*6+k*2+1]*w[k]}
+    const m=g.mat[g.idx[t*3]],c=sample(g.mats[m],u,v);C.set(c,i*3);T[i]=t;const k=key(m,cl(P[i*3],0),cl(P[i*3+1],1),cl(P[i*3+2],2));let q=grid.get(k);q?q.push(i):grid.set(k,[i]);const o=mean.get(m)??mean.set(m,[0,0,0,0]).get(m);for(let j=0;j<3;j++)o[j]+=c[j];o[3]++}
+  // q 근처(반지름 r)에서 같은 재질, 같은 방향을 본 색의 평균
+  return {cell,has(m,q,n,rr){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++)for(const e of grid.get(key(m,i,j,k))??[])if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2<=rr*rr&&Math.abs(nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2])>.3)return true;return false},at(m,q,n,r=cell){for(const rr of [r,cell*2,cell*5]){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2),s=[0,0,0,0],any=[0,0,0,0];
+      for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++){const L=grid.get(key(m,i,j,k));if(L)for(const e of L){if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2>rr*rr)continue;const o=!n||nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2]>.3?s:any;o[0]+=C[e*3];o[1]+=C[e*3+1];o[2]+=C[e*3+2];o[3]++}}
+      const o=s[3]>=3?s:(rr>cell*4&&any[3]?any:null);if(o)return [o[0]/o[3],o[1]/o[3],o[2]/o[3]]}
+    const o=mean.get(m);return o?[o[0]/o[3],o[1]/o[3],o[2]/o[3]]:g.mats[m].f.slice(0,3)}}}
+function cross(p,a,b,c){const u=[0,1,2].map(k=>p[b+k]-p[a+k]),v=[0,1,2].map(k=>p[c+k]-p[a+k]);return [u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]]}
+
+function paint(g,sim,sf){ // 면의 모서리마다 색을 정하고, 색이 비슷한 것끼리만 꼭짓점을 합친다
+  const p=g.pos,corner=[],by=new Map();let area=0,bad=0;
+  for(let t=0;t<sim.length;t+=3){const V=[sim[t]*3,sim[t+1]*3,sim[t+2]*3],n=cross(p,...V),l=Math.hypot(...n),un=n.map(x=>x/(l||1)),m=g.mat[sim[t]],ce=[0,1,2].map(k=>(p[V[0]+k]+p[V[1]+k]+p[V[2]+k])/3),r=Math.max(sf.cell,Math.min(sf.cell*3,.2*Math.sqrt(l/2)));
+    const cs=V.map((v,i)=>{const c=sf.at(m,[0,1,2].map(k=>p[v+k]*.7+ce[k]*.3),un,r);corner.push(c);(by.get(sim[t+i])??by.set(sim[t+i],[]).get(sim[t+i])).push(t+i);return c});
+    const a=enc(sf.at(m,ce,un,r)),b=enc([0,1,2].map(k=>(cs[0][k]+cs[1][k]+cs[2][k])/3));let e=Math.max(...a.map((x,k)=>Math.abs(x-b[k])));
+    for(let i=0;i<3;i++){const q=[0,1,2].map(k=>(p[V[i]+k]+p[V[(i+1)%3]+k])*.4+ce[k]*.2),a=enc(sf.at(m,q,un,r)),b=enc([0,1,2].map(k=>(cs[i][k]+cs[(i+1)%3][k])/2));e=Math.max(e,...a.map((x,k)=>Math.abs(x-b[k])))}
+    area+=l;if(e>.15)bad+=l}
+  const pos=[],mat=[],cols=new Map(),out=new Uint32Array(sim.length);
+  for(const [v,L] of by){const cl=[];for(const i of L){const e=enc(corner[i]);let k=cl.find(k=>k.e.every((x,j)=>Math.abs(x-e[j])<.09));if(!k)cl.push(k={e,s:[0,0,0],l:[]});k.l.push(i);for(let j=0;j<3;j++)k.s[j]+=corner[i][j]}
+    for(const k of cl){const id=mat.length;mat.push(g.mat[v]);pos.push(p[v*3],p[v*3+1],p[v*3+2]);cols.set(id,k.s.map(x=>x/k.l.length));for(const i of k.l)out[i]=id}}
+  return {g:{...g,pos:Float32Array.from(pos),mat:Int32Array.from(mat)},sim:out,cols,cfit:1-bad/(area||1)}}
 
 function writeGLB(f,g,sim,cols,lo,hi){ // 좌표 int16, 색 uint8, 번호 uint16, 법선과 텍스처 없음
   const sc=Math.max(...hi.map((h,k)=>h-lo[k]))/2,ce=hi.map((h,k)=>(h+lo[k])/2);const re=new Map(),order=[];const groups=[[],[],[]],kind=o=>o.glass?2:o.metal>.5?1:0,used=[new Set,new Set,new Set];
   for(let t=0;t<sim.length;t+=3){const o=g.mats[g.mat[sim[t]]];used[kind(o)].add(o);groups[kind(o)].push(sim[t],sim[t+1],sim[t+2])}
   for(const G of groups)for(const v of G)if(!re.has(v)){re.set(v,order.length);order.push(v)}
   const nv=order.length,vb=Buffer.alloc(nv*12),mn=[32767,32767,32767],mx=[-32767,-32767,-32767];
-  order.forEach((v,i)=>{for(let k=0;k<3;k++){const q=Math.round(Math.max(-1,Math.min(1,(g.pos[v*3+k]-ce[k])/sc))*32767);vb.writeInt16LE(q,i*12+k*2);mn[k]=Math.min(mn[k],q);mx[k]=Math.max(mx[k],q);vb[i*12+8+k]=Math.round(Math.max(0,Math.min(1,cols.get(v)[k]))*255)}vb[i*12+11]=255});
+  order.forEach((v,i)=>{for(let k=0;k<3;k++){const q=Math.round(Math.max(-1,Math.min(1,(g.pos[v*3+k]-ce[k])/sc))*32767);vb.writeInt16LE(q,i*12+k*2);mn[k]=Math.min(mn[k],q);mx[k]=Math.max(mx[k],q);vb[i*12+8+k]=Math.round(Math.max(0,Math.min(1,cols.get(v)[k]))*255)}const o=g.mats[g.mat[v]],c=cols.get(v);vb[i*12+11]=o.glass?Math.round(Math.max(.22,1-o.trans*(.3*c[0]+.59*c[1]+.11*c[2])*.8)*255):255});
   const all=groups.flat().map(v=>re.get(v));let ib=Buffer.from(Uint16Array.from(all).buffer);if(ib.length%4)ib=Buffer.concat([ib,Buffer.alloc(2)]);const bin=Buffer.concat([vb,ib]);
   const J={asset:{version:'2.0',copyright:'NVIDIA SimReady, CC BY 4.0, modified (low-poly)'},extensionsUsed:['KHR_mesh_quantization'],extensionsRequired:['KHR_mesh_quantization'],scene:0,scenes:[{nodes:[0]}],nodes:[{mesh:0,translation:ce,scale:[sc,sc,sc]}],meshes:[{primitives:[]}],materials:[],buffers:[{byteLength:bin.length}],
     bufferViews:[{buffer:0,byteLength:vb.length,byteStride:12,target:34962},{buffer:0,byteOffset:vb.length,byteLength:all.length*2,target:34963}],
     accessors:[{bufferView:0,componentType:5122,normalized:true,count:nv,type:'VEC3',min:mn,max:mx},{bufferView:0,byteOffset:8,componentType:5121,normalized:true,count:nv,type:'VEC4'}]};
   let off=0;groups.forEach((G,i)=>{if(!G.length)return;J.accessors.push({bufferView:1,byteOffset:off*2,componentType:5123,count:G.length,type:'SCALAR'});off+=G.length;
     const av=k=>[...used[i]].reduce((a,o)=>a+o[k],0)/used[i].size,r2=x=>+x.toFixed(2);
-    J.materials.push({pbrMetallicRoughness:{metallicFactor:i===1?1:0,roughnessFactor:r2(Math.max([.65,.45,.2][i],av('rough'))),...(i===2?{baseColorFactor:[1,1,1,r2(1-.65*av('trans'))]}:{})},doubleSided:true,...(i===2?{alphaMode:'BLEND'}:{})});J.meshes[0].primitives.push({attributes:{POSITION:0,COLOR_0:1},indices:J.accessors.length-1,material:J.materials.length-1})});
+    J.materials.push({pbrMetallicRoughness:{metallicFactor:i===1?1:0,roughnessFactor:r2(Math.max([.65,.45,.2][i],av('rough')))},doubleSided:true,...(i===2?{alphaMode:'BLEND'}:{})});J.meshes[0].primitives.push({attributes:{POSITION:0,COLOR_0:1},indices:J.accessors.length-1,material:J.materials.length-1})});
   let js=Buffer.from(JSON.stringify(J));js=Buffer.concat([js,Buffer.alloc((4-js.length%4)%4,32)]);const h=Buffer.alloc(20);h.write('glTF');h.writeUInt32LE(2,4);h.writeUInt32LE(28+js.length+bin.length,8);h.writeUInt32LE(js.length,12);h.write('JSON',16);const h2=Buffer.alloc(8);h2.writeUInt32LE(bin.length);h2.write('BIN\0',4);
   const o=Buffer.concat([h,js,h2,bin]);fs.writeFileSync(f,o);
   const r=x=>+x.toFixed(4);const json=JSON.stringify({positions:order.flatMap(v=>[r(g.pos[v*3]),r(g.pos[v*3+1]),r(g.pos[v*3+2])]),colors:order.flatMap(v=>cols.get(v).map(r)),indices:all});
   return {verts:nv,bytes:o.length,gz:zlib.gzipSync(o).length,json:Buffer.byteLength(json)}}
 
 const rep=[];
-for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb'))){const t0=Date.now(),g0=await load(path.join(IN,f));const {seen,lo,hi}=visible(g0);
+for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has(f.slice(0,-4))))){try{const t0=Date.now(),raw=await load(path.join(IN,f)),g0=subdivide(raw);const {seen,hit,lo,hi}=visible(g0);
   // 통째로 안 보이는 부품만 먼저 뺀다. 삼각형 단위로 미리 빼면 메시가 찢어져 단순화가 깨진다
   const par=Int32Array.from(g0.mat,(_,i)=>i),fd=i=>{while(par[i]!==i)i=par[i]=par[par[i]];return i};
   for(let i=0;i<g0.idx.length;i+=3){par[fd(g0.idx[i])]=fd(g0.idx[i+1]);par[fd(g0.idx[i+1])]=fd(g0.idx[i+2])}
   const live=new Set();seen.forEach((v,t)=>{if(v)live.add(fd(g0.idx[t*3]))});
   const keep=seen.map((_,t)=>live.has(fd(g0.idx[t*3]))&&(seen[t]||!g0.mats[g0.mat[g0.idx[t*3]]].shell)?1:0),g=compact(g0,keep),vis=seen.filter((_,t)=>keep[t]);
   const src={...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]),uv:g.uv.filter((_,i)=>vis[(i/6)|0])};
-  const log=[],ALL=process.env.ALL;let sim,err,tier,fit;const ref=masks(g,g.idx,lo,hi);for(tier of TIERS){[sim,err]=MS.simplify(g.idx,g.pos,3,Math.min(tier*3,g.idx.length),1,['Prune','Permissive']);
-    {const sv=visible({...g,idx:sim}).seen;sim=sim.filter((_,i)=>sv[(i/3)|0]||g.mats[g.mat[sim[i-i%3]]].shell)}
-    fit=iou(ref,masks(g,sim,lo,hi));log.push(tier+':'+fit.toFixed(3)+'/'+err.toFixed(3));if(!ALL&&err<=MAXERR&&fit>=MINIOU)break}
+  const log=[],ALL=process.env.ALL;let sim,err,tier,fit,pt;const ref=masks(g,g.idx,lo,hi),sf=surface(src,lo,hi),strict=hit.filter((_,t)=>keep[t]),
+    // 원본에서 제대로 보이던 표면. 스치듯 보인 안쪽 면은 뺀다
+    sv0=surface({...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]&&strict[(i/3)|0]>=4),uv:g.uv.filter((_,i)=>vis[(i/6)|0]&&strict[(i/6)|0]>=4)},lo,hi),NV=g.mat.length,att=new Float32Array(NV*3);for(let v=0;v<NV;v++)att.set(g.mats[g.mat[v]].t?enc(sf.at(g.mat[v],[g.pos[v*3],g.pos[v*3+1],g.pos[v*3+2]])):enc(g.mats[g.mat[v]].f.slice(0,3)),v*3);const refc=masks(g,g.idx,lo,hi,att);let rfit;const usedM=new Set(g.mat);for(tier of TIERS){[sim,err]=MS.simplifyWithAttributes(g.idx,g.pos,3,att,3,[CW,CW,CW],null,Math.min(tier*3,g.idx.length),1,['Prune','Permissive']);
+    {const sv=visible({...g,idx:sim}).seen;sim=sim.filter((_,i)=>sv[(i/3)|0]||g.mats[g.mat[sim[i-i%3]]].shell);
+      // 줄이면서 바깥으로 뚫고 나온 안쪽 면을 뺀다. 원본의 그 자리에서 보이지 않던 재질이면 안쪽 면이다
+      const ok=new Uint8Array(sim.length/3);for(let t=0;t<ok.length;t++){const V=[0,1,2].map(k=>sim[t*3+k]*3),n=cross(g.pos,...V),l=Math.hypot(...n)||1,un=n.map(x=>x/l),m=g.mat[sim[t*3]],ce=[0,1,2].map(k=>(g.pos[V[0]+k]+g.pos[V[1]+k]+g.pos[V[2]+k])/3);ok[t]=sv0.has(m,ce,un,sv0.cell*1.5)||V.some(v=>sv0.has(m,[0,1,2].map(k=>g.pos[v+k]*.6+ce[k]*.4),un,sv0.cell))?1:0}
+      sim=sim.filter((_,i)=>ok[(i/3)|0])}
+    fit=iou(ref,masks(g,sim,lo,hi));if(!ALL&&fit<MINIOU&&tier!==TIERS.at(-1))continue;pt=paint(g,sim,sf);{const c=new Float32Array(pt.g.mat.length*3);for(const [v,x] of pt.cols)c.set(enc(x),v*3);rfit=seenColor(refc,masks(pt.g,pt.sim,lo,hi,c))}log.push(tier+':'+fit.toFixed(3)+'/'+pt.cfit.toFixed(3)+'/'+rfit.toFixed(3));
+    // 유리나 거의 겹친 면이 있으면 조금만 줄여도 안쪽 면이 뚫고 나오므로 모양 기준을 높인다
+    const layered=rfit<LAYERED||g.mats.some((o,i)=>o.glass&&usedM.has(i));if(!ALL&&(!layered||fit>=LAYERFIT||tier>=LAYERTIER)&&(pt.cfit>=MINCOL||tier>=COLTIER))break}
   if(ALL){console.log(f,log.join('  '));continue}
-    const r=writeGLB(path.join(OUT,f),g,sim,bake(src,sim),lo,hi);
-  const x={name:f.slice(0,-4),srcTris:g0.idx.length/3,visTris:src.idx.length/3,target:tier,tris:sim.length/3,err:+err.toFixed(4),fit:+fit.toFixed(3),src:fs.statSync(path.join(IN,f)).size,...r,sec:(Date.now()-t0)/1e3};rep.push(x);console.log(JSON.stringify(x))}
-fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(rep,null,1));
+    const r=writeGLB(path.join(OUT,f),pt.g,pt.sim,pt.cols,lo,hi);
+  const x={name:f.slice(0,-4),srcTris:raw.idx.length/3,visTris:src.idx.length/3,target:tier,tris:sim.length/3,err:+err.toFixed(4),fit:+fit.toFixed(3),cfit:+pt.cfit.toFixed(3),rfit:+rfit.toFixed(3),src:fs.statSync(path.join(IN,f)).size,...r,sec:(Date.now()-t0)/1e3};rep.push(x);console.log(JSON.stringify(x))}catch(e){console.log('FAIL',f,e.message)}}
+fs.writeFileSync(path.join(OUT,REP),JSON.stringify(rep,null,1));
 const s=k=>rep.reduce((a,b)=>a+b[k],0);console.log('SUM',s('src'),s('bytes'),s('gz'),s('json'));
