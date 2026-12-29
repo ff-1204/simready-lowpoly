@@ -2,7 +2,7 @@
 
 English | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-Low-poly versions of 1,128 NVIDIA SimReady 3D models, 1.46 GB reduced to 32.6 MB. The files are plain GLB with vertex colors and no textures, so three.js and other glTF 2.0 viewers that support `KHR_mesh_quantization` open them directly.
+Low-poly versions of 1,128 NVIDIA SimReady 3D models, 1.46 GB reduced to 32.8 MB. The files are plain GLB with vertex colors and no textures, so three.js and other glTF 2.0 viewers that support `KHR_mesh_quantization` open them directly.
 
 ![Original on the left, low-poly on the right](compare.png)
 
@@ -43,8 +43,8 @@ File sizes and triangle counts for every model are in [lowpoly/report.json](lowp
 | `tools` | Tools & workshop | 403 | 1 | 23 KB | - |
 | `automotive` | Automotive parts | 283 | 1 | 99 KB | - |
 | `medical` | Medical | 215 | 215 | 6.2 MB | [View](preview/medical.png) |
-| `furniture` | Furniture & office | 78 | 77 | 1.2 MB | [View](preview/furniture.png) |
-| `safety` | Safety & signs | 95 | 95 | 2.6 MB | [View](preview/safety.png) |
+| `furniture` | Furniture & office | 78 | 77 | 1.3 MB | [View](preview/furniture.png) |
+| `safety` | Safety & signs | 95 | 95 | 2.8 MB | [View](preview/safety.png) |
 | `cleaning` | Cleaning & waste | 66 | 66 | 1.2 MB | [View](preview/cleaning.png) |
 | `facility` | Building & facility | 110 | 110 | 5.0 MB | [View](preview/facility.png) |
 | `hobby` | Stationery, art & misc | 177 | 177 | 3.1 MB | [View](preview/hobby.png) |

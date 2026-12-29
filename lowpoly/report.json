@@ -5646,9 +5646,9 @@
   "name": "computer_printer_barcode_a01",
   "group": "furniture",
   "sourceTriangles": 32681,
-  "triangles": 2767,
+  "triangles": 2753,
   "sourceBytes": 619776,
-  "bytes": 42832,
+  "bytes": 42688,
   "depthMatch": 0.991
  },
  {
@@ -5684,7 +5684,7 @@
   "sourceTriangles": 44178,
   "triangles": 2378,
   "sourceBytes": 618056,
-  "bytes": 37804,
+  "bytes": 38044,
   "depthMatch": 0.962
  },
  {
@@ -5693,7 +5693,7 @@
   "sourceTriangles": 37579,
   "triangles": 2642,
   "sourceBytes": 499800,
-  "bytes": 36324,
+  "bytes": 36564,
   "depthMatch": 0.97
  },
  {
@@ -5702,7 +5702,7 @@
   "sourceTriangles": 41935,
   "triangles": 2332,
   "sourceBytes": 541328,
-  "bytes": 34384,
+  "bytes": 34624,
   "depthMatch": 0.965
  },
  {
@@ -5711,7 +5711,7 @@
   "sourceTriangles": 56862,
   "triangles": 940,
   "sourceBytes": 556028,
-  "bytes": 15480,
+  "bytes": 15720,
   "depthMatch": 0.972
  },
  {
@@ -5727,9 +5727,9 @@
   "name": "digitalSystem_displayPanel_wall_a01",
   "group": "furniture",
   "sourceTriangles": 300213,
-  "triangles": 1568,
+  "triangles": 1556,
   "sourceBytes": 3336772,
-  "bytes": 19028,
+  "bytes": 18788,
   "depthMatch": 0.995
  },
  {
@@ -6060,10 +6060,10 @@
   "name": "table_deluxe_packing_a01",
   "group": "furniture",
   "sourceTriangles": 350824,
-  "triangles": 4976,
+  "triangles": 6355,
   "sourceBytes": 3281132,
-  "bytes": 65848,
-  "depthMatch": 0.983
+  "bytes": 83940,
+  "depthMatch": 0.985
  },
  {
   "name": "table_metal_a02",
@@ -6107,7 +6107,7 @@
   "sourceTriangles": 25597,
   "triangles": 987,
   "sourceBytes": 291192,
-  "bytes": 15184,
+  "bytes": 15420,
   "depthMatch": 0.966
  },
  {
@@ -6231,37 +6231,37 @@
   "name": "fireExtinguisher_abc_a03",
   "group": "safety",
   "sourceTriangles": 109084,
-  "triangles": 3867,
+  "triangles": 5660,
   "sourceBytes": 853276,
-  "bytes": 59744,
-  "depthMatch": 0.989
+  "bytes": 85572,
+  "depthMatch": 0.993
  },
  {
   "name": "fireExtinguisher_stand_a01",
   "group": "safety",
   "sourceTriangles": 108098,
-  "triangles": 1780,
+  "triangles": 5144,
   "sourceBytes": 1455672,
-  "bytes": 28112,
-  "depthMatch": 0.99
+  "bytes": 75596,
+  "depthMatch": 0.997
  },
  {
   "name": "fireProtection_extinguisher_portable_a01",
   "group": "safety",
   "sourceTriangles": 107232,
-  "triangles": 1917,
+  "triangles": 5684,
   "sourceBytes": 848248,
-  "bytes": 30644,
-  "depthMatch": 0.968
+  "bytes": 83676,
+  "depthMatch": 0.99
  },
  {
   "name": "fireProtection_extinguisher_portable_b01",
   "group": "safety",
   "sourceTriangles": 49658,
-  "triangles": 1917,
+  "triangles": 5551,
   "sourceBytes": 432264,
-  "bytes": 28904,
-  "depthMatch": 0.974
+  "bytes": 78048,
+  "depthMatch": 0.995
  },
  {
   "name": "fireProtection_spillKit_bag_a01",
@@ -6440,7 +6440,7 @@
   "sourceTriangles": 98556,
   "triangles": 1865,
   "sourceBytes": 601336,
-  "bytes": 25848,
+  "bytes": 26088,
   "depthMatch": 0.974
  },
  {
@@ -6897,19 +6897,19 @@
   "name": "tools_fireExtinguisher_CO2_a01",
   "group": "safety",
   "sourceTriangles": 40894,
-  "triangles": 1896,
+  "triangles": 5495,
   "sourceBytes": 500628,
-  "bytes": 26844,
-  "depthMatch": 0.992
+  "bytes": 73104,
+  "depthMatch": 0.998
  },
  {
   "name": "tools_fireExtinguisher_powder_a01",
   "group": "safety",
   "sourceTriangles": 40894,
-  "triangles": 1894,
+  "triangles": 5480,
   "sourceBytes": 485936,
-  "bytes": 26724,
-  "depthMatch": 0.991
+  "bytes": 72712,
+  "depthMatch": 0.998
  },
  {
   "name": "warehouse_fireAlarm_wallSwitch_a01",
@@ -7043,7 +7043,7 @@
   "sourceTriangles": 32504,
   "triangles": 1238,
   "sourceBytes": 319232,
-  "bytes": 19824,
+  "bytes": 20064,
   "depthMatch": 0.984
  },
  {
@@ -7169,7 +7169,7 @@
   "sourceTriangles": 18780,
   "triangles": 563,
   "sourceBytes": 215056,
-  "bytes": 9344,
+  "bytes": 9584,
   "depthMatch": 0.971
  },
  {
@@ -7178,7 +7178,7 @@
   "sourceTriangles": 15406,
   "triangles": 679,
   "sourceBytes": 189496,
-  "bytes": 10640,
+  "bytes": 10876,
   "depthMatch": 0.985
  },
  {
@@ -7275,9 +7275,9 @@
   "name": "cleaning_windowSpray_a01",
   "group": "cleaning",
   "sourceTriangles": 66998,
-  "triangles": 2749,
+  "triangles": 2747,
   "sourceBytes": 484624,
-  "bytes": 37300,
+  "bytes": 37276,
   "depthMatch": 0.987
  },
  {
@@ -7509,9 +7509,9 @@
   "name": "wasteManagement_oilyWasteCan_metal_a01",
   "group": "cleaning",
   "sourceTriangles": 85807,
-  "triangles": 4127,
+  "triangles": 4074,
   "sourceBytes": 758740,
-  "bytes": 58336,
+  "bytes": 57764,
   "depthMatch": 0.99
  },
  {
@@ -7761,18 +7761,18 @@
   "name": "electrical_main_terminal_a01",
   "group": "facility",
   "sourceTriangles": 243713,
-  "triangles": 2069,
+  "triangles": 2036,
   "sourceBytes": 2144388,
-  "bytes": 30340,
-  "depthMatch": 0.963
+  "bytes": 30308,
+  "depthMatch": 0.962
  },
  {
   "name": "electrical_power_shutoff_a01",
   "group": "facility",
   "sourceTriangles": 230167,
-  "triangles": 4925,
+  "triangles": 4923,
   "sourceBytes": 3312096,
-  "bytes": 69512,
+  "bytes": 69500,
   "depthMatch": 0.968
  },
  {
@@ -7932,9 +7932,9 @@
   "name": "fixture_trashBin_withDispenser_a01",
   "group": "facility",
   "sourceTriangles": 82604,
-  "triangles": 1392,
+  "triangles": 1321,
   "sourceBytes": 580632,
-  "bytes": 25628,
+  "bytes": 24736,
   "depthMatch": 0.995
  },
  {
@@ -8051,7 +8051,7 @@
   "sourceTriangles": 43213,
   "triangles": 586,
   "sourceBytes": 343496,
-  "bytes": 8576,
+  "bytes": 8816,
   "depthMatch": 0.98
  },
  {
@@ -8141,26 +8141,26 @@
   "sourceTriangles": 183888,
   "triangles": 7666,
   "sourceBytes": 1192720,
-  "bytes": 98712,
+  "bytes": 98952,
   "depthMatch": 0.961
  },
  {
   "name": "lighting_taskLight_foldableCeiling_a01",
   "group": "facility",
   "sourceTriangles": 557098,
-  "triangles": 17786,
+  "triangles": 17778,
   "sourceBytes": 3229668,
-  "bytes": 226636,
+  "bytes": 226576,
   "depthMatch": 0.976
  },
  {
   "name": "lighting_taskLight_linearStripBench_a01",
   "group": "facility",
   "sourceTriangles": 16634,
-  "triangles": 251,
+  "triangles": 248,
   "sourceBytes": 203608,
-  "bytes": 5160,
-  "depthMatch": 0.984
+  "bytes": 5140,
+  "depthMatch": 0.982
  },
  {
   "name": "lighting_taskLight_portableWork_a01",
@@ -8229,9 +8229,9 @@
   "name": "modular_warehouse_h10m_center_a01",
   "group": "facility",
   "sourceTriangles": 157647,
-  "triangles": 5526,
+  "triangles": 5530,
   "sourceBytes": 4091240,
-  "bytes": 84272,
+  "bytes": 84440,
   "depthMatch": 0.979
  },
  {
@@ -8247,9 +8247,9 @@
   "name": "modular_warehouse_h10m_corner_out_a01",
   "group": "facility",
   "sourceTriangles": 698633,
-  "triangles": 5398,
+  "triangles": 5357,
   "sourceBytes": 10083916,
-  "bytes": 85740,
+  "bytes": 85412,
   "depthMatch": 0.972
  },
  {
@@ -8303,7 +8303,7 @@
   "sourceTriangles": 92174,
   "triangles": 417,
   "sourceBytes": 638380,
-  "bytes": 7120,
+  "bytes": 7360,
   "depthMatch": 0.979
  },
  {
@@ -8454,10 +8454,10 @@
   "name": "structure_wall_entrance_a01",
   "group": "facility",
   "sourceTriangles": 451064,
-  "triangles": 1637,
+  "triangles": 1615,
   "sourceBytes": 6219996,
-  "bytes": 25728,
-  "depthMatch": 0.978
+  "bytes": 25752,
+  "depthMatch": 0.977
  },
  {
   "name": "structure_wall_straight_a01",
@@ -8508,28 +8508,28 @@
   "name": "warehouse_h10m_corner_in_a01",
   "group": "facility",
   "sourceTriangles": 1181317,
-  "triangles": 4012,
+  "triangles": 3886,
   "sourceBytes": 13447992,
-  "bytes": 67248,
-  "depthMatch": 0.983
+  "bytes": 66524,
+  "depthMatch": 0.982
  },
  {
   "name": "warehouse_h10m_straight_90_a04",
   "group": "facility",
   "sourceTriangles": 1033307,
-  "triangles": 4564,
+  "triangles": 4620,
   "sourceBytes": 12601156,
-  "bytes": 72964,
+  "bytes": 74188,
   "depthMatch": 0.972
  },
  {
   "name": "warehouse_h10m_straight_a04",
   "group": "facility",
   "sourceTriangles": 1041518,
-  "triangles": 4552,
+  "triangles": 4537,
   "sourceBytes": 12243496,
-  "bytes": 73076,
-  "depthMatch": 0.972
+  "bytes": 73480,
+  "depthMatch": 0.973
  },
  {
   "name": "washBasin_a01",
@@ -8553,10 +8553,10 @@
   "name": "water_cooler_a01",
   "group": "facility",
   "sourceTriangles": 94889,
-  "triangles": 3836,
+  "triangles": 3819,
   "sourceBytes": 1058344,
-  "bytes": 57184,
-  "depthMatch": 0.985
+  "bytes": 57048,
+  "depthMatch": 0.986
  },
  {
   "name": "accessory_eyeglasses_a01",

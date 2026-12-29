@@ -2,7 +2,7 @@
 
 [English](README.md) | [한국어](README.ko.md) | 日本語
 
-NVIDIA SimReady の3Dモデル1,128点をローポリ化したファイルです。1.46 GB を 32.6 MB に縮小しました。テクスチャを使わず頂点カラーだけを持つGLBなので、three.js など `KHR_mesh_quantization` に対応した glTF 2.0 ビューアーでそのまま開けます。
+NVIDIA SimReady の3Dモデル1,128点をローポリ化したファイルです。1.46 GB を 32.8 MB に縮小しました。テクスチャを使わず頂点カラーだけを持つGLBなので、three.js など `KHR_mesh_quantization` に対応した glTF 2.0 ビューアーでそのまま開けます。
 
 ![左が元のモデル、右がローポリ](compare.png)
 
@@ -43,8 +43,8 @@ NVIDIA SimReady の3Dモデル1,128点をローポリ化したファイルです
 | `tools` | 工具・整備 | 403 | 1 | 23 KB | - |
 | `automotive` | 自動車部品 | 283 | 1 | 99 KB | - |
 | `medical` | 医療 | 215 | 215 | 6.2 MB | [表示](preview/medical.png) |
-| `furniture` | 家具・オフィス | 78 | 77 | 1.2 MB | [表示](preview/furniture.png) |
-| `safety` | 安全・標識 | 95 | 95 | 2.6 MB | [表示](preview/safety.png) |
+| `furniture` | 家具・オフィス | 78 | 77 | 1.3 MB | [表示](preview/furniture.png) |
+| `safety` | 安全・標識 | 95 | 95 | 2.8 MB | [表示](preview/safety.png) |
 | `cleaning` | 清掃・廃棄物 | 66 | 66 | 1.2 MB | [表示](preview/cleaning.png) |
 | `facility` | 建築・設備 | 110 | 110 | 5.0 MB | [表示](preview/facility.png) |
 | `hobby` | 文具・画材・その他 | 177 | 177 | 3.1 MB | [表示](preview/hobby.png) |
