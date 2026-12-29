@@ -32,7 +32,7 @@ File sizes and triangle counts for every model are in [lowpoly/report.json](lowp
 
 ## Classification
 
-[catalog.csv](catalog.csv) sorts all 2,595 models of the source dataset into 12 groups. The models are being converted one group at a time.
+[catalog.csv](catalog.csv) sorts all 2,595 models of the source dataset into 12 groups. 2,594 of them are converted; `set_office_main_a01` is left out because its shape breaks when reduced.
 
 | Folder | Group | Models in source | Included here | Size | Preview |
 |---|---|---:|---:|---:|---|
