@@ -2043,22 +2043,2299 @@
   "depthMatch": 0.968
  },
  {
+  "name": "box_blue_a01",
+  "group": "packaging",
+  "sourceTriangles": 14992,
+  "triangles": 929,
+  "sourceBytes": 216808,
+  "bytes": 13308,
+  "depthMatch": 0.98
+ },
+ {
   "name": "box_cardboard_a01",
   "group": "packaging",
   "sourceTriangles": 554,
   "triangles": 300,
   "sourceBytes": 55852,
-  "bytes": 4720,
+  "bytes": 5044,
   "depthMatch": 0.999
+ },
+ {
+  "name": "box_cardboard_a02",
+  "group": "packaging",
+  "sourceTriangles": 554,
+  "triangles": 298,
+  "sourceBytes": 63000,
+  "bytes": 4848,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_a03",
+  "group": "packaging",
+  "sourceTriangles": 554,
+  "triangles": 299,
+  "sourceBytes": 72404,
+  "bytes": 4952,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_cardboard_b01",
+  "group": "packaging",
+  "sourceTriangles": 560,
+  "triangles": 300,
+  "sourceBytes": 71052,
+  "bytes": 4824,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_b02",
+  "group": "packaging",
+  "sourceTriangles": 560,
+  "triangles": 300,
+  "sourceBytes": 77844,
+  "bytes": 4848,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_b03",
+  "group": "packaging",
+  "sourceTriangles": 560,
+  "triangles": 299,
+  "sourceBytes": 83388,
+  "bytes": 4824,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_cardboard_c01",
+  "group": "packaging",
+  "sourceTriangles": 300,
+  "triangles": 300,
+  "sourceBytes": 77492,
+  "bytes": 4716,
+  "depthMatch": 1
+ },
+ {
+  "name": "box_cardboard_c02",
+  "group": "packaging",
+  "sourceTriangles": 300,
+  "triangles": 300,
+  "sourceBytes": 89220,
+  "bytes": 4716,
+  "depthMatch": 1
+ },
+ {
+  "name": "box_cardboard_c03",
+  "group": "packaging",
+  "sourceTriangles": 300,
+  "triangles": 300,
+  "sourceBytes": 94988,
+  "bytes": 4740,
+  "depthMatch": 1
+ },
+ {
+  "name": "box_cardboard_d01",
+  "group": "packaging",
+  "sourceTriangles": 354,
+  "triangles": 300,
+  "sourceBytes": 90420,
+  "bytes": 4856,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_cardboard_d02",
+  "group": "packaging",
+  "sourceTriangles": 354,
+  "triangles": 300,
+  "sourceBytes": 103412,
+  "bytes": 4928,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_d03",
+  "group": "packaging",
+  "sourceTriangles": 354,
+  "triangles": 299,
+  "sourceBytes": 113716,
+  "bytes": 4828,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_cardboard_folded_brown_a01",
+  "group": "packaging",
+  "sourceTriangles": 1187,
+  "triangles": 256,
+  "sourceBytes": 425360,
+  "bytes": 6620,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_cardboard_folded_brown_a02",
+  "group": "packaging",
+  "sourceTriangles": 8326,
+  "triangles": 1331,
+  "sourceBytes": 626936,
+  "bytes": 30608,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "box_cardboard_folded_brown_a03",
+  "group": "packaging",
+  "sourceTriangles": 7744,
+  "triangles": 1275,
+  "sourceBytes": 619596,
+  "bytes": 30848,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "box_cardboard_folded_brown_a04",
+  "group": "packaging",
+  "sourceTriangles": 7744,
+  "triangles": 1302,
+  "sourceBytes": 620992,
+  "bytes": 31152,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "box_cardboard_folded_brown_a05",
+  "group": "packaging",
+  "sourceTriangles": 26957,
+  "triangles": 3618,
+  "sourceBytes": 838604,
+  "bytes": 86240,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "box_cardboard_folded_brown_a06",
+  "group": "packaging",
+  "sourceTriangles": 73688,
+  "triangles": 13944,
+  "sourceBytes": 1377360,
+  "bytes": 317044,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_cardboard_folded_white_a01",
+  "group": "packaging",
+  "sourceTriangles": 1187,
+  "triangles": 255,
+  "sourceBytes": 282832,
+  "bytes": 6640,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_cardboard_folded_white_a02",
+  "group": "packaging",
+  "sourceTriangles": 8326,
+  "triangles": 1417,
+  "sourceBytes": 484424,
+  "bytes": 32540,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "box_cardboard_folded_white_a03",
+  "group": "packaging",
+  "sourceTriangles": 7744,
+  "triangles": 1386,
+  "sourceBytes": 477060,
+  "bytes": 32196,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "box_cardboard_large_a02",
+  "group": "packaging",
+  "sourceTriangles": 18561,
+  "triangles": 872,
+  "sourceBytes": 1034584,
+  "bytes": 14780,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "box_cardboard_large_a03",
+  "group": "packaging",
+  "sourceTriangles": 17788,
+  "triangles": 904,
+  "sourceBytes": 899512,
+  "bytes": 15128,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_cardboard_large_b01",
+  "group": "packaging",
+  "sourceTriangles": 3764,
+  "triangles": 251,
+  "sourceBytes": 718308,
+  "bytes": 6028,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "box_cardboard_large_b02",
+  "group": "packaging",
+  "sourceTriangles": 4985,
+  "triangles": 784,
+  "sourceBytes": 725000,
+  "bytes": 13764,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_open_a01",
+  "group": "packaging",
+  "sourceTriangles": 2932,
+  "triangles": 276,
+  "sourceBytes": 532464,
+  "bytes": 5988,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_cardboard_open_a02",
+  "group": "packaging",
+  "sourceTriangles": 2302,
+  "triangles": 289,
+  "sourceBytes": 575164,
+  "bytes": 6344,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_open_a03",
+  "group": "packaging",
+  "sourceTriangles": 2302,
+  "triangles": 289,
+  "sourceBytes": 575164,
+  "bytes": 6344,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_open_a04",
+  "group": "packaging",
+  "sourceTriangles": 3664,
+  "triangles": 295,
+  "sourceBytes": 488572,
+  "bytes": 6136,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "box_cardboard_open_a05",
+  "group": "packaging",
+  "sourceTriangles": 2064,
+  "triangles": 297,
+  "sourceBytes": 477932,
+  "bytes": 6440,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cardboard_open_a06",
+  "group": "packaging",
+  "sourceTriangles": 2224,
+  "triangles": 276,
+  "sourceBytes": 479216,
+  "bytes": 6036,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_composition_open_a09",
+  "group": "packaging",
+  "sourceTriangles": 115407,
+  "triangles": 4004,
+  "sourceBytes": 1601552,
+  "bytes": 81404,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "box_corrugated_brown_b04",
+  "group": "packaging",
+  "sourceTriangles": 14855,
+  "triangles": 1949,
+  "sourceBytes": 603096,
+  "bytes": 39940,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_corrugated_brown_b07",
+  "group": "packaging",
+  "sourceTriangles": 15475,
+  "triangles": 1939,
+  "sourceBytes": 584704,
+  "bytes": 39888,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b08",
+  "group": "packaging",
+  "sourceTriangles": 15879,
+  "triangles": 1943,
+  "sourceBytes": 610432,
+  "bytes": 40072,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b09",
+  "group": "packaging",
+  "sourceTriangles": 15476,
+  "triangles": 1955,
+  "sourceBytes": 598036,
+  "bytes": 40348,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b10",
+  "group": "packaging",
+  "sourceTriangles": 14599,
+  "triangles": 1961,
+  "sourceBytes": 595940,
+  "bytes": 40524,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_brown_b12",
+  "group": "packaging",
+  "sourceTriangles": 15649,
+  "triangles": 1965,
+  "sourceBytes": 605004,
+  "bytes": 40572,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_brown_b13",
+  "group": "packaging",
+  "sourceTriangles": 15651,
+  "triangles": 1971,
+  "sourceBytes": 604484,
+  "bytes": 40680,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_brown_b17",
+  "group": "packaging",
+  "sourceTriangles": 14387,
+  "triangles": 1943,
+  "sourceBytes": 596052,
+  "bytes": 40108,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b19",
+  "group": "packaging",
+  "sourceTriangles": 15743,
+  "triangles": 1939,
+  "sourceBytes": 605276,
+  "bytes": 40324,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_brown_b20",
+  "group": "packaging",
+  "sourceTriangles": 15881,
+  "triangles": 1953,
+  "sourceBytes": 605136,
+  "bytes": 40552,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_brown_b21",
+  "group": "packaging",
+  "sourceTriangles": 14449,
+  "triangles": 1943,
+  "sourceBytes": 595524,
+  "bytes": 39940,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b22",
+  "group": "packaging",
+  "sourceTriangles": 15995,
+  "triangles": 1953,
+  "sourceBytes": 608136,
+  "bytes": 39748,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b26",
+  "group": "packaging",
+  "sourceTriangles": 15694,
+  "triangles": 1941,
+  "sourceBytes": 606388,
+  "bytes": 39664,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b28",
+  "group": "packaging",
+  "sourceTriangles": 15823,
+  "triangles": 1941,
+  "sourceBytes": 605484,
+  "bytes": 39796,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b33",
+  "group": "packaging",
+  "sourceTriangles": 15804,
+  "triangles": 1948,
+  "sourceBytes": 409160,
+  "bytes": 39656,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_brown_b35",
+  "group": "packaging",
+  "sourceTriangles": 15706,
+  "triangles": 1926,
+  "sourceBytes": 603852,
+  "bytes": 39196,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_a08",
+  "group": "packaging",
+  "sourceTriangles": 5325,
+  "triangles": 261,
+  "sourceBytes": 342448,
+  "bytes": 5572,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_a09",
+  "group": "packaging",
+  "sourceTriangles": 5033,
+  "triangles": 244,
+  "sourceBytes": 335624,
+  "bytes": 5132,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_white_a10",
+  "group": "packaging",
+  "sourceTriangles": 3705,
+  "triangles": 252,
+  "sourceBytes": 328780,
+  "bytes": 5388,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_white_a11",
+  "group": "packaging",
+  "sourceTriangles": 9276,
+  "triangles": 184,
+  "sourceBytes": 357080,
+  "bytes": 4592,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_corrugated_white_a12",
+  "group": "packaging",
+  "sourceTriangles": 5193,
+  "triangles": 274,
+  "sourceBytes": 342388,
+  "bytes": 6060,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_white_a13",
+  "group": "packaging",
+  "sourceTriangles": 6182,
+  "triangles": 274,
+  "sourceBytes": 345860,
+  "bytes": 6188,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_a18",
+  "group": "packaging",
+  "sourceTriangles": 5181,
+  "triangles": 250,
+  "sourceBytes": 340984,
+  "bytes": 5680,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_a19",
+  "group": "packaging",
+  "sourceTriangles": 5273,
+  "triangles": 258,
+  "sourceBytes": 341084,
+  "bytes": 5700,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_a20",
+  "group": "packaging",
+  "sourceTriangles": 5688,
+  "triangles": 275,
+  "sourceBytes": 342076,
+  "bytes": 5908,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_corrugated_white_a30",
+  "group": "packaging",
+  "sourceTriangles": 5366,
+  "triangles": 251,
+  "sourceBytes": 342304,
+  "bytes": 5580,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_corrugated_white_a34",
+  "group": "packaging",
+  "sourceTriangles": 5080,
+  "triangles": 253,
+  "sourceBytes": 343432,
+  "bytes": 5520,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_corrugated_white_a36",
+  "group": "packaging",
+  "sourceTriangles": 5401,
+  "triangles": 251,
+  "sourceBytes": 342656,
+  "bytes": 5644,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_corrugated_white_b04",
+  "group": "packaging",
+  "sourceTriangles": 14855,
+  "triangles": 1935,
+  "sourceBytes": 391012,
+  "bytes": 39712,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_corrugated_white_b09",
+  "group": "packaging",
+  "sourceTriangles": 15792,
+  "triangles": 1954,
+  "sourceBytes": 384600,
+  "bytes": 40176,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b10",
+  "group": "packaging",
+  "sourceTriangles": 14470,
+  "triangles": 1955,
+  "sourceBytes": 375640,
+  "bytes": 40480,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_white_b19",
+  "group": "packaging",
+  "sourceTriangles": 15153,
+  "triangles": 1927,
+  "sourceBytes": 388316,
+  "bytes": 40696,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b20",
+  "group": "packaging",
+  "sourceTriangles": 15881,
+  "triangles": 1949,
+  "sourceBytes": 390808,
+  "bytes": 40672,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b21",
+  "group": "packaging",
+  "sourceTriangles": 14346,
+  "triangles": 1955,
+  "sourceBytes": 375144,
+  "bytes": 40168,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b22",
+  "group": "packaging",
+  "sourceTriangles": 15995,
+  "triangles": 3884,
+  "sourceBytes": 393396,
+  "bytes": 74660,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_corrugated_white_b25",
+  "group": "packaging",
+  "sourceTriangles": 14608,
+  "triangles": 1936,
+  "sourceBytes": 386868,
+  "bytes": 39600,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b26",
+  "group": "packaging",
+  "sourceTriangles": 15694,
+  "triangles": 1931,
+  "sourceBytes": 392268,
+  "bytes": 39556,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b28",
+  "group": "packaging",
+  "sourceTriangles": 15998,
+  "triangles": 1933,
+  "sourceBytes": 388696,
+  "bytes": 39532,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_corrugated_white_b33",
+  "group": "packaging",
+  "sourceTriangles": 15996,
+  "triangles": 1912,
+  "sourceBytes": 390560,
+  "bytes": 39416,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_cube_a01",
+  "group": "packaging",
+  "sourceTriangles": 7464,
+  "triangles": 243,
+  "sourceBytes": 474216,
+  "bytes": 5696,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "box_cube_a03",
+  "group": "packaging",
+  "sourceTriangles": 7576,
+  "triangles": 234,
+  "sourceBytes": 487148,
+  "bytes": 5556,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_cube_a06",
+  "group": "packaging",
+  "sourceTriangles": 7240,
+  "triangles": 226,
+  "sourceBytes": 472180,
+  "bytes": 5448,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cube_a07",
+  "group": "packaging",
+  "sourceTriangles": 2862,
+  "triangles": 217,
+  "sourceBytes": 444292,
+  "bytes": 5196,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_cube_a08",
+  "group": "packaging",
+  "sourceTriangles": 7480,
+  "triangles": 225,
+  "sourceBytes": 523168,
+  "bytes": 5276,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_cube_a09",
+  "group": "packaging",
+  "sourceTriangles": 2774,
+  "triangles": 219,
+  "sourceBytes": 495484,
+  "bytes": 5244,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_cube_a10",
+  "group": "packaging",
+  "sourceTriangles": 7508,
+  "triangles": 209,
+  "sourceBytes": 522864,
+  "bytes": 5060,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_cube_brown_b04",
+  "group": "packaging",
+  "sourceTriangles": 13715,
+  "triangles": 3066,
+  "sourceBytes": 553892,
+  "bytes": 53840,
+  "depthMatch": 1
+ },
+ {
+  "name": "box_cube_white_b04",
+  "group": "packaging",
+  "sourceTriangles": 13713,
+  "triangles": 3105,
+  "sourceBytes": 386188,
+  "bytes": 54616,
+  "depthMatch": 1
+ },
+ {
+  "name": "box_cube_white_b05",
+  "group": "packaging",
+  "sourceTriangles": 13913,
+  "triangles": 3137,
+  "sourceBytes": 388688,
+  "bytes": 55420,
+  "depthMatch": 1
+ },
+ {
+  "name": "box_flat_a01",
+  "group": "packaging",
+  "sourceTriangles": 4184,
+  "triangles": 239,
+  "sourceBytes": 450860,
+  "bytes": 5480,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "box_flat_a02",
+  "group": "packaging",
+  "sourceTriangles": 4384,
+  "triangles": 236,
+  "sourceBytes": 453756,
+  "bytes": 5440,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "box_flat_a05",
+  "group": "packaging",
+  "sourceTriangles": 4476,
+  "triangles": 232,
+  "sourceBytes": 451224,
+  "bytes": 5528,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "box_flat_a06",
+  "group": "packaging",
+  "sourceTriangles": 3774,
+  "triangles": 233,
+  "sourceBytes": 448952,
+  "bytes": 5312,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "box_flat_a07",
+  "group": "packaging",
+  "sourceTriangles": 4160,
+  "triangles": 233,
+  "sourceBytes": 448756,
+  "bytes": 5456,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "box_flat_a08",
+  "group": "packaging",
+  "sourceTriangles": 3994,
+  "triangles": 215,
+  "sourceBytes": 450412,
+  "bytes": 4964,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_flat_a09",
+  "group": "packaging",
+  "sourceTriangles": 3604,
+  "triangles": 245,
+  "sourceBytes": 444688,
+  "bytes": 5596,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "box_flat_a10",
+  "group": "packaging",
+  "sourceTriangles": 3628,
+  "triangles": 225,
+  "sourceBytes": 448860,
+  "bytes": 5188,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "box_flat_a12",
+  "group": "packaging",
+  "sourceTriangles": 4650,
+  "triangles": 209,
+  "sourceBytes": 454228,
+  "bytes": 4732,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_flat_a13",
+  "group": "packaging",
+  "sourceTriangles": 4000,
+  "triangles": 225,
+  "sourceBytes": 449920,
+  "bytes": 5020,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_flat_a14",
+  "group": "packaging",
+  "sourceTriangles": 3970,
+  "triangles": 216,
+  "sourceBytes": 499616,
+  "bytes": 4856,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_flat_a15",
+  "group": "packaging",
+  "sourceTriangles": 4412,
+  "triangles": 222,
+  "sourceBytes": 454284,
+  "bytes": 5072,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_flat_a16",
+  "group": "packaging",
+  "sourceTriangles": 4614,
+  "triangles": 208,
+  "sourceBytes": 453828,
+  "bytes": 4700,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_flat_brown_b09",
+  "group": "packaging",
+  "sourceTriangles": 3604,
+  "triangles": 236,
+  "sourceBytes": 495004,
+  "bytes": 5472,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "box_flat_brown_b10",
+  "group": "packaging",
+  "sourceTriangles": 1867,
+  "triangles": 224,
+  "sourceBytes": 434740,
+  "bytes": 4964,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_flat_brown_b11",
+  "group": "packaging",
+  "sourceTriangles": 4640,
+  "triangles": 221,
+  "sourceBytes": 503252,
+  "bytes": 5048,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "box_flat_brown_b12",
+  "group": "packaging",
+  "sourceTriangles": 2273,
+  "triangles": 212,
+  "sourceBytes": 437448,
+  "bytes": 4844,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_flat_brown_b13",
+  "group": "packaging",
+  "sourceTriangles": 1921,
+  "triangles": 219,
+  "sourceBytes": 435388,
+  "bytes": 4856,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_flat_brown_b14",
+  "group": "packaging",
+  "sourceTriangles": 1925,
+  "triangles": 199,
+  "sourceBytes": 435256,
+  "bytes": 4712,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_flat_brown_b15",
+  "group": "packaging",
+  "sourceTriangles": 2044,
+  "triangles": 222,
+  "sourceBytes": 438360,
+  "bytes": 4768,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_flat_brown_b16",
+  "group": "packaging",
+  "sourceTriangles": 2233,
+  "triangles": 214,
+  "sourceBytes": 437168,
+  "bytes": 4788,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_flat_white_b09",
+  "group": "packaging",
+  "sourceTriangles": 3604,
+  "triangles": 236,
+  "sourceBytes": 327536,
+  "bytes": 5436,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "box_flat_white_b10",
+  "group": "packaging",
+  "sourceTriangles": 1867,
+  "triangles": 221,
+  "sourceBytes": 292172,
+  "bytes": 4924,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_flat_white_b14",
+  "group": "packaging",
+  "sourceTriangles": 3970,
+  "triangles": 220,
+  "sourceBytes": 332248,
+  "bytes": 5004,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_flat_white_b16",
+  "group": "packaging",
+  "sourceTriangles": 2233,
+  "triangles": 198,
+  "sourceBytes": 294628,
+  "bytes": 4524,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_glove_a01",
+  "group": "packaging",
+  "sourceTriangles": 2724,
+  "triangles": 450,
+  "sourceBytes": 151320,
+  "bytes": 8144,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_long_a01",
+  "group": "packaging",
+  "sourceTriangles": 2910,
+  "triangles": 238,
+  "sourceBytes": 443836,
+  "bytes": 5552,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "box_long_a02",
+  "group": "packaging",
+  "sourceTriangles": 2092,
+  "triangles": 216,
+  "sourceBytes": 438588,
+  "bytes": 5016,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "box_long_a03",
+  "group": "packaging",
+  "sourceTriangles": 2240,
+  "triangles": 243,
+  "sourceBytes": 437760,
+  "bytes": 5368,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_long_a05",
+  "group": "packaging",
+  "sourceTriangles": 4576,
+  "triangles": 228,
+  "sourceBytes": 455764,
+  "bytes": 5220,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_long_a08",
+  "group": "packaging",
+  "sourceTriangles": 4924,
+  "triangles": 237,
+  "sourceBytes": 456872,
+  "bytes": 5252,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "box_long_a10",
+  "group": "packaging",
+  "sourceTriangles": 4646,
+  "triangles": 239,
+  "sourceBytes": 454388,
+  "bytes": 5324,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "box_long_a11",
+  "group": "packaging",
+  "sourceTriangles": 4618,
+  "triangles": 232,
+  "sourceBytes": 453680,
+  "bytes": 5192,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "box_long_a12",
+  "group": "packaging",
+  "sourceTriangles": 2184,
+  "triangles": 243,
+  "sourceBytes": 437692,
+  "bytes": 5492,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "box_multiDepth_a01",
+  "group": "packaging",
+  "sourceTriangles": 4556,
+  "triangles": 276,
+  "sourceBytes": 447984,
+  "bytes": 5952,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_multiDepth_a03",
+  "group": "packaging",
+  "sourceTriangles": 4282,
+  "triangles": 978,
+  "sourceBytes": 447864,
+  "bytes": 16156,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "box_multiDepth_a04",
+  "group": "packaging",
+  "sourceTriangles": 7824,
+  "triangles": 283,
+  "sourceBytes": 512272,
+  "bytes": 6404,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_multiDepth_a05",
+  "group": "packaging",
+  "sourceTriangles": 8426,
+  "triangles": 277,
+  "sourceBytes": 464600,
+  "bytes": 5992,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_multiDepth_a06",
+  "group": "packaging",
+  "sourceTriangles": 6120,
+  "triangles": 271,
+  "sourceBytes": 503216,
+  "bytes": 5980,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_multiDepth_a08",
+  "group": "packaging",
+  "sourceTriangles": 6102,
+  "triangles": 286,
+  "sourceBytes": 460920,
+  "bytes": 5988,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_multiDepth_a09",
+  "group": "packaging",
+  "sourceTriangles": 6972,
+  "triangles": 282,
+  "sourceBytes": 515168,
+  "bytes": 6060,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_multiDepth_a10",
+  "group": "packaging",
+  "sourceTriangles": 5216,
+  "triangles": 276,
+  "sourceBytes": 447656,
+  "bytes": 5700,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_multiDepth_a11",
+  "group": "packaging",
+  "sourceTriangles": 3778,
+  "triangles": 278,
+  "sourceBytes": 493276,
+  "bytes": 5948,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_multiDepth_a12",
+  "group": "packaging",
+  "sourceTriangles": 3679,
+  "triangles": 280,
+  "sourceBytes": 492916,
+  "bytes": 6036,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_multiDepth_brown_b06",
+  "group": "packaging",
+  "sourceTriangles": 8700,
+  "triangles": 293,
+  "sourceBytes": 607848,
+  "bytes": 7264,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "box_multiDepth_brown_b07",
+  "group": "packaging",
+  "sourceTriangles": 9518,
+  "triangles": 292,
+  "sourceBytes": 615580,
+  "bytes": 7292,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "box_multiDepth_brown_b08",
+  "group": "packaging",
+  "sourceTriangles": 9230,
+  "triangles": 292,
+  "sourceBytes": 467360,
+  "bytes": 7188,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "box_multiDepth_brown_b09",
+  "group": "packaging",
+  "sourceTriangles": 9902,
+  "triangles": 282,
+  "sourceBytes": 476652,
+  "bytes": 6700,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "box_multiDepth_brown_b10",
+  "group": "packaging",
+  "sourceTriangles": 6790,
+  "triangles": 221,
+  "sourceBytes": 454688,
+  "bytes": 5692,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "box_multiDepth_brown_b11",
+  "group": "packaging",
+  "sourceTriangles": 6762,
+  "triangles": 294,
+  "sourceBytes": 455064,
+  "bytes": 7464,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "box_multiDepth_white_b05",
+  "group": "packaging",
+  "sourceTriangles": 9964,
+  "triangles": 275,
+  "sourceBytes": 330028,
+  "bytes": 6652,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "box_multiDepth_white_b06",
+  "group": "packaging",
+  "sourceTriangles": 8700,
+  "triangles": 280,
+  "sourceBytes": 320528,
+  "bytes": 7052,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "box_paper_office_burgundy_a01",
+  "group": "packaging",
+  "sourceTriangles": 2074,
+  "triangles": 1176,
+  "sourceBytes": 142912,
+  "bytes": 23380,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_paper_office_dark_green_a01",
+  "group": "packaging",
+  "sourceTriangles": 2074,
+  "triangles": 1184,
+  "sourceBytes": 142684,
+  "bytes": 23764,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_paper_office_dark_mint_a01",
+  "group": "packaging",
+  "sourceTriangles": 2074,
+  "triangles": 1139,
+  "sourceBytes": 142812,
+  "bytes": 22764,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "box_printer_a01",
+  "group": "packaging",
+  "sourceTriangles": 1998,
+  "triangles": 234,
+  "sourceBytes": 434748,
+  "bytes": 5476,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_printer_a08",
+  "group": "packaging",
+  "sourceTriangles": 3414,
+  "triangles": 225,
+  "sourceBytes": 495452,
+  "bytes": 4964,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "box_printer_a10",
+  "group": "packaging",
+  "sourceTriangles": 3310,
+  "triangles": 236,
+  "sourceBytes": 442728,
+  "bytes": 5324,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "box_printer_brown_b01",
+  "group": "packaging",
+  "sourceTriangles": 3370,
+  "triangles": 229,
+  "sourceBytes": 492032,
+  "bytes": 5048,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_printer_brown_b02",
+  "group": "packaging",
+  "sourceTriangles": 2390,
+  "triangles": 244,
+  "sourceBytes": 489004,
+  "bytes": 5540,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "box_printer_brown_b03",
+  "group": "packaging",
+  "sourceTriangles": 3264,
+  "triangles": 252,
+  "sourceBytes": 443276,
+  "bytes": 5392,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_printer_brown_b04",
+  "group": "packaging",
+  "sourceTriangles": 3264,
+  "triangles": 246,
+  "sourceBytes": 493712,
+  "bytes": 5280,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_printer_brown_b05",
+  "group": "packaging",
+  "sourceTriangles": 3540,
+  "triangles": 220,
+  "sourceBytes": 495876,
+  "bytes": 4984,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_printer_brown_b06",
+  "group": "packaging",
+  "sourceTriangles": 3334,
+  "triangles": 243,
+  "sourceBytes": 494140,
+  "bytes": 5248,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_printer_brown_b07",
+  "group": "packaging",
+  "sourceTriangles": 2598,
+  "triangles": 235,
+  "sourceBytes": 439832,
+  "bytes": 5364,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "box_printer_brown_b09",
+  "group": "packaging",
+  "sourceTriangles": 3262,
+  "triangles": 247,
+  "sourceBytes": 493636,
+  "bytes": 5384,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_printer_brown_b10",
+  "group": "packaging",
+  "sourceTriangles": 3174,
+  "triangles": 225,
+  "sourceBytes": 490416,
+  "bytes": 4940,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "box_printer_white_b01",
+  "group": "packaging",
+  "sourceTriangles": 3370,
+  "triangles": 231,
+  "sourceBytes": 298868,
+  "bytes": 5048,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_printer_white_b02",
+  "group": "packaging",
+  "sourceTriangles": 2390,
+  "triangles": 241,
+  "sourceBytes": 321768,
+  "bytes": 5416,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "box_printer_white_b04",
+  "group": "packaging",
+  "sourceTriangles": 3264,
+  "triangles": 246,
+  "sourceBytes": 326604,
+  "bytes": 5328,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "box_printer_white_b05",
+  "group": "packaging",
+  "sourceTriangles": 3540,
+  "triangles": 224,
+  "sourceBytes": 328408,
+  "bytes": 5008,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "box_printer_white_b07",
+  "group": "packaging",
+  "sourceTriangles": 2412,
+  "triangles": 240,
+  "sourceBytes": 295564,
+  "bytes": 5460,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "bucket_utility_gray_a01",
+  "group": "packaging",
+  "sourceTriangles": 14990,
+  "triangles": 999,
+  "sourceBytes": 180636,
+  "bytes": 13412,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "bucket_utility_gray_a02",
+  "group": "packaging",
+  "sourceTriangles": 15050,
+  "triangles": 999,
+  "sourceBytes": 180360,
+  "bytes": 13412,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "bucket_utility_red_a01",
+  "group": "packaging",
+  "sourceTriangles": 14990,
+  "triangles": 1000,
+  "sourceBytes": 150932,
+  "bytes": 13428,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "bucket_utility_red_a02",
+  "group": "packaging",
+  "sourceTriangles": 15050,
+  "triangles": 997,
+  "sourceBytes": 150292,
+  "bytes": 13412,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "case_a01",
+  "group": "packaging",
+  "sourceTriangles": 61360,
+  "triangles": 877,
+  "sourceBytes": 512140,
+  "bytes": 12984,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "case_c02",
+  "group": "packaging",
+  "sourceTriangles": 20856,
+  "triangles": 969,
+  "sourceBytes": 333948,
+  "bytes": 14916,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "case_d01",
+  "group": "packaging",
+  "sourceTriangles": 44426,
+  "triangles": 962,
+  "sourceBytes": 385160,
+  "bytes": 15032,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "case_e01",
+  "group": "packaging",
+  "sourceTriangles": 19217,
+  "triangles": 981,
+  "sourceBytes": 192664,
+  "bytes": 17392,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "container_black_c04",
+  "group": "packaging",
+  "sourceTriangles": 21706,
+  "triangles": 929,
+  "sourceBytes": 188172,
+  "bytes": 12332,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "container_bottle_clay_a01",
+  "group": "packaging",
+  "sourceTriangles": 37728,
+  "triangles": 1374,
+  "sourceBytes": 382460,
+  "bytes": 18636,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "container_bottle_glass_a01",
+  "group": "packaging",
+  "sourceTriangles": 37728,
+  "triangles": 1361,
+  "sourceBytes": 368200,
+  "bytes": 18908,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "container_can_tin_open_a01",
+  "group": "packaging",
+  "sourceTriangles": 51366,
+  "triangles": 997,
+  "sourceBytes": 375052,
+  "bytes": 13212,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "container_can_tin_open_a02",
+  "group": "packaging",
+  "sourceTriangles": 51386,
+  "triangles": 1958,
+  "sourceBytes": 367044,
+  "bytes": 25904,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "container_glossy_black_c04",
+  "group": "packaging",
+  "sourceTriangles": 21706,
+  "triangles": 933,
+  "sourceBytes": 171080,
+  "bytes": 12320,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "container_gray_c04",
+  "group": "packaging",
+  "sourceTriangles": 21706,
+  "triangles": 930,
+  "sourceBytes": 184264,
+  "bytes": 12288,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "container_jar_glass_black_a01",
+  "group": "packaging",
+  "sourceTriangles": 25676,
+  "triangles": 1255,
+  "sourceBytes": 373800,
+  "bytes": 18540,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "container_jar_glass_black_a02",
+  "group": "packaging",
+  "sourceTriangles": 28772,
+  "triangles": 2000,
+  "sourceBytes": 391104,
+  "bytes": 27200,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "container_jar_glass_gold_a01",
+  "group": "packaging",
+  "sourceTriangles": 25676,
+  "triangles": 1264,
+  "sourceBytes": 324788,
+  "bytes": 17344,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "container_jar_glass_gold_a02",
+  "group": "packaging",
+  "sourceTriangles": 28772,
+  "triangles": 1998,
+  "sourceBytes": 342060,
+  "bytes": 25856,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "container_jar_glass_red_a01",
+  "group": "packaging",
+  "sourceTriangles": 25676,
+  "triangles": 1237,
+  "sourceBytes": 451128,
+  "bytes": 16872,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "container_jar_glass_red_a02",
+  "group": "packaging",
+  "sourceTriangles": 28772,
+  "triangles": 999,
+  "sourceBytes": 468396,
+  "bytes": 13844,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "container_jar_glass_silver_a01",
+  "group": "packaging",
+  "sourceTriangles": 25676,
+  "triangles": 1278,
+  "sourceBytes": 354344,
+  "bytes": 17452,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "container_jar_glass_silver_a02",
+  "group": "packaging",
+  "sourceTriangles": 28772,
+  "triangles": 1000,
+  "sourceBytes": 371700,
+  "bytes": 13500,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "container_orange_c04",
+  "group": "packaging",
+  "sourceTriangles": 21706,
+  "triangles": 995,
+  "sourceBytes": 189264,
+  "bytes": 13028,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "container_plastic_grit_black_b01",
+  "group": "packaging",
+  "sourceTriangles": 194506,
+  "triangles": 2622,
+  "sourceBytes": 1668032,
+  "bytes": 36392,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "container_plastic_grit_blue_b01",
+  "group": "packaging",
+  "sourceTriangles": 194506,
+  "triangles": 1708,
+  "sourceBytes": 1670092,
+  "bytes": 24396,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "container_plastic_grit_green_b01",
+  "group": "packaging",
+  "sourceTriangles": 194506,
+  "triangles": 2620,
+  "sourceBytes": 1665648,
+  "bytes": 36164,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "container_recycle_blue_b02",
+  "group": "packaging",
+  "sourceTriangles": 98012,
+  "triangles": 1812,
+  "sourceBytes": 806264,
+  "bytes": 24444,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "container_recycle_blue_b03",
+  "group": "packaging",
+  "sourceTriangles": 83852,
+  "triangles": 1970,
+  "sourceBytes": 681164,
+  "bytes": 25696,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "container_recycle_blue_b04",
+  "group": "packaging",
+  "sourceTriangles": 118524,
+  "triangles": 1780,
+  "sourceBytes": 951020,
+  "bytes": 24296,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "container_recycle_blue_wheeled_a01",
+  "group": "packaging",
+  "sourceTriangles": 141872,
+  "triangles": 1832,
+  "sourceBytes": 1190404,
+  "bytes": 24568,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "container_recycle_blue_wheeled_a02",
+  "group": "packaging",
+  "sourceTriangles": 104118,
+  "triangles": 1752,
+  "sourceBytes": 906908,
+  "bytes": 23244,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "container_recycle_green_a03",
+  "group": "packaging",
+  "sourceTriangles": 15688,
+  "triangles": 499,
+  "sourceBytes": 120380,
+  "bytes": 7972,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "container_recycle_green_b02",
+  "group": "packaging",
+  "sourceTriangles": 98012,
+  "triangles": 1782,
+  "sourceBytes": 801864,
+  "bytes": 24248,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "container_recycle_green_b03",
+  "group": "packaging",
+  "sourceTriangles": 83852,
+  "triangles": 1965,
+  "sourceBytes": 676724,
+  "bytes": 25656,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "container_recycle_green_b04",
+  "group": "packaging",
+  "sourceTriangles": 118524,
+  "triangles": 1771,
+  "sourceBytes": 946668,
+  "bytes": 24208,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "container_recycle_square_blue_a02",
+  "group": "packaging",
+  "sourceTriangles": 11652,
+  "triangles": 719,
+  "sourceBytes": 136232,
+  "bytes": 11176,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "container_vial_glass_a01",
+  "group": "packaging",
+  "sourceTriangles": 6272,
+  "triangles": 548,
+  "sourceBytes": 210036,
+  "bytes": 9400,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "container_white_c04",
+  "group": "packaging",
+  "sourceTriangles": 21706,
+  "triangles": 937,
+  "sourceBytes": 170880,
+  "bytes": 12368,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "crate_black_a02",
+  "group": "packaging",
+  "sourceTriangles": 58592,
+  "triangles": 7750,
+  "sourceBytes": 513708,
+  "bytes": 86424,
+  "depthMatch": 0.876
+ },
+ {
+  "name": "crate_black_a08",
+  "group": "packaging",
+  "sourceTriangles": 48140,
+  "triangles": 7891,
+  "sourceBytes": 439972,
+  "bytes": 88916,
+  "depthMatch": 0.911
+ },
+ {
+  "name": "crate_black_a14",
+  "group": "packaging",
+  "sourceTriangles": 38806,
+  "triangles": 7850,
+  "sourceBytes": 360960,
+  "bytes": 89772,
+  "depthMatch": 0.941
+ },
+ {
+  "name": "crate_blue_a01",
+  "group": "packaging",
+  "sourceTriangles": 60744,
+  "triangles": 7501,
+  "sourceBytes": 527184,
+  "bytes": 85800,
+  "depthMatch": 0.86
+ },
+ {
+  "name": "crate_blue_a02",
+  "group": "packaging",
+  "sourceTriangles": 58592,
+  "triangles": 7726,
+  "sourceBytes": 509000,
+  "bytes": 86124,
+  "depthMatch": 0.876
+ },
+ {
+  "name": "crate_blue_a08",
+  "group": "packaging",
+  "sourceTriangles": 48140,
+  "triangles": 7895,
+  "sourceBytes": 435144,
+  "bytes": 88976,
+  "depthMatch": 0.91
+ },
+ {
+  "name": "crate_gray_a08",
+  "group": "packaging",
+  "sourceTriangles": 48140,
+  "triangles": 7903,
+  "sourceBytes": 427688,
+  "bytes": 89132,
+  "depthMatch": 0.91
+ },
+ {
+  "name": "crate_gray_a14",
+  "group": "packaging",
+  "sourceTriangles": 38806,
+  "triangles": 7930,
+  "sourceBytes": 348796,
+  "bytes": 90288,
+  "depthMatch": 0.943
+ },
+ {
+  "name": "crate_gray_a20",
+  "group": "packaging",
+  "sourceTriangles": 65928,
+  "triangles": 19904,
+  "sourceBytes": 553800,
+  "bytes": 234976,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "crate_green_a01",
+  "group": "packaging",
+  "sourceTriangles": 60744,
+  "triangles": 7383,
+  "sourceBytes": 524092,
+  "bytes": 84912,
+  "depthMatch": 0.855
+ },
+ {
+  "name": "crate_green_a02",
+  "group": "packaging",
+  "sourceTriangles": 58592,
+  "triangles": 7676,
+  "sourceBytes": 505904,
+  "bytes": 85920,
+  "depthMatch": 0.876
+ },
+ {
+  "name": "crate_green_a20",
+  "group": "packaging",
+  "sourceTriangles": 65936,
+  "triangles": 19896,
+  "sourceBytes": 558284,
+  "bytes": 234892,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "crate_orange_a19",
+  "group": "packaging",
+  "sourceTriangles": 108400,
+  "triangles": 20000,
+  "sourceBytes": 841808,
+  "bytes": 223492,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "crate_orange_a20",
+  "group": "packaging",
+  "sourceTriangles": 65928,
+  "triangles": 19907,
+  "sourceBytes": 557496,
+  "bytes": 234960,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "crate_plywood_a04",
+  "group": "packaging",
+  "sourceTriangles": 3542,
+  "triangles": 280,
+  "sourceBytes": 375716,
+  "bytes": 7140,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "crate_plywood_b01",
+  "group": "packaging",
+  "sourceTriangles": 25110,
+  "triangles": 470,
+  "sourceBytes": 1106252,
+  "bytes": 9936,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "crate_plywood_b02",
+  "group": "packaging",
+  "sourceTriangles": 20320,
+  "triangles": 473,
+  "sourceBytes": 1273968,
+  "bytes": 9644,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "crate_plywood_b03",
+  "group": "packaging",
+  "sourceTriangles": 28802,
+  "triangles": 478,
+  "sourceBytes": 1388764,
+  "bytes": 10092,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "crate_plywood_b04",
+  "group": "packaging",
+  "sourceTriangles": 28804,
+  "triangles": 484,
+  "sourceBytes": 1324312,
+  "bytes": 10160,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "crate_plywood_b05",
+  "group": "packaging",
+  "sourceTriangles": 38082,
+  "triangles": 476,
+  "sourceBytes": 1382384,
+  "bytes": 10352,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "crate_plywood_b06",
+  "group": "packaging",
+  "sourceTriangles": 45638,
+  "triangles": 299,
+  "sourceBytes": 1491488,
+  "bytes": 7616,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "crate_red_a01",
+  "group": "packaging",
+  "sourceTriangles": 60744,
+  "triangles": 7448,
+  "sourceBytes": 537608,
+  "bytes": 85128,
+  "depthMatch": 0.857
+ },
+ {
+  "name": "crate_red_a19",
+  "group": "packaging",
+  "sourceTriangles": 108400,
+  "triangles": 19999,
+  "sourceBytes": 856096,
+  "bytes": 223496,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "crate_violet_a01",
+  "group": "packaging",
+  "sourceTriangles": 60744,
+  "triangles": 7422,
+  "sourceBytes": 527552,
+  "bytes": 84988,
+  "depthMatch": 0.858
+ },
+ {
+  "name": "crate_white_a01",
+  "group": "packaging",
+  "sourceTriangles": 60744,
+  "triangles": 7470,
+  "sourceBytes": 505968,
+  "bytes": 85528,
+  "depthMatch": 0.858
+ },
+ {
+  "name": "crate_white_a14",
+  "group": "packaging",
+  "sourceTriangles": 38806,
+  "triangles": 7945,
+  "sourceBytes": 335036,
+  "bytes": 90392,
+  "depthMatch": 0.941
+ },
+ {
+  "name": "crate_white_a20",
+  "group": "packaging",
+  "sourceTriangles": 65928,
+  "triangles": 19902,
+  "sourceBytes": 540140,
+  "bytes": 234928,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "crate_yellow_a01",
+  "group": "packaging",
+  "sourceTriangles": 60744,
+  "triangles": 7475,
+  "sourceBytes": 542312,
+  "bytes": 85512,
+  "depthMatch": 0.859
+ },
+ {
+  "name": "crate_yellow_a07",
+  "group": "packaging",
+  "sourceTriangles": 49028,
+  "triangles": 7508,
+  "sourceBytes": 448980,
+  "bytes": 87672,
+  "depthMatch": 0.9
+ },
+ {
+  "name": "drum_fiber_a02",
+  "group": "packaging",
+  "sourceTriangles": 25425,
+  "triangles": 429,
+  "sourceBytes": 289148,
+  "bytes": 8044,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "drum_fiber_a04",
+  "group": "packaging",
+  "sourceTriangles": 25393,
+  "triangles": 441,
+  "sourceBytes": 288248,
+  "bytes": 8116,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "drum_fiber_a05",
+  "group": "packaging",
+  "sourceTriangles": 25417,
+  "triangles": 794,
+  "sourceBytes": 289268,
+  "bytes": 13304,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "drum_plastic_black_a05",
+  "group": "packaging",
+  "sourceTriangles": 48644,
+  "triangles": 916,
+  "sourceBytes": 367304,
+  "bytes": 12820,
+  "depthMatch": 0.969
  },
  {
   "name": "drum_plastic_blue_a01",
   "group": "packaging",
   "sourceTriangles": 27858,
-  "triangles": 498,
+  "triangles": 497,
   "sourceBytes": 235812,
-  "bytes": 7156,
-  "depthMatch": 0.96
+  "bytes": 7152,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "drum_plastic_blue_a02",
+  "group": "packaging",
+  "sourceTriangles": 40424,
+  "triangles": 905,
+  "sourceBytes": 338672,
+  "bytes": 13052,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "drum_plastic_blue_a03",
+  "group": "packaging",
+  "sourceTriangles": 66466,
+  "triangles": 910,
+  "sourceBytes": 472148,
+  "bytes": 12464,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "drum_plastic_blue_a04",
+  "group": "packaging",
+  "sourceTriangles": 68922,
+  "triangles": 1769,
+  "sourceBytes": 561148,
+  "bytes": 24184,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "drum_plastic_natural_a03",
+  "group": "packaging",
+  "sourceTriangles": 66466,
+  "triangles": 913,
+  "sourceBytes": 462300,
+  "bytes": 12436,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "drum_plastic_natural_a04",
+  "group": "packaging",
+  "sourceTriangles": 68922,
+  "triangles": 1773,
+  "sourceBytes": 542444,
+  "bytes": 24180,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "drum_plastic_natural_a05",
+  "group": "packaging",
+  "sourceTriangles": 48644,
+  "triangles": 919,
+  "sourceBytes": 351204,
+  "bytes": 12792,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "drum_plastic_nesting_a02",
+  "group": "packaging",
+  "sourceTriangles": 33534,
+  "triangles": 838,
+  "sourceBytes": 375156,
+  "bytes": 12272,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "drum_steel_a01",
+  "group": "packaging",
+  "sourceTriangles": 100236,
+  "triangles": 1432,
+  "sourceBytes": 975060,
+  "bytes": 19416,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "drum_steel_a02",
+  "group": "packaging",
+  "sourceTriangles": 95044,
+  "triangles": 1490,
+  "sourceBytes": 932932,
+  "bytes": 20308,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "ibcTank_a02",
+  "group": "packaging",
+  "sourceTriangles": 135564,
+  "triangles": 5519,
+  "sourceBytes": 1112216,
+  "bytes": 70660,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "ibcTank_heater_a01",
+  "group": "packaging",
+  "sourceTriangles": 201544,
+  "triangles": 1789,
+  "sourceBytes": 1932788,
+  "bytes": 25424,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "ibcTank_steel_stainless_a01",
+  "group": "packaging",
+  "sourceTriangles": 270205,
+  "triangles": 1972,
+  "sourceBytes": 2036276,
+  "bytes": 29340,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "pail_closedHead_blue_a01",
+  "group": "packaging",
+  "sourceTriangles": 24876,
+  "triangles": 984,
+  "sourceBytes": 208704,
+  "bytes": 13336,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "pail_closedHead_natural_a01",
+  "group": "packaging",
+  "sourceTriangles": 24876,
+  "triangles": 986,
+  "sourceBytes": 197856,
+  "bytes": 13348,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "pail_plastic_green_a02",
+  "group": "packaging",
+  "sourceTriangles": 7104,
+  "triangles": 996,
+  "sourceBytes": 62300,
+  "bytes": 13144,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "pail_plastic_red_a02",
+  "group": "packaging",
+  "sourceTriangles": 7104,
+  "triangles": 996,
+  "sourceBytes": 62300,
+  "bytes": 13144,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "pail_plastic_yellow_a02",
+  "group": "packaging",
+  "sourceTriangles": 7104,
+  "triangles": 996,
+  "sourceBytes": 62280,
+  "bytes": 13144,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "pail_screwTop_blue_a02",
+  "group": "packaging",
+  "sourceTriangles": 37022,
+  "triangles": 1359,
+  "sourceBytes": 256916,
+  "bytes": 18964,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "pail_screwTop_red_a01",
+  "group": "packaging",
+  "sourceTriangles": 37022,
+  "triangles": 1487,
+  "sourceBytes": 254352,
+  "bytes": 20776,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "pail_screwTop_red_a02",
+  "group": "packaging",
+  "sourceTriangles": 37022,
+  "triangles": 1545,
+  "sourceBytes": 256676,
+  "bytes": 21524,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "pail_screwTop_white_glossy_a01",
+  "group": "packaging",
+  "sourceTriangles": 37022,
+  "triangles": 1347,
+  "sourceBytes": 316476,
+  "bytes": 18756,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "pail_screwTop_white_glossy_a02",
+  "group": "packaging",
+  "sourceTriangles": 37022,
+  "triangles": 1347,
+  "sourceBytes": 318352,
+  "bytes": 18928,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "paperbag_a01",
+  "group": "packaging",
+  "sourceTriangles": 8652,
+  "triangles": 499,
+  "sourceBytes": 471472,
+  "bytes": 7112,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "paperbag_a02",
+  "group": "packaging",
+  "sourceTriangles": 10118,
+  "triangles": 294,
+  "sourceBytes": 686344,
+  "bytes": 4884,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "paperbag_a03",
+  "group": "packaging",
+  "sourceTriangles": 10118,
+  "triangles": 296,
+  "sourceBytes": 579432,
+  "bytes": 4884,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "warehouse_barrel_plastic_a01",
+  "group": "packaging",
+  "sourceTriangles": 21600,
+  "triangles": 894,
+  "sourceBytes": 371296,
+  "bytes": 12700,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "warehouse_box_cube_a07",
+  "group": "packaging",
+  "sourceTriangles": 2862,
+  "triangles": 212,
+  "sourceBytes": 441520,
+  "bytes": 5168,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "warehouse_box_cube_a10",
+  "group": "packaging",
+  "sourceTriangles": 7508,
+  "triangles": 193,
+  "sourceBytes": 519588,
+  "bytes": 4880,
+  "depthMatch": 0.999
  },
  {
   "name": "cart_computer_a01",

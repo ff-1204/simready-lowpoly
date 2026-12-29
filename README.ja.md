@@ -2,7 +2,7 @@
 
 [English](README.md) | [한국어](README.ko.md) | 日本語
 
-NVIDIA SimReady の3Dモデル1,410点をローポリ化したファイルです。1.97 GB を 46.0 MB に縮小しました。テクスチャを使わず頂点カラーだけを持つGLBなので、three.js など `KHR_mesh_quantization` に対応した glTF 2.0 ビューアーでそのまま開けます。
+NVIDIA SimReady の3Dモデル1,663点をローポリ化したファイルです。2.10 GB を 52.8 MB に縮小しました。テクスチャを使わず頂点カラーだけを持つGLBなので、three.js など `KHR_mesh_quantization` に対応した glTF 2.0 ビューアーでそのまま開けます。
 
 ![左が元のモデル、右がローポリ](compare.png)
 
@@ -38,7 +38,7 @@ NVIDIA SimReady の3Dモデル1,410点をローポリ化したファイルです
 |---|---|---:|---:|---:|---|
 | `food` | 食品・飲料 | 531 | 2 | 12 KB | - |
 | `kitchen` | キッチン・食器 | 225 | 225 | 2.7 MB | [表示](preview/kitchen.png) |
-| `packaging` | 梱包・容器 | 255 | 2 | 12 KB | - |
+| `packaging` | 梱包・容器 | 255 | 255 | 6.8 MB | [表示](preview/packaging.png) |
 | `logistics` | 物流・保管 | 157 | 157 | 10.4 MB | [表示](preview/logistics.png) |
 | `tools` | 工具・整備 | 403 | 1 | 23 KB | - |
 | `automotive` | 自動車部品 | 283 | 283 | 13.3 MB | [表示](preview/automotive.png) |
