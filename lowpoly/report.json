@@ -5,8 +5,3419 @@
   "sourceTriangles": 8856,
   "triangles": 300,
   "sourceBytes": 124876,
-  "bytes": 4932,
+  "bytes": 4884,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_beverage_beerBottle_b01",
+  "group": "food",
+  "sourceTriangles": 20746,
+  "triangles": 1907,
+  "sourceBytes": 274444,
+  "bytes": 26616,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_beerBottle_c01",
+  "group": "food",
+  "sourceTriangles": 6118,
+  "triangles": 1998,
+  "sourceBytes": 128112,
+  "bytes": 28412,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_beverage_beerBottle_e01",
+  "group": "food",
+  "sourceTriangles": 22242,
+  "triangles": 3589,
+  "sourceBytes": 207748,
+  "bytes": 47388,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_beverage_beerBottle_f01",
+  "group": "food",
+  "sourceTriangles": 22908,
+  "triangles": 3000,
+  "sourceBytes": 190088,
+  "bytes": 41428,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_beerBottle_g01",
+  "group": "food",
+  "sourceTriangles": 22770,
+  "triangles": 1999,
+  "sourceBytes": 196940,
+  "bytes": 28052,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_beerBottle_h01",
+  "group": "food",
+  "sourceTriangles": 9312,
+  "triangles": 2146,
+  "sourceBytes": 566852,
+  "bytes": 30280,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_beverage_beerBottle_i01",
+  "group": "food",
+  "sourceTriangles": 24926,
+  "triangles": 2986,
+  "sourceBytes": 262304,
+  "bytes": 43064,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_beerBottle_j01",
+  "group": "food",
+  "sourceTriangles": 23200,
+  "triangles": 3540,
+  "sourceBytes": 215620,
+  "bytes": 47948,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_beerBottle_k01",
+  "group": "food",
+  "sourceTriangles": 17884,
+  "triangles": 2209,
+  "sourceBytes": 176324,
+  "bytes": 32408,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_beverage_beerBottle_l01",
+  "group": "food",
+  "sourceTriangles": 18424,
+  "triangles": 3996,
+  "sourceBytes": 194616,
+  "bytes": 55836,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_beverage_beerBottle_m01",
+  "group": "food",
+  "sourceTriangles": 19876,
+  "triangles": 2451,
+  "sourceBytes": 349528,
+  "bytes": 38916,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_beerBottle_n01",
+  "group": "food",
+  "sourceTriangles": 17714,
+  "triangles": 1964,
+  "sourceBytes": 156264,
+  "bytes": 29848,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_beerBottle_o01",
+  "group": "food",
+  "sourceTriangles": 15962,
+  "triangles": 3431,
+  "sourceBytes": 171236,
+  "bytes": 50104,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_beverage_beerBottle_p01",
+  "group": "food",
+  "sourceTriangles": 19548,
+  "triangles": 3875,
+  "sourceBytes": 221016,
+  "bytes": 54504,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_beverage_beerBottle_q01",
+  "group": "food",
+  "sourceTriangles": 9000,
+  "triangles": 3998,
+  "sourceBytes": 144516,
+  "bytes": 55284,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_beverage_bottledDrink_a01",
+  "group": "food",
+  "sourceTriangles": 31870,
+  "triangles": 2983,
+  "sourceBytes": 238312,
+  "bytes": 39308,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_beverage_bottledDrink_b01",
+  "group": "food",
+  "sourceTriangles": 11732,
+  "triangles": 1997,
+  "sourceBytes": 135872,
+  "bytes": 28892,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_bottledDrink_c01",
+  "group": "food",
+  "sourceTriangles": 10968,
+  "triangles": 1180,
+  "sourceBytes": 133640,
+  "bytes": 18220,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_beverage_bottledDrink_d01",
+  "group": "food",
+  "sourceTriangles": 22620,
+  "triangles": 2992,
+  "sourceBytes": 214940,
+  "bytes": 42316,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_beverage_bottledDrink_e01",
+  "group": "food",
+  "sourceTriangles": 22792,
+  "triangles": 1723,
+  "sourceBytes": 291528,
+  "bytes": 26232,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_beverage_bottledWater_b01",
+  "group": "food",
+  "sourceTriangles": 7080,
+  "triangles": 998,
+  "sourceBytes": 123560,
+  "bytes": 15096,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "food_beverage_bottledWater_c01",
+  "group": "food",
+  "sourceTriangles": 32312,
+  "triangles": 3999,
+  "sourceBytes": 236188,
+  "bytes": 52256,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_beverage_bottledWater_d01",
+  "group": "food",
+  "sourceTriangles": 18942,
+  "triangles": 2000,
+  "sourceBytes": 157472,
+  "bytes": 26784,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_beverage_bottledWater_e01",
+  "group": "food",
+  "sourceTriangles": 16736,
+  "triangles": 1999,
+  "sourceBytes": 192088,
+  "bytes": 27020,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_beverage_bottledWater_f01",
+  "group": "food",
+  "sourceTriangles": 12840,
+  "triangles": 1999,
+  "sourceBytes": 104676,
+  "bytes": 27448,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_beverage_bottledWater_g01",
+  "group": "food",
+  "sourceTriangles": 18938,
+  "triangles": 1798,
+  "sourceBytes": 151308,
+  "bytes": 25468,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_bottledWater_h01",
+  "group": "food",
+  "sourceTriangles": 18766,
+  "triangles": 2996,
+  "sourceBytes": 195936,
+  "bytes": 38772,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_beverage_bottledWater_i01",
+  "group": "food",
+  "sourceTriangles": 19964,
+  "triangles": 1999,
+  "sourceBytes": 167748,
+  "bytes": 26560,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_bottledWater_j01",
+  "group": "food",
+  "sourceTriangles": 31516,
+  "triangles": 2999,
+  "sourceBytes": 265440,
+  "bytes": 39508,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_beverage_bottledWater_k01",
+  "group": "food",
+  "sourceTriangles": 9856,
+  "triangles": 2000,
+  "sourceBytes": 153596,
+  "bytes": 28588,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_bottledWater_l01",
+  "group": "food",
+  "sourceTriangles": 24572,
+  "triangles": 2997,
+  "sourceBytes": 190012,
+  "bytes": 38280,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_beverage_bottledWater_m01",
+  "group": "food",
+  "sourceTriangles": 21934,
+  "triangles": 1992,
+  "sourceBytes": 172004,
+  "bytes": 25960,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_beverage_bottledWater_n01",
+  "group": "food",
+  "sourceTriangles": 24560,
+  "triangles": 2999,
+  "sourceBytes": 235200,
+  "bytes": 41968,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_beverage_bottledWater_o01",
+  "group": "food",
+  "sourceTriangles": 14678,
+  "triangles": 3999,
+  "sourceBytes": 160132,
+  "bytes": 51324,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_beverage_boxedDrink_a01",
+  "group": "food",
+  "sourceTriangles": 6592,
+  "triangles": 1959,
+  "sourceBytes": 142024,
+  "bytes": 29464,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_boxedDrink_b01",
+  "group": "food",
+  "sourceTriangles": 7212,
+  "triangles": 992,
+  "sourceBytes": 87044,
+  "bytes": 15524,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_boxedDrink_c01",
+  "group": "food",
+  "sourceTriangles": 6286,
+  "triangles": 1954,
+  "sourceBytes": 89488,
+  "bytes": 28932,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_boxedDrink_d01",
+  "group": "food",
+  "sourceTriangles": 17120,
+  "triangles": 495,
+  "sourceBytes": 353164,
+  "bytes": 8480,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_beverage_boxedDrink_e01",
+  "group": "food",
+  "sourceTriangles": 6286,
+  "triangles": 991,
+  "sourceBytes": 87976,
+  "bytes": 15880,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_boxedDrink_f01",
+  "group": "food",
+  "sourceTriangles": 22700,
+  "triangles": 1087,
+  "sourceBytes": 232632,
+  "bytes": 17316,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_boxedDrink_g01",
+  "group": "food",
+  "sourceTriangles": 2419,
+  "triangles": 1984,
+  "sourceBytes": 62576,
+  "bytes": 30012,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_beverage_can_b01",
+  "group": "food",
+  "sourceTriangles": 8742,
+  "triangles": 2000,
+  "sourceBytes": 91328,
+  "bytes": 30412,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_beverage_can_c01",
+  "group": "food",
+  "sourceTriangles": 12524,
+  "triangles": 1959,
+  "sourceBytes": 111476,
+  "bytes": 31936,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_can_d01",
+  "group": "food",
+  "sourceTriangles": 14124,
+  "triangles": 998,
+  "sourceBytes": 108228,
+  "bytes": 15880,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_beverage_can_e01",
+  "group": "food",
+  "sourceTriangles": 13649,
+  "triangles": 1261,
+  "sourceBytes": 139224,
+  "bytes": 21656,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "food_beverage_can_f01",
+  "group": "food",
+  "sourceTriangles": 18432,
+  "triangles": 1998,
+  "sourceBytes": 160624,
+  "bytes": 31004,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_can_g01",
+  "group": "food",
+  "sourceTriangles": 13937,
+  "triangles": 1353,
+  "sourceBytes": 143196,
+  "bytes": 21696,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_beverage_can_h01",
+  "group": "food",
+  "sourceTriangles": 11652,
+  "triangles": 1996,
+  "sourceBytes": 100300,
+  "bytes": 31896,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_can_i01",
+  "group": "food",
+  "sourceTriangles": 10992,
+  "triangles": 1457,
+  "sourceBytes": 104192,
+  "bytes": 23712,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_beverage_can_j01",
+  "group": "food",
+  "sourceTriangles": 7376,
+  "triangles": 1975,
+  "sourceBytes": 81736,
+  "bytes": 30956,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_can_k01",
+  "group": "food",
+  "sourceTriangles": 14086,
+  "triangles": 995,
+  "sourceBytes": 104900,
+  "bytes": 14868,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_beverage_can_l01",
+  "group": "food",
+  "sourceTriangles": 12390,
+  "triangles": 1922,
+  "sourceBytes": 126320,
+  "bytes": 29540,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_can_m01",
+  "group": "food",
+  "sourceTriangles": 12414,
+  "triangles": 1971,
+  "sourceBytes": 112728,
+  "bytes": 30448,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_can_n01",
+  "group": "food",
+  "sourceTriangles": 4476,
+  "triangles": 1985,
+  "sourceBytes": 73860,
+  "bytes": 30644,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_champagneBottle_a01",
+  "group": "food",
+  "sourceTriangles": 4078,
+  "triangles": 3998,
+  "sourceBytes": 70560,
+  "bytes": 50856,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_beverage_coffeeCup_a01",
+  "group": "food",
+  "sourceTriangles": 10236,
+  "triangles": 1347,
+  "sourceBytes": 203884,
+  "bytes": 22636,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_beverage_coffeeCup_a02",
+  "group": "food",
+  "sourceTriangles": 10236,
+  "triangles": 1392,
+  "sourceBytes": 135192,
+  "bytes": 23072,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_beverage_coffeeCup_a03",
+  "group": "food",
+  "sourceTriangles": 10236,
+  "triangles": 1394,
+  "sourceBytes": 176148,
+  "bytes": 24716,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_beverage_coffeeCup_b01",
+  "group": "food",
+  "sourceTriangles": 6764,
+  "triangles": 1475,
+  "sourceBytes": 143568,
+  "bytes": 24352,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_beverage_coffeeCup_c01",
+  "group": "food",
+  "sourceTriangles": 12916,
+  "triangles": 804,
+  "sourceBytes": 138968,
+  "bytes": 12460,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_beverage_coffeeCup_d01",
+  "group": "food",
+  "sourceTriangles": 11952,
+  "triangles": 1582,
+  "sourceBytes": 120088,
+  "bytes": 24608,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_beverage_coffeeCup_e01",
+  "group": "food",
+  "sourceTriangles": 6978,
+  "triangles": 1354,
+  "sourceBytes": 121904,
+  "bytes": 22504,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_beverage_coffeeCup_f01",
+  "group": "food",
+  "sourceTriangles": 8216,
+  "triangles": 1410,
+  "sourceBytes": 113920,
+  "bytes": 21052,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_beverage_coffeeCup_g01",
+  "group": "food",
+  "sourceTriangles": 12986,
+  "triangles": 1306,
+  "sourceBytes": 175980,
+  "bytes": 20496,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_beverage_coffeeCup_h01",
+  "group": "food",
+  "sourceTriangles": 10494,
+  "triangles": 1168,
+  "sourceBytes": 182784,
+  "bytes": 20332,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_beverage_coffeeCup_i01",
+  "group": "food",
+  "sourceTriangles": 9914,
+  "triangles": 1225,
+  "sourceBytes": 127960,
+  "bytes": 19796,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_beverage_coffeeCup_j01",
+  "group": "food",
+  "sourceTriangles": 12790,
+  "triangles": 1474,
+  "sourceBytes": 131480,
+  "bytes": 21596,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_beverage_coffeeCup_k01",
+  "group": "food",
+  "sourceTriangles": 14380,
+  "triangles": 1263,
+  "sourceBytes": 195864,
+  "bytes": 20976,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_beverage_coffeeCup_l01",
+  "group": "food",
+  "sourceTriangles": 11590,
+  "triangles": 1261,
+  "sourceBytes": 117376,
+  "bytes": 20180,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_beverage_coffeeCup_m01",
+  "group": "food",
+  "sourceTriangles": 8812,
+  "triangles": 1373,
+  "sourceBytes": 148444,
+  "bytes": 23436,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_beverage_coffeeCup_n01",
+  "group": "food",
+  "sourceTriangles": 13200,
+  "triangles": 765,
+  "sourceBytes": 239136,
+  "bytes": 11816,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_beverage_coffeeCup_o01",
+  "group": "food",
+  "sourceTriangles": 9150,
+  "triangles": 1310,
+  "sourceBytes": 153768,
+  "bytes": 22608,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_beverage_ginBottle_a01",
+  "group": "food",
+  "sourceTriangles": 5984,
+  "triangles": 2680,
+  "sourceBytes": 235380,
+  "bytes": 34160,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_beverage_ginBottle_b01",
+  "group": "food",
+  "sourceTriangles": 24940,
+  "triangles": 1986,
+  "sourceBytes": 193632,
+  "bytes": 27580,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "food_beverage_ginBottle_c01",
+  "group": "food",
+  "sourceTriangles": 19212,
+  "triangles": 3888,
+  "sourceBytes": 233904,
+  "bytes": 52268,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_beverage_rumBottle_a01",
+  "group": "food",
+  "sourceTriangles": 22136,
+  "triangles": 965,
+  "sourceBytes": 329684,
+  "bytes": 14264,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_beverage_tequilaBottle_a01",
+  "group": "food",
+  "sourceTriangles": 5676,
+  "triangles": 943,
+  "sourceBytes": 107724,
+  "bytes": 14308,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_beverage_vodkaBottle_a01",
+  "group": "food",
+  "sourceTriangles": 8304,
+  "triangles": 1999,
+  "sourceBytes": 110092,
+  "bytes": 27524,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_beverage_vodkaBottle_b01",
+  "group": "food",
+  "sourceTriangles": 13300,
+  "triangles": 2977,
+  "sourceBytes": 142468,
+  "bytes": 41980,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_beverage_whiskyBottle_a01",
+  "group": "food",
+  "sourceTriangles": 5926,
+  "triangles": 999,
+  "sourceBytes": 91164,
+  "bytes": 14000,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_whiskyBottle_b01",
+  "group": "food",
+  "sourceTriangles": 20576,
+  "triangles": 1605,
+  "sourceBytes": 176360,
+  "bytes": 24144,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_beverage_whiskyBottle_c01",
+  "group": "food",
+  "sourceTriangles": 8900,
+  "triangles": 999,
+  "sourceBytes": 127080,
+  "bytes": 13956,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_beverage_whiskyBottle_d01",
+  "group": "food",
+  "sourceTriangles": 13412,
+  "triangles": 2926,
+  "sourceBytes": 168956,
+  "bytes": 41676,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_bottle_mustard_a01",
+  "group": "food",
+  "sourceTriangles": 16381,
+  "triangles": 998,
+  "sourceBytes": 164884,
+  "bytes": 14072,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_box_cracker_a01",
+  "group": "food",
+  "sourceTriangles": 16384,
+  "triangles": 2000,
+  "sourceBytes": 208296,
+  "bytes": 30888,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_box_gelatin_a01",
+  "group": "food",
+  "sourceTriangles": 16380,
+  "triangles": 2000,
+  "sourceBytes": 248832,
+  "bytes": 29788,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_box_sugar_a01",
+  "group": "food",
+  "sourceTriangles": 16384,
+  "triangles": 1000,
+  "sourceBytes": 229852,
+  "bytes": 15536,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_can_tomatoSoup_a01",
+  "group": "food",
+  "sourceTriangles": 27242,
+  "triangles": 3737,
+  "sourceBytes": 344836,
+  "bytes": 52828,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_canned_beans_a01",
+  "group": "food",
+  "sourceTriangles": 115650,
+  "triangles": 1940,
+  "sourceBytes": 797716,
+  "bytes": 36816,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_canned_beans_a02",
+  "group": "food",
+  "sourceTriangles": 138556,
+  "triangles": 1936,
+  "sourceBytes": 900560,
+  "bytes": 35892,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_canned_beans_a03",
+  "group": "food",
+  "sourceTriangles": 122698,
+  "triangles": 1941,
+  "sourceBytes": 839988,
+  "bytes": 36220,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_canned_fruit_a01",
+  "group": "food",
+  "sourceTriangles": 58020,
+  "triangles": 3775,
+  "sourceBytes": 509120,
+  "bytes": 53784,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_canned_fruit_a02",
+  "group": "food",
+  "sourceTriangles": 55232,
+  "triangles": 1979,
+  "sourceBytes": 493400,
+  "bytes": 34056,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_canned_fruit_a03",
+  "group": "food",
+  "sourceTriangles": 55648,
+  "triangles": 3867,
+  "sourceBytes": 505896,
+  "bytes": 56872,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_canned_peach_a01",
+  "group": "food",
+  "sourceTriangles": 58020,
+  "triangles": 3723,
+  "sourceBytes": 494092,
+  "bytes": 53580,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_canned_peach_a02",
+  "group": "food",
+  "sourceTriangles": 55232,
+  "triangles": 1979,
+  "sourceBytes": 481632,
+  "bytes": 34452,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_canned_peach_a03",
+  "group": "food",
+  "sourceTriangles": 55648,
+  "triangles": 3845,
+  "sourceBytes": 494512,
+  "bytes": 56932,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_canned_soup_a01",
+  "group": "food",
+  "sourceTriangles": 62809,
+  "triangles": 1968,
+  "sourceBytes": 502232,
+  "bytes": 31084,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_canned_soup_a02",
+  "group": "food",
+  "sourceTriangles": 78724,
+  "triangles": 1993,
+  "sourceBytes": 586804,
+  "bytes": 32292,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_canned_soup_a03",
+  "group": "food",
+  "sourceTriangles": 70620,
+  "triangles": 1954,
+  "sourceBytes": 557400,
+  "bytes": 31684,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_condiment_ketchup_a01",
+  "group": "food",
+  "sourceTriangles": 7908,
+  "triangles": 973,
+  "sourceBytes": 152140,
+  "bytes": 15204,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_condiment_ketchup_a02",
+  "group": "food",
+  "sourceTriangles": 8036,
+  "triangles": 972,
+  "sourceBytes": 149364,
+  "bytes": 14896,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_condiment_ketchup_a03",
+  "group": "food",
+  "sourceTriangles": 8036,
+  "triangles": 976,
+  "sourceBytes": 139368,
+  "bytes": 14176,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_dairy_cheese_h01",
+  "group": "food",
+  "sourceTriangles": 7296,
+  "triangles": 499,
+  "sourceBytes": 226572,
+  "bytes": 7328,
   "depthMatch": 0.969
+ },
+ {
+  "name": "food_dairy_cheese_i01",
+  "group": "food",
+  "sourceTriangles": 2488,
+  "triangles": 300,
+  "sourceBytes": 246080,
+  "bytes": 4900,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_egg_chicken_a01",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 116684,
+  "bytes": 7100,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_egg_chicken_b01",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 279612,
+  "bytes": 7100,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_egg_chicken_b02",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 271492,
+  "bytes": 7100,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_egg_chicken_b03",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 162200,
+  "bytes": 7100,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_egg_chicken_b04",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 272820,
+  "bytes": 7100,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_egg_chicken_b05",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 277684,
+  "bytes": 7100,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_egg_chicken_b06",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 247128,
+  "bytes": 7100,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_egg_chicken_b07",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 386820,
+  "bytes": 7100,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_egg_chicken_b08",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 452124,
+  "bytes": 7112,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_egg_chicken_b09",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 175012,
+  "bytes": 7100,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_egg_chicken_b10",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 256316,
+  "bytes": 7100,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_egg_chicken_b11",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 309060,
+  "bytes": 7100,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_egg_chicken_b12",
+  "group": "food",
+  "sourceTriangles": 960,
+  "triangles": 500,
+  "sourceBytes": 317436,
+  "bytes": 7100,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_fish_blueTilapia_a01",
+  "group": "food",
+  "sourceTriangles": 26784,
+  "triangles": 500,
+  "sourceBytes": 497240,
+  "bytes": 8236,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_fish_rainbowTrout_a01",
+  "group": "food",
+  "sourceTriangles": 42706,
+  "triangles": 500,
+  "sourceBytes": 539300,
+  "bytes": 8036,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_fish_spottedSardine_a01",
+  "group": "food",
+  "sourceTriangles": 31452,
+  "triangles": 500,
+  "sourceBytes": 549636,
+  "bytes": 8184,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_fish_steelheadSalmon_a01",
+  "group": "food",
+  "sourceTriangles": 42706,
+  "triangles": 500,
+  "sourceBytes": 528040,
+  "bytes": 7952,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_fish_stripedBass_a01",
+  "group": "food",
+  "sourceTriangles": 13260,
+  "triangles": 500,
+  "sourceBytes": 350704,
+  "bytes": 7856,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_packaged_box_close_a01",
+  "group": "food",
+  "sourceTriangles": 252308,
+  "triangles": 2452,
+  "sourceBytes": 1455416,
+  "bytes": 33116,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_packaged_box_open_a01",
+  "group": "food",
+  "sourceTriangles": 252300,
+  "triangles": 1999,
+  "sourceBytes": 1392744,
+  "bytes": 25148,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_packaged_bread_danish_a01",
+  "group": "food",
+  "sourceTriangles": 15486,
+  "triangles": 1000,
+  "sourceBytes": 498352,
+  "bytes": 13268,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_packaged_bread_danish_a02",
+  "group": "food",
+  "sourceTriangles": 15590,
+  "triangles": 998,
+  "sourceBytes": 519696,
+  "bytes": 13312,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_packaged_bread_danish_b01",
+  "group": "food",
+  "sourceTriangles": 16182,
+  "triangles": 2000,
+  "sourceBytes": 486300,
+  "bytes": 25480,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_packaged_bread_danish_b02",
+  "group": "food",
+  "sourceTriangles": 17910,
+  "triangles": 1998,
+  "sourceBytes": 511180,
+  "bytes": 25480,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_packaged_bread_danish_c01",
+  "group": "food",
+  "sourceTriangles": 16862,
+  "triangles": 1000,
+  "sourceBytes": 549392,
+  "bytes": 13852,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_packaged_bread_loaf_a01",
+  "group": "food",
+  "sourceTriangles": 280088,
+  "triangles": 5765,
+  "sourceBytes": 2818444,
+  "bytes": 80128,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_packaged_bread_rolls_a01",
+  "group": "food",
+  "sourceTriangles": 660416,
+  "triangles": 25886,
+  "sourceBytes": 4983160,
+  "bytes": 274372,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_packaged_mix_brownie_a01",
+  "group": "food",
+  "sourceTriangles": 1236,
+  "triangles": 851,
+  "sourceBytes": 120016,
+  "bytes": 16040,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_packaged_mix_cake_a01",
+  "group": "food",
+  "sourceTriangles": 1474,
+  "triangles": 1258,
+  "sourceBytes": 181364,
+  "bytes": 20452,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_packaged_pasta_spaghetti_a01",
+  "group": "food",
+  "sourceTriangles": 71862,
+  "triangles": 491,
+  "sourceBytes": 462316,
+  "bytes": 7968,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_prepared_bagel_b01",
+  "group": "food",
+  "sourceTriangles": 18538,
+  "triangles": 1000,
+  "sourceBytes": 171256,
+  "bytes": 14212,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_prepared_bagel_c01",
+  "group": "food",
+  "sourceTriangles": 29588,
+  "triangles": 1000,
+  "sourceBytes": 259608,
+  "bytes": 13588,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_bagel_d01",
+  "group": "food",
+  "sourceTriangles": 3832,
+  "triangles": 2000,
+  "sourceBytes": 56716,
+  "bytes": 27252,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_prepared_bagel_e01",
+  "group": "food",
+  "sourceTriangles": 3600,
+  "triangles": 1000,
+  "sourceBytes": 62708,
+  "bytes": 13120,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_prepared_bagel_f01",
+  "group": "food",
+  "sourceTriangles": 5088,
+  "triangles": 500,
+  "sourceBytes": 148300,
+  "bytes": 7884,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_bagel_g01",
+  "group": "food",
+  "sourceTriangles": 4970,
+  "triangles": 498,
+  "sourceBytes": 136580,
+  "bytes": 7944,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_prepared_bagel_h01",
+  "group": "food",
+  "sourceTriangles": 11142,
+  "triangles": 500,
+  "sourceBytes": 141840,
+  "bytes": 8060,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_prepared_bagel_i01",
+  "group": "food",
+  "sourceTriangles": 11220,
+  "triangles": 1000,
+  "sourceBytes": 112172,
+  "bytes": 14164,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_prepared_baguette_b01",
+  "group": "food",
+  "sourceTriangles": 14238,
+  "triangles": 300,
+  "sourceBytes": 167612,
+  "bytes": 4732,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_prepared_baguette_c01",
+  "group": "food",
+  "sourceTriangles": 10000,
+  "triangles": 994,
+  "sourceBytes": 343140,
+  "bytes": 14308,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_prepared_baguette_d01",
+  "group": "food",
+  "sourceTriangles": 16296,
+  "triangles": 500,
+  "sourceBytes": 316584,
+  "bytes": 7700,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_baguette_e01",
+  "group": "food",
+  "sourceTriangles": 3914,
+  "triangles": 300,
+  "sourceBytes": 98272,
+  "bytes": 4788,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_prepared_baguette_f01",
+  "group": "food",
+  "sourceTriangles": 11996,
+  "triangles": 500,
+  "sourceBytes": 180544,
+  "bytes": 7640,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_prepared_bar_a01",
+  "group": "food",
+  "sourceTriangles": 8778,
+  "triangles": 1000,
+  "sourceBytes": 96956,
+  "bytes": 15432,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_prepared_bar_b01",
+  "group": "food",
+  "sourceTriangles": 10772,
+  "triangles": 988,
+  "sourceBytes": 112860,
+  "bytes": 14584,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_prepared_bar_c01",
+  "group": "food",
+  "sourceTriangles": 8782,
+  "triangles": 500,
+  "sourceBytes": 89608,
+  "bytes": 8316,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_prepared_bar_d01",
+  "group": "food",
+  "sourceTriangles": 4500,
+  "triangles": 1000,
+  "sourceBytes": 128396,
+  "bytes": 14616,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "food_prepared_bar_e01",
+  "group": "food",
+  "sourceTriangles": 7324,
+  "triangles": 1982,
+  "sourceBytes": 92332,
+  "bytes": 29436,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_prepared_bar_f01",
+  "group": "food",
+  "sourceTriangles": 6446,
+  "triangles": 500,
+  "sourceBytes": 99872,
+  "bytes": 8948,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_prepared_bar_g01",
+  "group": "food",
+  "sourceTriangles": 6146,
+  "triangles": 500,
+  "sourceBytes": 106312,
+  "bytes": 8316,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_prepared_bar_h01",
+  "group": "food",
+  "sourceTriangles": 6386,
+  "triangles": 500,
+  "sourceBytes": 110528,
+  "bytes": 8028,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_prepared_bar_i01",
+  "group": "food",
+  "sourceTriangles": 6000,
+  "triangles": 500,
+  "sourceBytes": 100524,
+  "bytes": 7988,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_prepared_bar_j01",
+  "group": "food",
+  "sourceTriangles": 8978,
+  "triangles": 500,
+  "sourceBytes": 93992,
+  "bytes": 8172,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_prepared_bread_brioche_a01",
+  "group": "food",
+  "sourceTriangles": 47472,
+  "triangles": 2000,
+  "sourceBytes": 658540,
+  "bytes": 27448,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_prepared_bread_cinnamonRaisinSwirl_a01",
+  "group": "food",
+  "sourceTriangles": 6366,
+  "triangles": 998,
+  "sourceBytes": 377904,
+  "bytes": 14996,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_prepared_bread_darkRye_a01",
+  "group": "food",
+  "sourceTriangles": 119480,
+  "triangles": 1000,
+  "sourceBytes": 1726156,
+  "bytes": 15092,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_prepared_bread_farmerSourdough_a01",
+  "group": "food",
+  "sourceTriangles": 50000,
+  "triangles": 1979,
+  "sourceBytes": 982436,
+  "bytes": 26384,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_prepared_bread_harvestBread_a01",
+  "group": "food",
+  "sourceTriangles": 70272,
+  "triangles": 996,
+  "sourceBytes": 660384,
+  "bytes": 13868,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_prepared_bread_heartSweetRoll_a01",
+  "group": "food",
+  "sourceTriangles": 75637,
+  "triangles": 994,
+  "sourceBytes": 651812,
+  "bytes": 14364,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_bread_irishSoda_a01",
+  "group": "food",
+  "sourceTriangles": 36598,
+  "triangles": 1000,
+  "sourceBytes": 870928,
+  "bytes": 13428,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_prepared_bread_multigrain_a01",
+  "group": "food",
+  "sourceTriangles": 100000,
+  "triangles": 998,
+  "sourceBytes": 1268068,
+  "bytes": 13800,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_prepared_bread_panDiCasa_a01",
+  "group": "food",
+  "sourceTriangles": 82788,
+  "triangles": 999,
+  "sourceBytes": 1056680,
+  "bytes": 14628,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_prepared_bread_raisinOat_a01",
+  "group": "food",
+  "sourceTriangles": 1272,
+  "triangles": 1272,
+  "sourceBytes": 903064,
+  "bytes": 19060,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_prepared_bread_raisinRoll_a01",
+  "group": "food",
+  "sourceTriangles": 1524,
+  "triangles": 500,
+  "sourceBytes": 445356,
+  "bytes": 7636,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_bread_scoredSpiral_a01",
+  "group": "food",
+  "sourceTriangles": 14938,
+  "triangles": 1000,
+  "sourceBytes": 531912,
+  "bytes": 15180,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_prepared_bread_sesameBreadRoll_a01",
+  "group": "food",
+  "sourceTriangles": 50000,
+  "triangles": 1994,
+  "sourceBytes": 657144,
+  "bytes": 26016,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_prepared_bread_sourdoughBatard_a01",
+  "group": "food",
+  "sourceTriangles": 331884,
+  "triangles": 998,
+  "sourceBytes": 1959088,
+  "bytes": 13180,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_prepared_bread_sourdoughDeepScore_a01",
+  "group": "food",
+  "sourceTriangles": 23664,
+  "triangles": 1000,
+  "sourceBytes": 767424,
+  "bytes": 13660,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_prepared_bread_tandyrNan_a01",
+  "group": "food",
+  "sourceTriangles": 7226,
+  "triangles": 500,
+  "sourceBytes": 504580,
+  "bytes": 7448,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_prepared_cake_a01",
+  "group": "food",
+  "sourceTriangles": 6990,
+  "triangles": 500,
+  "sourceBytes": 217776,
+  "bytes": 7140,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_prepared_cake_b01",
+  "group": "food",
+  "sourceTriangles": 11298,
+  "triangles": 1000,
+  "sourceBytes": 282960,
+  "bytes": 13212,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_cake_c01",
+  "group": "food",
+  "sourceTriangles": 7030,
+  "triangles": 1735,
+  "sourceBytes": 540452,
+  "bytes": 23568,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_prepared_cake_d01",
+  "group": "food",
+  "sourceTriangles": 6724,
+  "triangles": 494,
+  "sourceBytes": 136384,
+  "bytes": 8004,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_prepared_cake_e01",
+  "group": "food",
+  "sourceTriangles": 7238,
+  "triangles": 499,
+  "sourceBytes": 472008,
+  "bytes": 8240,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_prepared_cake_f01",
+  "group": "food",
+  "sourceTriangles": 9340,
+  "triangles": 1000,
+  "sourceBytes": 114740,
+  "bytes": 14028,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_cake_g01",
+  "group": "food",
+  "sourceTriangles": 9766,
+  "triangles": 2000,
+  "sourceBytes": 200264,
+  "bytes": 29132,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_prepared_cake_h01",
+  "group": "food",
+  "sourceTriangles": 5540,
+  "triangles": 500,
+  "sourceBytes": 239544,
+  "bytes": 8360,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_prepared_cake_i01",
+  "group": "food",
+  "sourceTriangles": 12408,
+  "triangles": 298,
+  "sourceBytes": 424964,
+  "bytes": 5208,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_prepared_croissant_a01",
+  "group": "food",
+  "sourceTriangles": 8206,
+  "triangles": 500,
+  "sourceBytes": 441392,
+  "bytes": 7648,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_croissant_b01",
+  "group": "food",
+  "sourceTriangles": 10500,
+  "triangles": 1000,
+  "sourceBytes": 174580,
+  "bytes": 13144,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_prepared_croissant_c01",
+  "group": "food",
+  "sourceTriangles": 9578,
+  "triangles": 1000,
+  "sourceBytes": 361576,
+  "bytes": 13332,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_prepared_croissant_e01",
+  "group": "food",
+  "sourceTriangles": 9998,
+  "triangles": 500,
+  "sourceBytes": 222000,
+  "bytes": 7236,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_prepared_croissant_f01",
+  "group": "food",
+  "sourceTriangles": 10430,
+  "triangles": 1000,
+  "sourceBytes": 501788,
+  "bytes": 13524,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_prepared_croissant_g01",
+  "group": "food",
+  "sourceTriangles": 8889,
+  "triangles": 500,
+  "sourceBytes": 408168,
+  "bytes": 7368,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_prepared_cupcake_a01",
+  "group": "food",
+  "sourceTriangles": 125750,
+  "triangles": 5526,
+  "sourceBytes": 1083992,
+  "bytes": 86420,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "food_prepared_cupcake_b01",
+  "group": "food",
+  "sourceTriangles": 56079,
+  "triangles": 2365,
+  "sourceBytes": 676116,
+  "bytes": 39460,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_cupcake_c01",
+  "group": "food",
+  "sourceTriangles": 45008,
+  "triangles": 1688,
+  "sourceBytes": 645224,
+  "bytes": 28092,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_cupcake_d01",
+  "group": "food",
+  "sourceTriangles": 46674,
+  "triangles": 2224,
+  "sourceBytes": 670592,
+  "bytes": 35284,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_prepared_cupcake_e01",
+  "group": "food",
+  "sourceTriangles": 63862,
+  "triangles": 1670,
+  "sourceBytes": 819308,
+  "bytes": 29628,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_prepared_cupcake_g01",
+  "group": "food",
+  "sourceTriangles": 20189,
+  "triangles": 1498,
+  "sourceBytes": 475348,
+  "bytes": 22312,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_prepared_donut_a01",
+  "group": "food",
+  "sourceTriangles": 15544,
+  "triangles": 1794,
+  "sourceBytes": 515764,
+  "bytes": 30784,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_prepared_donut_c01",
+  "group": "food",
+  "sourceTriangles": 9879,
+  "triangles": 1852,
+  "sourceBytes": 418984,
+  "bytes": 30432,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_prepared_donut_d01",
+  "group": "food",
+  "sourceTriangles": 8856,
+  "triangles": 964,
+  "sourceBytes": 414000,
+  "bytes": 16336,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_prepared_donut_e01",
+  "group": "food",
+  "sourceTriangles": 12167,
+  "triangles": 1920,
+  "sourceBytes": 389588,
+  "bytes": 34732,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_donut_f01",
+  "group": "food",
+  "sourceTriangles": 24158,
+  "triangles": 984,
+  "sourceBytes": 427680,
+  "bytes": 16228,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_prepared_donut_g01",
+  "group": "food",
+  "sourceTriangles": 6972,
+  "triangles": 993,
+  "sourceBytes": 415764,
+  "bytes": 14700,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_prepared_donut_h01",
+  "group": "food",
+  "sourceTriangles": 38452,
+  "triangles": 1996,
+  "sourceBytes": 526864,
+  "bytes": 50184,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_prepared_donut_i01",
+  "group": "food",
+  "sourceTriangles": 5760,
+  "triangles": 1000,
+  "sourceBytes": 459056,
+  "bytes": 13124,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_prepared_donut_j01",
+  "group": "food",
+  "sourceTriangles": 13915,
+  "triangles": 1811,
+  "sourceBytes": 804116,
+  "bytes": 29944,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_donut_k01",
+  "group": "food",
+  "sourceTriangles": 13052,
+  "triangles": 1959,
+  "sourceBytes": 482112,
+  "bytes": 38288,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_prepared_donut_l01",
+  "group": "food",
+  "sourceTriangles": 6497,
+  "triangles": 1869,
+  "sourceBytes": 422480,
+  "bytes": 32280,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_prepared_donut_m01",
+  "group": "food",
+  "sourceTriangles": 4800,
+  "triangles": 981,
+  "sourceBytes": 437168,
+  "bytes": 17152,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_donut_n01",
+  "group": "food",
+  "sourceTriangles": 5005,
+  "triangles": 891,
+  "sourceBytes": 366776,
+  "bytes": 13804,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_prepared_donut_o01",
+  "group": "food",
+  "sourceTriangles": 16468,
+  "triangles": 1995,
+  "sourceBytes": 553212,
+  "bytes": 38976,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_prepared_donut_p01",
+  "group": "food",
+  "sourceTriangles": 6144,
+  "triangles": 499,
+  "sourceBytes": 552208,
+  "bytes": 7092,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_prepared_hotDog_a01",
+  "group": "food",
+  "sourceTriangles": 8572,
+  "triangles": 953,
+  "sourceBytes": 103876,
+  "bytes": 12996,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_prepared_hotDog_d01",
+  "group": "food",
+  "sourceTriangles": 16620,
+  "triangles": 744,
+  "sourceBytes": 175956,
+  "bytes": 12408,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_prepared_hotDog_e01",
+  "group": "food",
+  "sourceTriangles": 22782,
+  "triangles": 901,
+  "sourceBytes": 194380,
+  "bytes": 13152,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_prepared_hotDog_f01",
+  "group": "food",
+  "sourceTriangles": 23054,
+  "triangles": 848,
+  "sourceBytes": 203804,
+  "bytes": 12052,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_prepared_hot_dog_0",
+  "group": "food",
+  "sourceTriangles": 12736,
+  "triangles": 753,
+  "sourceBytes": 152400,
+  "bytes": 10744,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_prepared_steak_c01",
+  "group": "food",
+  "sourceTriangles": 4820,
+  "triangles": 299,
+  "sourceBytes": 112436,
+  "bytes": 5548,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_prepared_steak_h01",
+  "group": "food",
+  "sourceTriangles": 6960,
+  "triangles": 1000,
+  "sourceBytes": 265000,
+  "bytes": 13996,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_prepared_waffle_a01",
+  "group": "food",
+  "sourceTriangles": 16192,
+  "triangles": 1000,
+  "sourceBytes": 538784,
+  "bytes": 13728,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_prepared_waffle_b01",
+  "group": "food",
+  "sourceTriangles": 19984,
+  "triangles": 1000,
+  "sourceBytes": 504916,
+  "bytes": 13468,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_prepared_waffle_c01",
+  "group": "food",
+  "sourceTriangles": 47448,
+  "triangles": 1928,
+  "sourceBytes": 903116,
+  "bytes": 28364,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_prepared_waffle_d01",
+  "group": "food",
+  "sourceTriangles": 46240,
+  "triangles": 1429,
+  "sourceBytes": 734632,
+  "bytes": 20964,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_processed_boxedCereal_j01",
+  "group": "food",
+  "sourceTriangles": 2100,
+  "triangles": 1872,
+  "sourceBytes": 150524,
+  "bytes": 29320,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_boxedCereal_l01",
+  "group": "food",
+  "sourceTriangles": 2374,
+  "triangles": 1257,
+  "sourceBytes": 138876,
+  "bytes": 23664,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_boxedFood_a01",
+  "group": "food",
+  "sourceTriangles": 7384,
+  "triangles": 1140,
+  "sourceBytes": 80048,
+  "bytes": 17968,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_boxedFood_b01",
+  "group": "food",
+  "sourceTriangles": 118,
+  "triangles": 118,
+  "sourceBytes": 89348,
+  "bytes": 3056,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_processed_boxedFood_c01",
+  "group": "food",
+  "sourceTriangles": 188,
+  "triangles": 188,
+  "sourceBytes": 92652,
+  "bytes": 3676,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_processed_boxedFood_d01",
+  "group": "food",
+  "sourceTriangles": 424,
+  "triangles": 424,
+  "sourceBytes": 105608,
+  "bytes": 8496,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_boxedFood_e01",
+  "group": "food",
+  "sourceTriangles": 118,
+  "triangles": 118,
+  "sourceBytes": 99500,
+  "bytes": 3252,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_processed_boxedFood_f01",
+  "group": "food",
+  "sourceTriangles": 444,
+  "triangles": 443,
+  "sourceBytes": 33476,
+  "bytes": 9088,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_boxedFood_g01",
+  "group": "food",
+  "sourceTriangles": 188,
+  "triangles": 188,
+  "sourceBytes": 112656,
+  "bytes": 3852,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_processed_boxedFood_h01",
+  "group": "food",
+  "sourceTriangles": 108,
+  "triangles": 108,
+  "sourceBytes": 194416,
+  "bytes": 2852,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_processed_boxedFood_i01",
+  "group": "food",
+  "sourceTriangles": 108,
+  "triangles": 108,
+  "sourceBytes": 89924,
+  "bytes": 3004,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_processed_boxedFood_j01",
+  "group": "food",
+  "sourceTriangles": 929,
+  "triangles": 895,
+  "sourceBytes": 107264,
+  "bytes": 15876,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_processed_cannedFood_b01",
+  "group": "food",
+  "sourceTriangles": 8128,
+  "triangles": 1000,
+  "sourceBytes": 77752,
+  "bytes": 15024,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "food_processed_cannedFood_c01",
+  "group": "food",
+  "sourceTriangles": 8128,
+  "triangles": 2000,
+  "sourceBytes": 85604,
+  "bytes": 32492,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_cannedFood_d01",
+  "group": "food",
+  "sourceTriangles": 7560,
+  "triangles": 1951,
+  "sourceBytes": 88360,
+  "bytes": 28816,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_cannedFood_e01",
+  "group": "food",
+  "sourceTriangles": 9984,
+  "triangles": 2000,
+  "sourceBytes": 92368,
+  "bytes": 28508,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_processed_cannedFood_f01",
+  "group": "food",
+  "sourceTriangles": 9088,
+  "triangles": 971,
+  "sourceBytes": 101888,
+  "bytes": 14648,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_processed_cannedFood_g01",
+  "group": "food",
+  "sourceTriangles": 6416,
+  "triangles": 1976,
+  "sourceBytes": 99092,
+  "bytes": 29184,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_cannedFood_h01",
+  "group": "food",
+  "sourceTriangles": 8160,
+  "triangles": 1069,
+  "sourceBytes": 93640,
+  "bytes": 18164,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_processed_cannedFood_i01",
+  "group": "food",
+  "sourceTriangles": 5030,
+  "triangles": 973,
+  "sourceBytes": 64552,
+  "bytes": 15128,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_cannedFood_j01",
+  "group": "food",
+  "sourceTriangles": 1360,
+  "triangles": 1000,
+  "sourceBytes": 69412,
+  "bytes": 15864,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_cannedFood_k01",
+  "group": "food",
+  "sourceTriangles": 13138,
+  "triangles": 1909,
+  "sourceBytes": 131576,
+  "bytes": 27700,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_cannedFood_l01",
+  "group": "food",
+  "sourceTriangles": 11752,
+  "triangles": 2000,
+  "sourceBytes": 102100,
+  "bytes": 29504,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_processed_cannedFood_m01",
+  "group": "food",
+  "sourceTriangles": 4360,
+  "triangles": 1929,
+  "sourceBytes": 80948,
+  "bytes": 29460,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_cannedFood_n01",
+  "group": "food",
+  "sourceTriangles": 9724,
+  "triangles": 1000,
+  "sourceBytes": 117072,
+  "bytes": 14552,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_cannedFood_o01",
+  "group": "food",
+  "sourceTriangles": 11008,
+  "triangles": 1999,
+  "sourceBytes": 107508,
+  "bytes": 28824,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_cannedFood_p01",
+  "group": "food",
+  "sourceTriangles": 10840,
+  "triangles": 1946,
+  "sourceBytes": 95468,
+  "bytes": 28884,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_processed_chips_a01",
+  "group": "food",
+  "sourceTriangles": 5428,
+  "triangles": 1857,
+  "sourceBytes": 81152,
+  "bytes": 27372,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_processed_chips_b01",
+  "group": "food",
+  "sourceTriangles": 5554,
+  "triangles": 1000,
+  "sourceBytes": 81120,
+  "bytes": 16416,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_chips_c01",
+  "group": "food",
+  "sourceTriangles": 1996,
+  "triangles": 1963,
+  "sourceBytes": 68572,
+  "bytes": 29628,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_chips_d01",
+  "group": "food",
+  "sourceTriangles": 2668,
+  "triangles": 1983,
+  "sourceBytes": 61200,
+  "bytes": 29580,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_chips_e01",
+  "group": "food",
+  "sourceTriangles": 2636,
+  "triangles": 1988,
+  "sourceBytes": 65324,
+  "bytes": 31864,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_chips_f01",
+  "group": "food",
+  "sourceTriangles": 5450,
+  "triangles": 995,
+  "sourceBytes": 79356,
+  "bytes": 16332,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_processed_chips_g01",
+  "group": "food",
+  "sourceTriangles": 2624,
+  "triangles": 1997,
+  "sourceBytes": 93048,
+  "bytes": 30776,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_chips_h01",
+  "group": "food",
+  "sourceTriangles": 10364,
+  "triangles": 996,
+  "sourceBytes": 101580,
+  "bytes": 15180,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_chips_i01",
+  "group": "food",
+  "sourceTriangles": 4262,
+  "triangles": 1944,
+  "sourceBytes": 80536,
+  "bytes": 29260,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_chips_j01",
+  "group": "food",
+  "sourceTriangles": 5352,
+  "triangles": 2000,
+  "sourceBytes": 81580,
+  "bytes": 32116,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_processed_chips_k01",
+  "group": "food",
+  "sourceTriangles": 4034,
+  "triangles": 1916,
+  "sourceBytes": 67268,
+  "bytes": 27896,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_chips_l01",
+  "group": "food",
+  "sourceTriangles": 4364,
+  "triangles": 1999,
+  "sourceBytes": 61540,
+  "bytes": 29992,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_chips_m01",
+  "group": "food",
+  "sourceTriangles": 2636,
+  "triangles": 1979,
+  "sourceBytes": 70732,
+  "bytes": 30336,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_chips_n01",
+  "group": "food",
+  "sourceTriangles": 5428,
+  "triangles": 1894,
+  "sourceBytes": 89540,
+  "bytes": 27092,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_processed_chips_o01",
+  "group": "food",
+  "sourceTriangles": 9006,
+  "triangles": 1000,
+  "sourceBytes": 110836,
+  "bytes": 14896,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_processed_chips_p01",
+  "group": "food",
+  "sourceTriangles": 4318,
+  "triangles": 998,
+  "sourceBytes": 102564,
+  "bytes": 14688,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_processed_chocolate_a01",
+  "group": "food",
+  "sourceTriangles": 2124,
+  "triangles": 300,
+  "sourceBytes": 69848,
+  "bytes": 4736,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_processed_chocolate_b01",
+  "group": "food",
+  "sourceTriangles": 2323,
+  "triangles": 472,
+  "sourceBytes": 42436,
+  "bytes": 8300,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_chocolate_c01",
+  "group": "food",
+  "sourceTriangles": 1484,
+  "triangles": 300,
+  "sourceBytes": 38776,
+  "bytes": 4716,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "food_processed_chocolate_d01",
+  "group": "food",
+  "sourceTriangles": 636,
+  "triangles": 300,
+  "sourceBytes": 15608,
+  "bytes": 5404,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_chocolate_e01",
+  "group": "food",
+  "sourceTriangles": 3110,
+  "triangles": 1000,
+  "sourceBytes": 58056,
+  "bytes": 14820,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_processed_chocolate_f01",
+  "group": "food",
+  "sourceTriangles": 764,
+  "triangles": 287,
+  "sourceBytes": 26628,
+  "bytes": 5124,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_chocolate_g01",
+  "group": "food",
+  "sourceTriangles": 3582,
+  "triangles": 300,
+  "sourceBytes": 58152,
+  "bytes": 4740,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_processed_chocolate_h01",
+  "group": "food",
+  "sourceTriangles": 666,
+  "triangles": 605,
+  "sourceBytes": 38840,
+  "bytes": 10928,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_chocolate_i01",
+  "group": "food",
+  "sourceTriangles": 884,
+  "triangles": 300,
+  "sourceBytes": 52824,
+  "bytes": 4716,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_chocolate_j01",
+  "group": "food",
+  "sourceTriangles": 4402,
+  "triangles": 300,
+  "sourceBytes": 42008,
+  "bytes": 4712,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_processed_chocolate_k01",
+  "group": "food",
+  "sourceTriangles": 1800,
+  "triangles": 300,
+  "sourceBytes": 26856,
+  "bytes": 4716,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "food_processed_chocolate_l01",
+  "group": "food",
+  "sourceTriangles": 2068,
+  "triangles": 300,
+  "sourceBytes": 19036,
+  "bytes": 4744,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_processed_chocolate_m01",
+  "group": "food",
+  "sourceTriangles": 1828,
+  "triangles": 300,
+  "sourceBytes": 36900,
+  "bytes": 4740,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_condiment_a01",
+  "group": "food",
+  "sourceTriangles": 15648,
+  "triangles": 735,
+  "sourceBytes": 185328,
+  "bytes": 12048,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_processed_condiment_b01",
+  "group": "food",
+  "sourceTriangles": 16544,
+  "triangles": 1145,
+  "sourceBytes": 157140,
+  "bytes": 15672,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_processed_jam_a01",
+  "group": "food",
+  "sourceTriangles": 8184,
+  "triangles": 1346,
+  "sourceBytes": 144356,
+  "bytes": 20284,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_processed_jam_a02",
+  "group": "food",
+  "sourceTriangles": 8184,
+  "triangles": 1340,
+  "sourceBytes": 148032,
+  "bytes": 20632,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_processed_jam_a03",
+  "group": "food",
+  "sourceTriangles": 8184,
+  "triangles": 1332,
+  "sourceBytes": 142528,
+  "bytes": 20128,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_processed_jam_a04",
+  "group": "food",
+  "sourceTriangles": 8184,
+  "triangles": 1340,
+  "sourceBytes": 146472,
+  "bytes": 20356,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_processed_jam_b01",
+  "group": "food",
+  "sourceTriangles": 14960,
+  "triangles": 2883,
+  "sourceBytes": 162632,
+  "bytes": 40652,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_processed_jam_b02",
+  "group": "food",
+  "sourceTriangles": 14960,
+  "triangles": 2815,
+  "sourceBytes": 145912,
+  "bytes": 41304,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_processed_jam_c01",
+  "group": "food",
+  "sourceTriangles": 12768,
+  "triangles": 2995,
+  "sourceBytes": 322476,
+  "bytes": 43104,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_processed_ketchup_a01",
+  "group": "food",
+  "sourceTriangles": 16360,
+  "triangles": 949,
+  "sourceBytes": 161960,
+  "bytes": 15000,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_processed_ketchup_b01",
+  "group": "food",
+  "sourceTriangles": 7480,
+  "triangles": 1933,
+  "sourceBytes": 117712,
+  "bytes": 26028,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_processed_ketchup_c01",
+  "group": "food",
+  "sourceTriangles": 11024,
+  "triangles": 337,
+  "sourceBytes": 117924,
+  "bytes": 5708,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_processed_ketchup_d01",
+  "group": "food",
+  "sourceTriangles": 16496,
+  "triangles": 1037,
+  "sourceBytes": 167964,
+  "bytes": 16632,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_processed_ketchup_e01",
+  "group": "food",
+  "sourceTriangles": 19602,
+  "triangles": 960,
+  "sourceBytes": 170628,
+  "bytes": 14944,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_ketchup_f01",
+  "group": "food",
+  "sourceTriangles": 10824,
+  "triangles": 401,
+  "sourceBytes": 124940,
+  "bytes": 6512,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_processed_ketchup_g01",
+  "group": "food",
+  "sourceTriangles": 10440,
+  "triangles": 675,
+  "sourceBytes": 114404,
+  "bytes": 9960,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_processed_ketchup_h01",
+  "group": "food",
+  "sourceTriangles": 8952,
+  "triangles": 344,
+  "sourceBytes": 113320,
+  "bytes": 5844,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_processed_ketchup_i01",
+  "group": "food",
+  "sourceTriangles": 9646,
+  "triangles": 268,
+  "sourceBytes": 100968,
+  "bytes": 4624,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_processed_ketchup_j01",
+  "group": "food",
+  "sourceTriangles": 12912,
+  "triangles": 1017,
+  "sourceBytes": 186320,
+  "bytes": 16872,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_processed_milk_a01",
+  "group": "food",
+  "sourceTriangles": 11070,
+  "triangles": 1028,
+  "sourceBytes": 147764,
+  "bytes": 17236,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "food_processed_milk_b01",
+  "group": "food",
+  "sourceTriangles": 17358,
+  "triangles": 1026,
+  "sourceBytes": 188732,
+  "bytes": 17080,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_processed_milk_c01",
+  "group": "food",
+  "sourceTriangles": 14572,
+  "triangles": 1736,
+  "sourceBytes": 184140,
+  "bytes": 27828,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_processed_milk_d01",
+  "group": "food",
+  "sourceTriangles": 7946,
+  "triangles": 1046,
+  "sourceBytes": 122696,
+  "bytes": 17564,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_milk_e01",
+  "group": "food",
+  "sourceTriangles": 3588,
+  "triangles": 500,
+  "sourceBytes": 100012,
+  "bytes": 8548,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "food_processed_milk_f01",
+  "group": "food",
+  "sourceTriangles": 26022,
+  "triangles": 1369,
+  "sourceBytes": 358820,
+  "bytes": 20612,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_processed_milk_g01",
+  "group": "food",
+  "sourceTriangles": 3456,
+  "triangles": 999,
+  "sourceBytes": 74996,
+  "bytes": 15228,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "food_processed_milk_h01",
+  "group": "food",
+  "sourceTriangles": 7670,
+  "triangles": 917,
+  "sourceBytes": 151996,
+  "bytes": 14588,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_processed_yogurt_a01",
+  "group": "food",
+  "sourceTriangles": 3056,
+  "triangles": 1684,
+  "sourceBytes": 74456,
+  "bytes": 25692,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "food_processed_yogurt_b01",
+  "group": "food",
+  "sourceTriangles": 5686,
+  "triangles": 962,
+  "sourceBytes": 83512,
+  "bytes": 15104,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_processed_yogurt_c01",
+  "group": "food",
+  "sourceTriangles": 2873,
+  "triangles": 1943,
+  "sourceBytes": 90688,
+  "bytes": 31928,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "food_produce_apple_b01",
+  "group": "food",
+  "sourceTriangles": 1996,
+  "triangles": 1000,
+  "sourceBytes": 52472,
+  "bytes": 13260,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_apple_c01",
+  "group": "food",
+  "sourceTriangles": 9000,
+  "triangles": 1000,
+  "sourceBytes": 94276,
+  "bytes": 13324,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_apple_d01",
+  "group": "food",
+  "sourceTriangles": 10190,
+  "triangles": 1000,
+  "sourceBytes": 91752,
+  "bytes": 13224,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_apple_e01",
+  "group": "food",
+  "sourceTriangles": 9000,
+  "triangles": 1000,
+  "sourceBytes": 84704,
+  "bytes": 13268,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_apple_f01",
+  "group": "food",
+  "sourceTriangles": 2500,
+  "triangles": 1000,
+  "sourceBytes": 42932,
+  "bytes": 13248,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_apple_g01",
+  "group": "food",
+  "sourceTriangles": 14936,
+  "triangles": 1000,
+  "sourceBytes": 124856,
+  "bytes": 13252,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_apple_grannySmith_a01",
+  "group": "food",
+  "sourceTriangles": 14712,
+  "triangles": 996,
+  "sourceBytes": 206820,
+  "bytes": 13228,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_apple_h01",
+  "group": "food",
+  "sourceTriangles": 6840,
+  "triangles": 992,
+  "sourceBytes": 110480,
+  "bytes": 13204,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_apple_i01",
+  "group": "food",
+  "sourceTriangles": 9448,
+  "triangles": 1000,
+  "sourceBytes": 106104,
+  "bytes": 13228,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_apple_j01",
+  "group": "food",
+  "sourceTriangles": 2500,
+  "triangles": 1000,
+  "sourceBytes": 54816,
+  "bytes": 13484,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_apple_k01",
+  "group": "food",
+  "sourceTriangles": 2220,
+  "triangles": 500,
+  "sourceBytes": 54360,
+  "bytes": 7184,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_apple_l01",
+  "group": "food",
+  "sourceTriangles": 2440,
+  "triangles": 1000,
+  "sourceBytes": 40752,
+  "bytes": 13164,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_produce_apple_m01",
+  "group": "food",
+  "sourceTriangles": 5120,
+  "triangles": 1000,
+  "sourceBytes": 80756,
+  "bytes": 13152,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_apple_n01",
+  "group": "food",
+  "sourceTriangles": 5305,
+  "triangles": 996,
+  "sourceBytes": 63628,
+  "bytes": 13192,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_produce_apple_o01",
+  "group": "food",
+  "sourceTriangles": 15000,
+  "triangles": 1000,
+  "sourceBytes": 118596,
+  "bytes": 13240,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_apple_p01",
+  "group": "food",
+  "sourceTriangles": 4027,
+  "triangles": 1000,
+  "sourceBytes": 118168,
+  "bytes": 13236,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_apple_q01",
+  "group": "food",
+  "sourceTriangles": 8696,
+  "triangles": 1000,
+  "sourceBytes": 95244,
+  "bytes": 13264,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_apple_r01",
+  "group": "food",
+  "sourceTriangles": 9000,
+  "triangles": 999,
+  "sourceBytes": 91864,
+  "bytes": 13276,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_apple_redDelicous_a01",
+  "group": "food",
+  "sourceTriangles": 14850,
+  "triangles": 999,
+  "sourceBytes": 249932,
+  "bytes": 13252,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_produce_apple_s01",
+  "group": "food",
+  "sourceTriangles": 14600,
+  "triangles": 1000,
+  "sourceBytes": 116724,
+  "bytes": 13240,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_apple_t01",
+  "group": "food",
+  "sourceTriangles": 11532,
+  "triangles": 976,
+  "sourceBytes": 113528,
+  "bytes": 12948,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_apple_u01",
+  "group": "food",
+  "sourceTriangles": 5808,
+  "triangles": 1000,
+  "sourceBytes": 86352,
+  "bytes": 13232,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_avocado_b01",
+  "group": "food",
+  "sourceTriangles": 4100,
+  "triangles": 500,
+  "sourceBytes": 206796,
+  "bytes": 7140,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_avocado_c01",
+  "group": "food",
+  "sourceTriangles": 3500,
+  "triangles": 500,
+  "sourceBytes": 176952,
+  "bytes": 7164,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_avocado_d01",
+  "group": "food",
+  "sourceTriangles": 15000,
+  "triangles": 500,
+  "sourceBytes": 299968,
+  "bytes": 7324,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_avocado_e01",
+  "group": "food",
+  "sourceTriangles": 14976,
+  "triangles": 500,
+  "sourceBytes": 297672,
+  "bytes": 7396,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_avocado_f01",
+  "group": "food",
+  "sourceTriangles": 6984,
+  "triangles": 500,
+  "sourceBytes": 210816,
+  "bytes": 7152,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_avocado_g01",
+  "group": "food",
+  "sourceTriangles": 16596,
+  "triangles": 500,
+  "sourceBytes": 212932,
+  "bytes": 7188,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_banana_a01",
+  "group": "food",
+  "sourceTriangles": 7996,
+  "triangles": 500,
+  "sourceBytes": 98492,
+  "bytes": 7348,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_produce_banana_b01",
+  "group": "food",
+  "sourceTriangles": 4990,
+  "triangles": 300,
+  "sourceBytes": 80368,
+  "bytes": 5084,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_banana_bunch_a01",
+  "group": "food",
+  "sourceTriangles": 37704,
+  "triangles": 2000,
+  "sourceBytes": 317540,
+  "bytes": 25512,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_banana_c01",
+  "group": "food",
+  "sourceTriangles": 6970,
+  "triangles": 300,
+  "sourceBytes": 86608,
+  "bytes": 4904,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_banana_d01",
+  "group": "food",
+  "sourceTriangles": 6996,
+  "triangles": 500,
+  "sourceBytes": 80156,
+  "bytes": 7496,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_produce_banana_e01",
+  "group": "food",
+  "sourceTriangles": 3216,
+  "triangles": 300,
+  "sourceBytes": 45052,
+  "bytes": 4976,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_banana_f01",
+  "group": "food",
+  "sourceTriangles": 4406,
+  "triangles": 500,
+  "sourceBytes": 62760,
+  "bytes": 7452,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_banana_g01",
+  "group": "food",
+  "sourceTriangles": 9268,
+  "triangles": 500,
+  "sourceBytes": 85860,
+  "bytes": 7340,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_banana_h01",
+  "group": "food",
+  "sourceTriangles": 8208,
+  "triangles": 500,
+  "sourceBytes": 88728,
+  "bytes": 7320,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_banana_i01",
+  "group": "food",
+  "sourceTriangles": 4552,
+  "triangles": 300,
+  "sourceBytes": 62108,
+  "bytes": 4928,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_produce_banana_j01",
+  "group": "food",
+  "sourceTriangles": 4940,
+  "triangles": 300,
+  "sourceBytes": 70676,
+  "bytes": 4916,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_banana_k01",
+  "group": "food",
+  "sourceTriangles": 9226,
+  "triangles": 500,
+  "sourceBytes": 86528,
+  "bytes": 7376,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_produce_banana_l01",
+  "group": "food",
+  "sourceTriangles": 4466,
+  "triangles": 500,
+  "sourceBytes": 94424,
+  "bytes": 8072,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_banana_m01",
+  "group": "food",
+  "sourceTriangles": 7148,
+  "triangles": 500,
+  "sourceBytes": 97476,
+  "bytes": 7416,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_produce_banana_n01",
+  "group": "food",
+  "sourceTriangles": 9044,
+  "triangles": 500,
+  "sourceBytes": 111552,
+  "bytes": 7400,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_produce_banana_o01",
+  "group": "food",
+  "sourceTriangles": 4940,
+  "triangles": 500,
+  "sourceBytes": 57596,
+  "bytes": 7352,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_banana_p01",
+  "group": "food",
+  "sourceTriangles": 5000,
+  "triangles": 500,
+  "sourceBytes": 77088,
+  "bytes": 7580,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_banana_q01",
+  "group": "food",
+  "sourceTriangles": 8688,
+  "triangles": 300,
+  "sourceBytes": 95912,
+  "bytes": 4964,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_banana_r01",
+  "group": "food",
+  "sourceTriangles": 7708,
+  "triangles": 500,
+  "sourceBytes": 80028,
+  "bytes": 7568,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_produce_banana_s01",
+  "group": "food",
+  "sourceTriangles": 5000,
+  "triangles": 300,
+  "sourceBytes": 117452,
+  "bytes": 5312,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_banana_t01",
+  "group": "food",
+  "sourceTriangles": 15000,
+  "triangles": 500,
+  "sourceBytes": 164208,
+  "bytes": 7388,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_banana_u01",
+  "group": "food",
+  "sourceTriangles": 5000,
+  "triangles": 500,
+  "sourceBytes": 87740,
+  "bytes": 7400,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_banana_v01",
+  "group": "food",
+  "sourceTriangles": 5000,
+  "triangles": 500,
+  "sourceBytes": 74828,
+  "bytes": 7380,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_bellPepper_a01",
+  "group": "food",
+  "sourceTriangles": 2422,
+  "triangles": 500,
+  "sourceBytes": 108756,
+  "bytes": 7356,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_bellPepper_b01",
+  "group": "food",
+  "sourceTriangles": 2622,
+  "triangles": 500,
+  "sourceBytes": 124828,
+  "bytes": 7248,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_bellPepper_c01",
+  "group": "food",
+  "sourceTriangles": 3500,
+  "triangles": 1000,
+  "sourceBytes": 145680,
+  "bytes": 13456,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_bellPepper_d01",
+  "group": "food",
+  "sourceTriangles": 2422,
+  "triangles": 500,
+  "sourceBytes": 130964,
+  "bytes": 7256,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_produce_bitterMelon_a01",
+  "group": "food",
+  "sourceTriangles": 60891,
+  "triangles": 1984,
+  "sourceBytes": 575644,
+  "bytes": 24956,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_bocChoy_a01",
+  "group": "food",
+  "sourceTriangles": 171304,
+  "triangles": 3916,
+  "sourceBytes": 1775784,
+  "bytes": 63256,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_bocChoy_a02",
+  "group": "food",
+  "sourceTriangles": 186569,
+  "triangles": 2902,
+  "sourceBytes": 1824968,
+  "bytes": 50056,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_bocChoy_a03",
+  "group": "food",
+  "sourceTriangles": 58754,
+  "triangles": 2982,
+  "sourceBytes": 1100268,
+  "bytes": 47064,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_broccoli_b01",
+  "group": "food",
+  "sourceTriangles": 4992,
+  "triangles": 2982,
+  "sourceBytes": 591396,
+  "bytes": 37804,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_carrot_f01",
+  "group": "food",
+  "sourceTriangles": 8080,
+  "triangles": 300,
+  "sourceBytes": 99100,
+  "bytes": 4976,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_cornCob_a01",
+  "group": "food",
+  "sourceTriangles": 87012,
+  "triangles": 7995,
+  "sourceBytes": 852200,
+  "bytes": 98400,
+  "depthMatch": 0.949
+ },
+ {
+  "name": "food_produce_corn_a01",
+  "group": "food",
+  "sourceTriangles": 62234,
+  "triangles": 1000,
+  "sourceBytes": 500804,
+  "bytes": 13624,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_corn_a02",
+  "group": "food",
+  "sourceTriangles": 112651,
+  "triangles": 6457,
+  "sourceBytes": 1603568,
+  "bytes": 91104,
+  "depthMatch": 0.95
+ },
+ {
+  "name": "food_produce_corn_b01",
+  "group": "food",
+  "sourceTriangles": 23454,
+  "triangles": 499,
+  "sourceBytes": 380628,
+  "bytes": 8668,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_produce_cucumber_a01",
+  "group": "food",
+  "sourceTriangles": 2499,
+  "triangles": 998,
+  "sourceBytes": 269956,
+  "bytes": 13332,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_produce_cucumber_b01",
+  "group": "food",
+  "sourceTriangles": 2500,
+  "triangles": 300,
+  "sourceBytes": 121052,
+  "bytes": 4788,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_cucumber_c01",
+  "group": "food",
+  "sourceTriangles": 3300,
+  "triangles": 300,
+  "sourceBytes": 112620,
+  "bytes": 4776,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_cucumber_d01",
+  "group": "food",
+  "sourceTriangles": 576,
+  "triangles": 300,
+  "sourceBytes": 167900,
+  "bytes": 4720,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_cucumber_e01",
+  "group": "food",
+  "sourceTriangles": 2500,
+  "triangles": 300,
+  "sourceBytes": 375584,
+  "bytes": 5176,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_cucumber_f01",
+  "group": "food",
+  "sourceTriangles": 1472,
+  "triangles": 300,
+  "sourceBytes": 179448,
+  "bytes": 4888,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_produce_dragonFruit_a01",
+  "group": "food",
+  "sourceTriangles": 59378,
+  "triangles": 2995,
+  "sourceBytes": 764876,
+  "bytes": 41844,
+  "depthMatch": 0.967
  },
  {
   "name": "food_produce_eggplant_a01",
@@ -14,8 +3425,1358 @@
   "sourceTriangles": 1884,
   "triangles": 500,
   "sourceBytes": 137448,
-  "bytes": 7396,
+  "bytes": 7612,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_produce_eggplant_a02",
+  "group": "food",
+  "sourceTriangles": 90398,
+  "triangles": 497,
+  "sourceBytes": 912520,
+  "bytes": 8316,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_produce_eggplant_b01",
+  "group": "food",
+  "sourceTriangles": 1884,
+  "triangles": 488,
+  "sourceBytes": 315744,
+  "bytes": 7524,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_eggplant_c01",
+  "group": "food",
+  "sourceTriangles": 1884,
+  "triangles": 496,
+  "sourceBytes": 151748,
+  "bytes": 7520,
   "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_eggplant_d01",
+  "group": "food",
+  "sourceTriangles": 1884,
+  "triangles": 498,
+  "sourceBytes": 143936,
+  "bytes": 7836,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_eggplant_e01",
+  "group": "food",
+  "sourceTriangles": 1884,
+  "triangles": 300,
+  "sourceBytes": 143108,
+  "bytes": 5048,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_freshCarrot_a01",
+  "group": "food",
+  "sourceTriangles": 5184,
+  "triangles": 300,
+  "sourceBytes": 41936,
+  "bytes": 5144,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_produce_freshCarrot_a02",
+  "group": "food",
+  "sourceTriangles": 2760,
+  "triangles": 487,
+  "sourceBytes": 49320,
+  "bytes": 7716,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "food_produce_freshCarrot_a03",
+  "group": "food",
+  "sourceTriangles": 50000,
+  "triangles": 500,
+  "sourceBytes": 397464,
+  "bytes": 7136,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_freshCarrot_a04",
+  "group": "food",
+  "sourceTriangles": 1920,
+  "triangles": 300,
+  "sourceBytes": 101700,
+  "bytes": 4744,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_freshCarrot_a06",
+  "group": "food",
+  "sourceTriangles": 458,
+  "triangles": 295,
+  "sourceBytes": 99184,
+  "bytes": 5032,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "food_produce_freshCarrot_a07",
+  "group": "food",
+  "sourceTriangles": 249998,
+  "triangles": 500,
+  "sourceBytes": 1434964,
+  "bytes": 7148,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_garlic_a01",
+  "group": "food",
+  "sourceTriangles": 9964,
+  "triangles": 1000,
+  "sourceBytes": 265464,
+  "bytes": 13224,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_garlic_b01",
+  "group": "food",
+  "sourceTriangles": 9548,
+  "triangles": 500,
+  "sourceBytes": 139712,
+  "bytes": 7200,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "food_produce_garlic_bulb_a01",
+  "group": "food",
+  "sourceTriangles": 40462,
+  "triangles": 1993,
+  "sourceBytes": 548528,
+  "bytes": 26512,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_garlic_bulb_a02",
+  "group": "food",
+  "sourceTriangles": 54262,
+  "triangles": 992,
+  "sourceBytes": 626640,
+  "bytes": 13404,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_garlic_c01",
+  "group": "food",
+  "sourceTriangles": 7851,
+  "triangles": 1000,
+  "sourceBytes": 200380,
+  "bytes": 13776,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_garlic_d01",
+  "group": "food",
+  "sourceTriangles": 9962,
+  "triangles": 1000,
+  "sourceBytes": 112480,
+  "bytes": 13380,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_grape_a01",
+  "group": "food",
+  "sourceTriangles": 132799,
+  "triangles": 7731,
+  "sourceBytes": 1232672,
+  "bytes": 101388,
+  "depthMatch": 0.935
+ },
+ {
+  "name": "food_produce_kiwi_a00",
+  "group": "food",
+  "sourceTriangles": 59933,
+  "triangles": 988,
+  "sourceBytes": 986764,
+  "bytes": 13052,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_produce_kiwi_a01",
+  "group": "food",
+  "sourceTriangles": 238,
+  "triangles": 238,
+  "sourceBytes": 128024,
+  "bytes": 4636,
+  "depthMatch": 1
+ },
+ {
+  "name": "food_produce_kiwi_a02",
+  "group": "food",
+  "sourceTriangles": 59746,
+  "triangles": 489,
+  "sourceBytes": 675440,
+  "bytes": 7364,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_produce_kiwi_a04",
+  "group": "food",
+  "sourceTriangles": 12748,
+  "triangles": 500,
+  "sourceBytes": 464320,
+  "bytes": 7552,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_produce_kiwi_a05",
+  "group": "food",
+  "sourceTriangles": 3072,
+  "triangles": 500,
+  "sourceBytes": 606296,
+  "bytes": 7148,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_kiwi_a06",
+  "group": "food",
+  "sourceTriangles": 3072,
+  "triangles": 500,
+  "sourceBytes": 1030524,
+  "bytes": 7172,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_kiwi_a07",
+  "group": "food",
+  "sourceTriangles": 3072,
+  "triangles": 500,
+  "sourceBytes": 988456,
+  "bytes": 7220,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_lemon_a00",
+  "group": "food",
+  "sourceTriangles": 72754,
+  "triangles": 500,
+  "sourceBytes": 645936,
+  "bytes": 7152,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_lemon_a01",
+  "group": "food",
+  "sourceTriangles": 15768,
+  "triangles": 500,
+  "sourceBytes": 476792,
+  "bytes": 7232,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_lemon_a02",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 816612,
+  "bytes": 7152,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_lemon_a03",
+  "group": "food",
+  "sourceTriangles": 9992,
+  "triangles": 498,
+  "sourceBytes": 273496,
+  "bytes": 7116,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_produce_lemon_a04",
+  "group": "food",
+  "sourceTriangles": 1350,
+  "triangles": 500,
+  "sourceBytes": 168804,
+  "bytes": 7100,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_lemon_a05",
+  "group": "food",
+  "sourceTriangles": 740,
+  "triangles": 300,
+  "sourceBytes": 148356,
+  "bytes": 4744,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_produce_lemon_a06",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 848376,
+  "bytes": 7164,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_lemon_a07",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 1000,
+  "sourceBytes": 819012,
+  "bytes": 13212,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_lemon_a08",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 1000,
+  "sourceBytes": 567052,
+  "bytes": 13212,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_lemon_a09",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 1000,
+  "sourceBytes": 367988,
+  "bytes": 13188,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_lemon_a10",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 1000,
+  "sourceBytes": 676800,
+  "bytes": 13248,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_lemon_a11",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 873232,
+  "bytes": 7152,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_lemon_a12",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 899824,
+  "bytes": 7140,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_lemon_a13",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 755632,
+  "bytes": 7152,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_produce_lemon_a14",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 770116,
+  "bytes": 7140,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_lemon_a15",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 882092,
+  "bytes": 7140,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_produce_lemon_a16",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 822528,
+  "bytes": 7188,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "food_produce_lemon_a17",
+  "group": "food",
+  "sourceTriangles": 17028,
+  "triangles": 500,
+  "sourceBytes": 954376,
+  "bytes": 7200,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_lime_a01",
+  "group": "food",
+  "sourceTriangles": 3992,
+  "triangles": 500,
+  "sourceBytes": 84052,
+  "bytes": 7156,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_produce_lime_a02",
+  "group": "food",
+  "sourceTriangles": 16166,
+  "triangles": 500,
+  "sourceBytes": 410192,
+  "bytes": 7132,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_lime_b01",
+  "group": "food",
+  "sourceTriangles": 4484,
+  "triangles": 500,
+  "sourceBytes": 67572,
+  "bytes": 7156,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_produce_lime_c01",
+  "group": "food",
+  "sourceTriangles": 5140,
+  "triangles": 1000,
+  "sourceBytes": 97248,
+  "bytes": 13144,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_lime_d01",
+  "group": "food",
+  "sourceTriangles": 4996,
+  "triangles": 500,
+  "sourceBytes": 73652,
+  "bytes": 7144,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_produce_mango_a01",
+  "group": "food",
+  "sourceTriangles": 5182,
+  "triangles": 500,
+  "sourceBytes": 62072,
+  "bytes": 7152,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_mango_b01",
+  "group": "food",
+  "sourceTriangles": 6436,
+  "triangles": 500,
+  "sourceBytes": 84192,
+  "bytes": 7164,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_mango_c01",
+  "group": "food",
+  "sourceTriangles": 3648,
+  "triangles": 500,
+  "sourceBytes": 64244,
+  "bytes": 7248,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_mango_d01",
+  "group": "food",
+  "sourceTriangles": 7432,
+  "triangles": 500,
+  "sourceBytes": 78152,
+  "bytes": 7188,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_mango_e01",
+  "group": "food",
+  "sourceTriangles": 8376,
+  "triangles": 500,
+  "sourceBytes": 79884,
+  "bytes": 7176,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_mango_f01",
+  "group": "food",
+  "sourceTriangles": 4854,
+  "triangles": 999,
+  "sourceBytes": 73464,
+  "bytes": 13232,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_mango_g01",
+  "group": "food",
+  "sourceTriangles": 6176,
+  "triangles": 500,
+  "sourceBytes": 62972,
+  "bytes": 7260,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_produce_mango_h01",
+  "group": "food",
+  "sourceTriangles": 8050,
+  "triangles": 500,
+  "sourceBytes": 82980,
+  "bytes": 7160,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_mango_i01",
+  "group": "food",
+  "sourceTriangles": 6278,
+  "triangles": 500,
+  "sourceBytes": 85568,
+  "bytes": 7332,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_mango_j01",
+  "group": "food",
+  "sourceTriangles": 4178,
+  "triangles": 500,
+  "sourceBytes": 65132,
+  "bytes": 7176,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_mango_k01",
+  "group": "food",
+  "sourceTriangles": 9514,
+  "triangles": 500,
+  "sourceBytes": 103588,
+  "bytes": 7344,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_produce_mango_l01",
+  "group": "food",
+  "sourceTriangles": 2724,
+  "triangles": 500,
+  "sourceBytes": 44980,
+  "bytes": 7308,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_mango_m01",
+  "group": "food",
+  "sourceTriangles": 6912,
+  "triangles": 500,
+  "sourceBytes": 72204,
+  "bytes": 7404,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_mushroom_a01",
+  "group": "food",
+  "sourceTriangles": 5988,
+  "triangles": 1000,
+  "sourceBytes": 94768,
+  "bytes": 13428,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_produce_mushroom_b01",
+  "group": "food",
+  "sourceTriangles": 7944,
+  "triangles": 1000,
+  "sourceBytes": 141800,
+  "bytes": 13784,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_mushroom_c01",
+  "group": "food",
+  "sourceTriangles": 7902,
+  "triangles": 1000,
+  "sourceBytes": 136368,
+  "bytes": 14636,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_mushroom_d01",
+  "group": "food",
+  "sourceTriangles": 6000,
+  "triangles": 1000,
+  "sourceBytes": 108132,
+  "bytes": 13972,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_mushroom_e01",
+  "group": "food",
+  "sourceTriangles": 5974,
+  "triangles": 1000,
+  "sourceBytes": 110540,
+  "bytes": 13240,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_mushroom_f01",
+  "group": "food",
+  "sourceTriangles": 6994,
+  "triangles": 500,
+  "sourceBytes": 103044,
+  "bytes": 7896,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_produce_mushroom_g01",
+  "group": "food",
+  "sourceTriangles": 9512,
+  "triangles": 500,
+  "sourceBytes": 109972,
+  "bytes": 7960,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_onion_a01",
+  "group": "food",
+  "sourceTriangles": 10768,
+  "triangles": 500,
+  "sourceBytes": 102464,
+  "bytes": 7336,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_onion_b01",
+  "group": "food",
+  "sourceTriangles": 7966,
+  "triangles": 992,
+  "sourceBytes": 139928,
+  "bytes": 13080,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "food_produce_onion_c01",
+  "group": "food",
+  "sourceTriangles": 4962,
+  "triangles": 997,
+  "sourceBytes": 102476,
+  "bytes": 14436,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "food_produce_onion_d01",
+  "group": "food",
+  "sourceTriangles": 4990,
+  "triangles": 500,
+  "sourceBytes": 103260,
+  "bytes": 7928,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_orange_a01",
+  "group": "food",
+  "sourceTriangles": 5330,
+  "triangles": 500,
+  "sourceBytes": 92288,
+  "bytes": 7516,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_produce_orange_b01",
+  "group": "food",
+  "sourceTriangles": 4994,
+  "triangles": 500,
+  "sourceBytes": 83916,
+  "bytes": 7668,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_orange_c01",
+  "group": "food",
+  "sourceTriangles": 7164,
+  "triangles": 500,
+  "sourceBytes": 99736,
+  "bytes": 7156,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_orange_d01",
+  "group": "food",
+  "sourceTriangles": 5851,
+  "triangles": 992,
+  "sourceBytes": 96048,
+  "bytes": 13272,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_orange_e01",
+  "group": "food",
+  "sourceTriangles": 6462,
+  "triangles": 494,
+  "sourceBytes": 74280,
+  "bytes": 7180,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_produce_orange_f01",
+  "group": "food",
+  "sourceTriangles": 6000,
+  "triangles": 1000,
+  "sourceBytes": 65740,
+  "bytes": 13184,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_orange_g01",
+  "group": "food",
+  "sourceTriangles": 10814,
+  "triangles": 988,
+  "sourceBytes": 166288,
+  "bytes": 13452,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_orange_h01",
+  "group": "food",
+  "sourceTriangles": 5971,
+  "triangles": 500,
+  "sourceBytes": 96020,
+  "bytes": 7192,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_orange_i01",
+  "group": "food",
+  "sourceTriangles": 6000,
+  "triangles": 500,
+  "sourceBytes": 88996,
+  "bytes": 7276,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_orange_j01",
+  "group": "food",
+  "sourceTriangles": 5998,
+  "triangles": 500,
+  "sourceBytes": 67652,
+  "bytes": 7140,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_produce_peach_a01",
+  "group": "food",
+  "sourceTriangles": 5996,
+  "triangles": 995,
+  "sourceBytes": 71208,
+  "bytes": 13188,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "food_produce_peach_b01",
+  "group": "food",
+  "sourceTriangles": 5992,
+  "triangles": 1000,
+  "sourceBytes": 67908,
+  "bytes": 13204,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_peach_c01",
+  "group": "food",
+  "sourceTriangles": 6984,
+  "triangles": 1000,
+  "sourceBytes": 103808,
+  "bytes": 13264,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_peach_d01",
+  "group": "food",
+  "sourceTriangles": 5998,
+  "triangles": 1000,
+  "sourceBytes": 119260,
+  "bytes": 13152,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "food_produce_peach_e01",
+  "group": "food",
+  "sourceTriangles": 7000,
+  "triangles": 500,
+  "sourceBytes": 85412,
+  "bytes": 7140,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_produce_peach_f01",
+  "group": "food",
+  "sourceTriangles": 6000,
+  "triangles": 1000,
+  "sourceBytes": 80736,
+  "bytes": 13148,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_pear_a01",
+  "group": "food",
+  "sourceTriangles": 5816,
+  "triangles": 500,
+  "sourceBytes": 165676,
+  "bytes": 7140,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_produce_pear_b01",
+  "group": "food",
+  "sourceTriangles": 4384,
+  "triangles": 500,
+  "sourceBytes": 84252,
+  "bytes": 7332,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_pear_c01",
+  "group": "food",
+  "sourceTriangles": 6124,
+  "triangles": 500,
+  "sourceBytes": 159340,
+  "bytes": 7188,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_pear_d01",
+  "group": "food",
+  "sourceTriangles": 6000,
+  "triangles": 499,
+  "sourceBytes": 99428,
+  "bytes": 7236,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_pear_e01",
+  "group": "food",
+  "sourceTriangles": 9833,
+  "triangles": 998,
+  "sourceBytes": 314120,
+  "bytes": 13704,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_pear_f01",
+  "group": "food",
+  "sourceTriangles": 10808,
+  "triangles": 500,
+  "sourceBytes": 464716,
+  "bytes": 7160,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_pear_g01",
+  "group": "food",
+  "sourceTriangles": 7790,
+  "triangles": 500,
+  "sourceBytes": 345148,
+  "bytes": 7284,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_produce_pear_h01",
+  "group": "food",
+  "sourceTriangles": 10030,
+  "triangles": 500,
+  "sourceBytes": 362404,
+  "bytes": 7236,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "food_produce_pear_i01",
+  "group": "food",
+  "sourceTriangles": 9766,
+  "triangles": 500,
+  "sourceBytes": 368828,
+  "bytes": 7212,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_pear_j01",
+  "group": "food",
+  "sourceTriangles": 10616,
+  "triangles": 500,
+  "sourceBytes": 119104,
+  "bytes": 7200,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_pear_k01",
+  "group": "food",
+  "sourceTriangles": 12760,
+  "triangles": 500,
+  "sourceBytes": 156192,
+  "bytes": 7204,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_pear_l01",
+  "group": "food",
+  "sourceTriangles": 6998,
+  "triangles": 500,
+  "sourceBytes": 94072,
+  "bytes": 7360,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_pear_m01",
+  "group": "food",
+  "sourceTriangles": 9972,
+  "triangles": 500,
+  "sourceBytes": 267788,
+  "bytes": 7328,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_produce_pear_n01",
+  "group": "food",
+  "sourceTriangles": 10350,
+  "triangles": 500,
+  "sourceBytes": 129024,
+  "bytes": 7224,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "food_produce_pear_o01",
+  "group": "food",
+  "sourceTriangles": 7996,
+  "triangles": 500,
+  "sourceBytes": 99504,
+  "bytes": 7264,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_produce_pear_p01",
+  "group": "food",
+  "sourceTriangles": 12324,
+  "triangles": 500,
+  "sourceBytes": 144680,
+  "bytes": 7192,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_produce_potato_a01",
+  "group": "food",
+  "sourceTriangles": 8994,
+  "triangles": 500,
+  "sourceBytes": 189764,
+  "bytes": 7212,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_potato_b01",
+  "group": "food",
+  "sourceTriangles": 10156,
+  "triangles": 500,
+  "sourceBytes": 222120,
+  "bytes": 7156,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "food_produce_potato_c01",
+  "group": "food",
+  "sourceTriangles": 3994,
+  "triangles": 500,
+  "sourceBytes": 91328,
+  "bytes": 7152,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "food_produce_potato_d01",
+  "group": "food",
+  "sourceTriangles": 8994,
+  "triangles": 500,
+  "sourceBytes": 114160,
+  "bytes": 7180,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_potato_e01",
+  "group": "food",
+  "sourceTriangles": 8060,
+  "triangles": 500,
+  "sourceBytes": 98604,
+  "bytes": 7232,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_produce_potato_f01",
+  "group": "food",
+  "sourceTriangles": 9024,
+  "triangles": 500,
+  "sourceBytes": 116512,
+  "bytes": 7152,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_produce_potato_g01",
+  "group": "food",
+  "sourceTriangles": 5180,
+  "triangles": 500,
+  "sourceBytes": 72920,
+  "bytes": 7168,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_potato_h01",
+  "group": "food",
+  "sourceTriangles": 2940,
+  "triangles": 500,
+  "sourceBytes": 105168,
+  "bytes": 7144,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "food_produce_potato_i01",
+  "group": "food",
+  "sourceTriangles": 9498,
+  "triangles": 500,
+  "sourceBytes": 400676,
+  "bytes": 7276,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_potato_j01",
+  "group": "food",
+  "sourceTriangles": 8965,
+  "triangles": 500,
+  "sourceBytes": 142332,
+  "bytes": 7140,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_potato_k01",
+  "group": "food",
+  "sourceTriangles": 7760,
+  "triangles": 500,
+  "sourceBytes": 146904,
+  "bytes": 7204,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_produce_potato_l01",
+  "group": "food",
+  "sourceTriangles": 8334,
+  "triangles": 1000,
+  "sourceBytes": 99136,
+  "bytes": 13476,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_potato_m01",
+  "group": "food",
+  "sourceTriangles": 7758,
+  "triangles": 500,
+  "sourceBytes": 106516,
+  "bytes": 7212,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_potato_n01",
+  "group": "food",
+  "sourceTriangles": 7000,
+  "triangles": 500,
+  "sourceBytes": 74976,
+  "bytes": 7144,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "food_produce_potato_o01",
+  "group": "food",
+  "sourceTriangles": 6058,
+  "triangles": 500,
+  "sourceBytes": 88352,
+  "bytes": 7156,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_produce_squash_a01",
+  "group": "food",
+  "sourceTriangles": 6500,
+  "triangles": 1000,
+  "sourceBytes": 96768,
+  "bytes": 13324,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "food_produce_squash_b01",
+  "group": "food",
+  "sourceTriangles": 8476,
+  "triangles": 1000,
+  "sourceBytes": 121264,
+  "bytes": 13528,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "food_produce_squash_c01",
+  "group": "food",
+  "sourceTriangles": 12062,
+  "triangles": 1000,
+  "sourceBytes": 336656,
+  "bytes": 13288,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_produce_squash_d01",
+  "group": "food",
+  "sourceTriangles": 9982,
+  "triangles": 500,
+  "sourceBytes": 204068,
+  "bytes": 7152,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "food_produce_squash_e01",
+  "group": "food",
+  "sourceTriangles": 3972,
+  "triangles": 500,
+  "sourceBytes": 75288,
+  "bytes": 7188,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "food_produce_squash_f01",
+  "group": "food",
+  "sourceTriangles": 7978,
+  "triangles": 500,
+  "sourceBytes": 143284,
+  "bytes": 7548,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "food_produce_squash_g01",
+  "group": "food",
+  "sourceTriangles": 7998,
+  "triangles": 500,
+  "sourceBytes": 137812,
+  "bytes": 7208,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "food_produce_squash_h01",
+  "group": "food",
+  "sourceTriangles": 10000,
+  "triangles": 1000,
+  "sourceBytes": 189852,
+  "bytes": 13500,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "food_produce_strawberry_a01",
+  "group": "food",
+  "sourceTriangles": 25386,
+  "triangles": 983,
+  "sourceBytes": 525616,
+  "bytes": 13252,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "food_produce_sweetPotato_a01",
+  "group": "food",
+  "sourceTriangles": 5120,
+  "triangles": 500,
+  "sourceBytes": 116132,
+  "bytes": 7296,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "food_produce_sweetPotato_b01",
+  "group": "food",
+  "sourceTriangles": 6112,
+  "triangles": 500,
+  "sourceBytes": 95948,
+  "bytes": 7316,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "food_produce_sweetPotato_c01",
+  "group": "food",
+  "sourceTriangles": 9760,
+  "triangles": 300,
+  "sourceBytes": 95784,
+  "bytes": 4736,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_sweetPotato_d01",
+  "group": "food",
+  "sourceTriangles": 17889,
+  "triangles": 1978,
+  "sourceBytes": 188920,
+  "bytes": 28024,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_sweetPotato_e01",
+  "group": "food",
+  "sourceTriangles": 5914,
+  "triangles": 498,
+  "sourceBytes": 162892,
+  "bytes": 7492,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "food_produce_sweetPotato_f01",
+  "group": "food",
+  "sourceTriangles": 9994,
+  "triangles": 500,
+  "sourceBytes": 400884,
+  "bytes": 7200,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_produce_tangerine_a01",
+  "group": "food",
+  "sourceTriangles": 8396,
+  "triangles": 500,
+  "sourceBytes": 83960,
+  "bytes": 7144,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "food_produce_tangerine_b01",
+  "group": "food",
+  "sourceTriangles": 7998,
+  "triangles": 1000,
+  "sourceBytes": 123672,
+  "bytes": 13564,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_tangerine_c01",
+  "group": "food",
+  "sourceTriangles": 7998,
+  "triangles": 1000,
+  "sourceBytes": 119536,
+  "bytes": 13456,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "food_produce_tangerine_d01",
+  "group": "food",
+  "sourceTriangles": 9146,
+  "triangles": 500,
+  "sourceBytes": 101068,
+  "bytes": 7248,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "food_produce_tangerine_e01",
+  "group": "food",
+  "sourceTriangles": 8000,
+  "triangles": 500,
+  "sourceBytes": 84848,
+  "bytes": 7180,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "food_produce_tangerine_f01",
+  "group": "food",
+  "sourceTriangles": 6617,
+  "triangles": 971,
+  "sourceBytes": 74828,
+  "bytes": 13128,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_tangerine_g01",
+  "group": "food",
+  "sourceTriangles": 7227,
+  "triangles": 491,
+  "sourceBytes": 95820,
+  "bytes": 7356,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "food_produce_tomato_a01",
+  "group": "food",
+  "sourceTriangles": 9996,
+  "triangles": 1000,
+  "sourceBytes": 91228,
+  "bytes": 13168,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "food_produce_tomato_b01",
+  "group": "food",
+  "sourceTriangles": 5920,
+  "triangles": 986,
+  "sourceBytes": 75056,
+  "bytes": 13600,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_tomato_c01",
+  "group": "food",
+  "sourceTriangles": 10784,
+  "triangles": 943,
+  "sourceBytes": 129600,
+  "bytes": 13788,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "food_produce_tomato_d01",
+  "group": "food",
+  "sourceTriangles": 9984,
+  "triangles": 994,
+  "sourceBytes": 96644,
+  "bytes": 14020,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "food_produce_tomato_e01",
+  "group": "food",
+  "sourceTriangles": 11988,
+  "triangles": 983,
+  "sourceBytes": 110948,
+  "bytes": 13384,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "food_produce_tomato_f01",
+  "group": "food",
+  "sourceTriangles": 15052,
+  "triangles": 977,
+  "sourceBytes": 129868,
+  "bytes": 13340,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "food_produce_tomato_g01",
+  "group": "food",
+  "sourceTriangles": 9156,
+  "triangles": 2000,
+  "sourceBytes": 125836,
+  "bytes": 25640,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "food_produce_tomato_h01",
+  "group": "food",
+  "sourceTriangles": 9506,
+  "triangles": 974,
+  "sourceBytes": 88968,
+  "bytes": 13636,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "food_produce_zucchini_a01",
+  "group": "food",
+  "sourceTriangles": 42636,
+  "triangles": 498,
+  "sourceBytes": 565100,
+  "bytes": 7316,
+  "depthMatch": 0.975
  },
  {
   "name": "appliance_dishwasher_a01",

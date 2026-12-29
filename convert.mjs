@@ -79,6 +79,17 @@ function masks(g,idx,lo,hi,col){ // 14방향 깊이 그림. col(꼭짓점 색)�
 const seenColor=(A,B)=>{let bad=0,n=0;A.forEach((a,q)=>{const b=B[q];for(let i=0;i<a.M.length;i++)if(a.M[i]>-9&&b.M[i]>-9){n++;if(Math.max(Math.abs(a.K[i*3]-b.K[i*3]),Math.abs(a.K[i*3+1]-b.K[i*3+1]),Math.abs(a.K[i*3+2]-b.K[i*3+2]))>50)bad++}});return n?1-bad/n:1};
 const iou=(A,B)=>{let i=0,u=0;A.forEach((a,q)=>{const b=B[q];for(let k=0;k<a.length;k++){if(a[k]>-9||b[k]>-9){u++;if(Math.abs(a[k]-b[k])<.03)i++}}});return i/u};
 
+function buried(g,lo,hi){ // 상표 바로 안쪽의 캔 벽처럼, 같은 방향의 다른 면이 바로 앞을 덮은 삼각형을 찾는다
+  const {pos:p,idx}=g,nt=idx.length/3,R=Math.hypot(...hi.map((h,k)=>h-lo[k]))/2,D=R*.025,cell=R*.04,grid=new Map(),N=new Float32Array(nt*3),out=new Uint8Array(nt),cl=(v,k)=>Math.floor((v-lo[k])/cell)+4,key=(x,y,z)=>(x*256+y)*256+z;
+  for(let t=0;t<nt;t++){const V=[0,1,2].map(k=>idx[t*3+k]*3),n=cross(p,...V),l=Math.hypot(...n)||1;for(let k=0;k<3;k++)N[t*3+k]=n[k]/l;
+    const a=[0,1,2].map(k=>cl(Math.min(p[V[0]+k],p[V[1]+k],p[V[2]+k]),k)),b=[0,1,2].map(k=>cl(Math.max(p[V[0]+k],p[V[1]+k],p[V[2]+k]),k));
+    for(let x=a[0];x<=b[0];x++)for(let y=a[1];y<=b[1];y++)for(let z=a[2];z<=b[2];z++){const q=key(x,y,z),L=grid.get(q);L?L.push(t):grid.set(q,[t])}}
+  const covered=(q,n,self)=>{const seen=new Set();for(const s of [0,.5,1]){const L=grid.get(key(...[0,1,2].map(k=>cl(q[k]+n[k]*D*s,k))));if(!L||seen.has(L))continue;seen.add(L);
+    for(const t of L){if(t===self)continue;const m=[N[t*3],N[t*3+1],N[t*3+2]],dn=m[0]*n[0]+m[1]*n[1]+m[2]*n[2];if(dn<.8)continue;const A=idx[t*3]*3,B=idx[t*3+1]*3,C=idx[t*3+2]*3,d=[0,1,2].reduce((a,k)=>a+(p[A+k]-q[k])*m[k],0)/dn;if(d<R*2e-5||d>D)continue;
+      const h=q.map((v,k)=>v+n[k]*d),side=(a,b)=>{const u=[0,1,2].map(k=>p[b+k]-p[a+k]),w=[0,1,2].map(k=>h[k]-p[a+k]);return (u[1]*w[2]-u[2]*w[1])*m[0]+(u[2]*w[0]-u[0]*w[2])*m[1]+(u[0]*w[1]-u[1]*w[0])*m[2]};if(side(A,B)>=-1e-12&&side(B,C)>=-1e-12&&side(C,A)>=-1e-12)return true}}return false};
+  for(let t=0;t<nt;t++){const V=[0,1,2].map(k=>idx[t*3+k]*3),n=[N[t*3],N[t*3+1],N[t*3+2]],ce=[0,1,2].map(k=>(p[V[0]+k]+p[V[1]+k]+p[V[2]+k])/3);if(covered(ce,n,t)&&V.every(v=>covered([0,1,2].map(k=>p[v+k]*.95+ce[k]*.05),n,t)))out[t]=1}
+  return out}
+
 function compact(g,seen){const {idx,uv}=g,ni=[],nu=[];for(let t=0;t<seen.length;t++)if(seen[t]){ni.push(idx[t*3],idx[t*3+1],idx[t*3+2]);for(let k=0;k<6;k++)nu.push(uv[t*6+k])}
   const re=new Map(),p=[],m=[];const I=Uint32Array.from(ni,v=>{let r=re.get(v);if(r===undefined){r=m.length;re.set(v,r);p.push(g.pos[v*3],g.pos[v*3+1],g.pos[v*3+2]);m.push(g.mat[v])}return r});
   return {...g,idx:I,uv:Float32Array.from(nu),pos:Float32Array.from(p),mat:Int32Array.from(m)}}
@@ -150,12 +161,12 @@ function writeGLB(f,g,sim,cols,lo,hi,sf){ // 좌표 int16, 색 uint8, 번호 uin
   return {verts:nv,bytes:o.length,gz:zlib.gzipSync(o).length,json:Buffer.byteLength(json)}}
 
 const rep=[];
-for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has(f.slice(0,-4))))){try{const t0=Date.now(),raw=await load(path.join(IN,f)),tiny=raw.idx.length/3<=300,g0=tiny?raw:subdivide(raw);const {seen,hit,lo,hi}=visible(g0);
+for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has(f.slice(0,-4))))){try{const t0=Date.now(),raw=await load(path.join(IN,f)),tiny=raw.idx.length/3<=300,g0=tiny?raw:subdivide(raw);const {seen,hit,lo,hi}=visible(g0),bur=process.env.BURY&&!tiny?buried(g0,lo,hi):null;if(bur){let n=0;if(process.env.BURY==='2')hit.forEach((h,t)=>{if(!h)bur[t]=1});bur.forEach((b,t)=>{if(b){seen[t]=0;n++}});console.error(f,"buried",n,"/",bur.length)}
   // 통째로 안 보이는 부품만 먼저 뺀다. 삼각형 단위로 미리 빼면 메시가 찢어져 단순화가 깨진다
   const par=Int32Array.from(g0.mat,(_,i)=>i),fd=i=>{while(par[i]!==i)i=par[i]=par[par[i]];return i};
   for(let i=0;i<g0.idx.length;i+=3){par[fd(g0.idx[i])]=fd(g0.idx[i+1]);par[fd(g0.idx[i+1])]=fd(g0.idx[i+2])}
   const live=new Set();seen.forEach((v,t)=>{if(v||tiny)live.add(fd(g0.idx[t*3]))});
-  const keep=seen.map((_,t)=>live.has(fd(g0.idx[t*3]))&&(seen[t]||!g0.mats[g0.mat[g0.idx[t*3]]].shell)?1:0),g=compact(g0,keep),vis=seen.filter((_,t)=>keep[t]);
+  const keep=seen.map((_,t)=>!bur?.[t]&&live.has(fd(g0.idx[t*3]))&&(seen[t]||!g0.mats[g0.mat[g0.idx[t*3]]].shell)?1:0),g=compact(g0,keep),vis=seen.filter((_,t)=>keep[t]);
   const src={...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]),uv:g.uv.filter((_,i)=>vis[(i/6)|0])};
   const log=[],ALL=process.env.ALL;let sim,err,tier,fit,pt;const ref=masks(g,g.idx,lo,hi),sf=surface(src,lo,hi),strict=hit.filter((_,t)=>keep[t]),
     // 원본에서 제대로 보이던 표면. 스치듯 보인 안쪽 면은 뺀다

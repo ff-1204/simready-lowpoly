@@ -2,7 +2,7 @@
 
 English | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-Low-poly versions of 1,663 NVIDIA SimReady 3D models, 2.10 GB reduced to 52.8 MB. The files are plain GLB with vertex colors and no textures, so three.js and other glTF 2.0 viewers that support `KHR_mesh_quantization` open them directly.
+Low-poly versions of 2,192 NVIDIA SimReady 3D models, 2.24 GB reduced to 62.2 MB. The files are plain GLB with vertex colors and no textures, so three.js and other glTF 2.0 viewers that support `KHR_mesh_quantization` open them directly.
 
 ![Original on the left, low-poly on the right](compare.png)
 
@@ -36,7 +36,7 @@ File sizes and triangle counts for every model are in [lowpoly/report.json](lowp
 
 | Folder | Group | Models in source | Included here | Size | Preview |
 |---|---|---:|---:|---:|---|
-| `food` | Food & drink | 531 | 2 | 12 KB | - |
+| `food` | Food & drink | 531 | 531 | 9.4 MB | [View](preview/food.png) |
 | `kitchen` | Kitchen & tableware | 225 | 225 | 2.7 MB | [View](preview/kitchen.png) |
 | `packaging` | Packaging & containers | 255 | 255 | 6.8 MB | [View](preview/packaging.png) |
 | `logistics` | Logistics & storage | 157 | 157 | 10.4 MB | [View](preview/logistics.png) |
