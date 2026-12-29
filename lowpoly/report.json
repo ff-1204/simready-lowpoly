@@ -3483,13 +3483,2551 @@
   "depthMatch": 0.965
  },
  {
+  "name": "airSystem_air_filter_a01",
+  "group": "automotive",
+  "sourceTriangles": 27506,
+  "triangles": 2186,
+  "sourceBytes": 332700,
+  "bytes": 32376,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "airSystem_air_filter_box_a01",
+  "group": "automotive",
+  "sourceTriangles": 135922,
+  "triangles": 2677,
+  "sourceBytes": 881444,
+  "bytes": 34280,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "airSystem_air_filter_box_c01",
+  "group": "automotive",
+  "sourceTriangles": 86298,
+  "triangles": 3871,
+  "sourceBytes": 787072,
+  "bytes": 48704,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "airSystem_air_filter_box_d01",
+  "group": "automotive",
+  "sourceTriangles": 58208,
+  "triangles": 1967,
+  "sourceBytes": 464328,
+  "bytes": 25660,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "airSystem_air_filter_c01",
+  "group": "automotive",
+  "sourceTriangles": 71266,
+  "triangles": 2192,
+  "sourceBytes": 573376,
+  "bytes": 30496,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "bodyPart_boot_lid_a01",
+  "group": "automotive",
+  "sourceTriangles": 1075902,
+  "triangles": 1805,
+  "sourceBytes": 6580580,
+  "bytes": 23044,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "bodyPart_boot_lid_b01",
+  "group": "automotive",
+  "sourceTriangles": 1830198,
+  "triangles": 2813,
+  "sourceBytes": 11397404,
+  "bytes": 34188,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "bodyPart_boot_lid_c01",
+  "group": "automotive",
+  "sourceTriangles": 148152,
+  "triangles": 963,
+  "sourceBytes": 1096192,
+  "bytes": 12644,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "bodyPart_bumper_front_a01",
+  "group": "automotive",
+  "sourceTriangles": 257208,
+  "triangles": 7893,
+  "sourceBytes": 2127392,
+  "bytes": 89796,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "bodyPart_bumper_front_c01",
+  "group": "automotive",
+  "sourceTriangles": 332784,
+  "triangles": 5207,
+  "sourceBytes": 2784032,
+  "bytes": 64452,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "bodyPart_bumper_front_d01",
+  "group": "automotive",
+  "sourceTriangles": 229095,
+  "triangles": 5754,
+  "sourceBytes": 1548952,
+  "bytes": 75444,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "bodyPart_bumper_rear_a01",
+  "group": "automotive",
+  "sourceTriangles": 178622,
+  "triangles": 970,
+  "sourceBytes": 1141584,
+  "bytes": 12528,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "bodyPart_bumper_rear_c01",
+  "group": "automotive",
+  "sourceTriangles": 149062,
+  "triangles": 992,
+  "sourceBytes": 992884,
+  "bytes": 12632,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "bodyPart_bumper_rear_d01",
+  "group": "automotive",
+  "sourceTriangles": 1169110,
+  "triangles": 2954,
+  "sourceBytes": 7502080,
+  "bytes": 36396,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "bodyPart_car_side_mirror_a01",
+  "group": "automotive",
+  "sourceTriangles": 170370,
+  "triangles": 1755,
+  "sourceBytes": 952236,
+  "bytes": 24740,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "bodyPart_car_side_mirror_b01",
+  "group": "automotive",
+  "sourceTriangles": 840032,
+  "triangles": 4407,
+  "sourceBytes": 4895540,
+  "bytes": 64976,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "bodyPart_car_side_mirror_c01",
+  "group": "automotive",
+  "sourceTriangles": 135848,
+  "triangles": 2438,
+  "sourceBytes": 980852,
+  "bytes": 33896,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "bodyPart_car_view_mirror_a01",
+  "group": "automotive",
+  "sourceTriangles": 13225,
+  "triangles": 475,
+  "sourceBytes": 105580,
+  "bytes": 7576,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "bodyPart_car_view_mirror_b01",
+  "group": "automotive",
+  "sourceTriangles": 13802,
+  "triangles": 275,
+  "sourceBytes": 126720,
+  "bytes": 4812,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "bodyPart_door_assembled_c01",
+  "group": "automotive",
+  "sourceTriangles": 343641,
+  "triangles": 1822,
+  "sourceBytes": 2942940,
+  "bytes": 25940,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "bodyPart_door_front_a01",
+  "group": "automotive",
+  "sourceTriangles": 168378,
+  "triangles": 1963,
+  "sourceBytes": 1202100,
+  "bytes": 24048,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "bodyPart_door_front_b01",
+  "group": "automotive",
+  "sourceTriangles": 143766,
+  "triangles": 1594,
+  "sourceBytes": 1036468,
+  "bytes": 22976,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "bodyPart_door_front_c01",
+  "group": "automotive",
+  "sourceTriangles": 137090,
+  "triangles": 1859,
+  "sourceBytes": 1111840,
+  "bytes": 23080,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "bodyPart_door_rear_a01",
+  "group": "automotive",
+  "sourceTriangles": 147396,
+  "triangles": 1956,
+  "sourceBytes": 1012888,
+  "bytes": 24128,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "bodyPart_door_rear_b01",
+  "group": "automotive",
+  "sourceTriangles": 111862,
+  "triangles": 1832,
+  "sourceBytes": 957488,
+  "bytes": 23652,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "bodyPart_door_rear_c01",
+  "group": "automotive",
+  "sourceTriangles": 89254,
+  "triangles": 2421,
+  "sourceBytes": 858652,
+  "bytes": 32868,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "bodyPart_door_rear_d01",
+  "group": "automotive",
+  "sourceTriangles": 212678,
+  "triangles": 1647,
+  "sourceBytes": 1500684,
+  "bytes": 21984,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "bodyPart_exterior_roof_panel_a01",
+  "group": "automotive",
+  "sourceTriangles": 170030,
+  "triangles": 1945,
+  "sourceBytes": 1147416,
+  "bytes": 24776,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "bodyPart_exterior_roof_panel_b01",
+  "group": "automotive",
+  "sourceTriangles": 6134,
+  "triangles": 300,
+  "sourceBytes": 62044,
+  "bytes": 4596,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "bodyPart_exterior_roof_panel_c01",
+  "group": "automotive",
+  "sourceTriangles": 332944,
+  "triangles": 1812,
+  "sourceBytes": 2543480,
+  "bytes": 23376,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "bodyPart_exterior_roof_panel_d01",
+  "group": "automotive",
+  "sourceTriangles": 205758,
+  "triangles": 298,
+  "sourceBytes": 1373344,
+  "bytes": 4860,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "bodyPart_fender_front_a01",
+  "group": "automotive",
+  "sourceTriangles": 75712,
+  "triangles": 490,
+  "sourceBytes": 506212,
+  "bytes": 6652,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "bodyPart_fender_front_c01",
+  "group": "automotive",
+  "sourceTriangles": 56630,
+  "triangles": 484,
+  "sourceBytes": 502716,
+  "bytes": 6432,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "bodyPart_fender_front_d01",
+  "group": "automotive",
+  "sourceTriangles": 46698,
+  "triangles": 975,
+  "sourceBytes": 286548,
+  "bytes": 12388,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "bodyPart_fender_rear_a01",
+  "group": "automotive",
+  "sourceTriangles": 99540,
+  "triangles": 998,
+  "sourceBytes": 700872,
+  "bytes": 12948,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "bodyPart_fender_rear_b01",
+  "group": "automotive",
+  "sourceTriangles": 267310,
+  "triangles": 976,
+  "sourceBytes": 1386920,
+  "bytes": 12580,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "bodyPart_fender_rear_c01",
+  "group": "automotive",
+  "sourceTriangles": 150604,
+  "triangles": 984,
+  "sourceBytes": 1010740,
+  "bytes": 12520,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "bodyPart_grille_a01",
+  "group": "automotive",
+  "sourceTriangles": 111850,
+  "triangles": 7634,
+  "sourceBytes": 883256,
+  "bytes": 99664,
+  "depthMatch": 0.943
+ },
+ {
+  "name": "bodyPart_grille_b01",
+  "group": "automotive",
+  "sourceTriangles": 64630,
+  "triangles": 7708,
+  "sourceBytes": 650712,
+  "bytes": 91548,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "bodyPart_grille_d01",
+  "group": "automotive",
+  "sourceTriangles": 507504,
+  "triangles": 7935,
+  "sourceBytes": 4289484,
+  "bytes": 78300,
+  "depthMatch": 0.883
+ },
+ {
+  "name": "bodyPart_grille_e01",
+  "group": "automotive",
+  "sourceTriangles": 198578,
+  "triangles": 7488,
+  "sourceBytes": 1353248,
+  "bytes": 90872,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "bodyPart_headLight_left_a01",
+  "group": "automotive",
+  "sourceTriangles": 549366,
+  "triangles": 4335,
+  "sourceBytes": 3786628,
+  "bytes": 63524,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "bodyPart_headlight_c01",
+  "group": "automotive",
+  "sourceTriangles": 400596,
+  "triangles": 4998,
+  "sourceBytes": 3193100,
+  "bytes": 67988,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "bodyPart_headlight_right_a01",
+  "group": "automotive",
+  "sourceTriangles": 549364,
+  "triangles": 4302,
+  "sourceBytes": 3817620,
+  "bytes": 62860,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "bodyPart_hood_a01",
+  "group": "automotive",
+  "sourceTriangles": 412954,
+  "triangles": 874,
+  "sourceBytes": 2834316,
+  "bytes": 11584,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "bodyPart_hood_c01",
+  "group": "automotive",
+  "sourceTriangles": 304640,
+  "triangles": 994,
+  "sourceBytes": 2393004,
+  "bytes": 13088,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "bodyPart_hood_d01",
+  "group": "automotive",
+  "sourceTriangles": 258430,
+  "triangles": 5585,
+  "sourceBytes": 2640956,
+  "bytes": 72724,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "bodyPart_interior_roof_panel_a01",
+  "group": "automotive",
+  "sourceTriangles": 254792,
+  "triangles": 1903,
+  "sourceBytes": 2232344,
+  "bytes": 20980,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "bodyPart_interior_roof_panel_b01",
+  "group": "automotive",
+  "sourceTriangles": 308954,
+  "triangles": 1000,
+  "sourceBytes": 2461544,
+  "bytes": 12748,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "bodyPart_interior_roof_panel_c01",
+  "group": "automotive",
+  "sourceTriangles": 254118,
+  "triangles": 1848,
+  "sourceBytes": 2390092,
+  "bytes": 25328,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "bodyPart_interior_roof_panel_d01",
+  "group": "automotive",
+  "sourceTriangles": 166212,
+  "triangles": 945,
+  "sourceBytes": 2082496,
+  "bytes": 15752,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "bodyPart_side_skirt_left_a01",
+  "group": "automotive",
+  "sourceTriangles": 1662,
+  "triangles": 300,
+  "sourceBytes": 52404,
+  "bytes": 4696,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "bodyPart_side_skirt_left_b01",
+  "group": "automotive",
+  "sourceTriangles": 9906,
+  "triangles": 281,
+  "sourceBytes": 105204,
+  "bytes": 4480,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "bodyPart_side_skirt_left_c01",
+  "group": "automotive",
+  "sourceTriangles": 1872,
+  "triangles": 300,
+  "sourceBytes": 28328,
+  "bytes": 4692,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "bodyPart_side_skirt_right_a01",
+  "group": "automotive",
+  "sourceTriangles": 1662,
+  "triangles": 300,
+  "sourceBytes": 52532,
+  "bytes": 4736,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "bodyPart_side_skirt_right_b01",
+  "group": "automotive",
+  "sourceTriangles": 9906,
+  "triangles": 287,
+  "sourceBytes": 100472,
+  "bytes": 4532,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "bodyPart_side_skirt_right_c01",
+  "group": "automotive",
+  "sourceTriangles": 1872,
+  "triangles": 300,
+  "sourceBytes": 31508,
+  "bytes": 4712,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "bodyPart_spoiler_a01",
+  "group": "automotive",
+  "sourceTriangles": 174294,
+  "triangles": 1098,
+  "sourceBytes": 1861200,
+  "bytes": 16400,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "bodyPart_spoiler_b01",
+  "group": "automotive",
+  "sourceTriangles": 70880,
+  "triangles": 462,
+  "sourceBytes": 460008,
+  "bytes": 6664,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "bodyPart_spoiler_c01",
+  "group": "automotive",
+  "sourceTriangles": 22448,
+  "triangles": 894,
+  "sourceBytes": 876056,
+  "bytes": 12880,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "bodyPart_tailLight_a01",
+  "group": "automotive",
+  "sourceTriangles": 642276,
+  "triangles": 7615,
+  "sourceBytes": 3864120,
+  "bytes": 104760,
+  "depthMatch": 0.944
+ },
+ {
+  "name": "bodyPart_tailLight_b01",
+  "group": "automotive",
+  "sourceTriangles": 151504,
+  "triangles": 5740,
+  "sourceBytes": 1593584,
+  "bytes": 79284,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "bodyPart_tailLight_c01",
+  "group": "automotive",
+  "sourceTriangles": 294268,
+  "triangles": 5661,
+  "sourceBytes": 2806468,
+  "bytes": 76876,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "bodyPart_trunk_lid_a01",
+  "group": "automotive",
+  "sourceTriangles": 317060,
+  "triangles": 1911,
+  "sourceBytes": 2100308,
+  "bytes": 23268,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "bodyPart_trunk_lid_b01",
+  "group": "automotive",
+  "sourceTriangles": 501534,
+  "triangles": 3433,
+  "sourceBytes": 3416652,
+  "bytes": 50196,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "bodyPart_trunk_lid_c01",
+  "group": "automotive",
+  "sourceTriangles": 115192,
+  "triangles": 1898,
+  "sourceBytes": 951196,
+  "bytes": 24172,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "bodyPart_windscreen_a01",
+  "group": "automotive",
+  "sourceTriangles": 43714,
+  "triangles": 489,
+  "sourceBytes": 458928,
+  "bytes": 9764,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "bodyPart_windscreen_b01",
+  "group": "automotive",
+  "sourceTriangles": 49848,
+  "triangles": 968,
+  "sourceBytes": 425612,
+  "bytes": 14952,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "bodyPart_wiper_blades_a01",
+  "group": "automotive",
+  "sourceTriangles": 61068,
+  "triangles": 2622,
+  "sourceBytes": 462668,
+  "bytes": 35792,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "bodyPart_wiper_blades_a02",
+  "group": "automotive",
+  "sourceTriangles": 59498,
+  "triangles": 2657,
+  "sourceBytes": 454744,
+  "bytes": 36104,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "bodyPart_wiper_blades_b01",
+  "group": "automotive",
+  "sourceTriangles": 11904,
+  "triangles": 905,
+  "sourceBytes": 124792,
+  "bytes": 12580,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "bodyPart_wiper_blades_c01",
+  "group": "automotive",
+  "sourceTriangles": 153961,
+  "triangles": 1766,
+  "sourceBytes": 1252368,
+  "bytes": 24560,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "brakeSystem_brake_booster_a01",
+  "group": "automotive",
+  "sourceTriangles": 383178,
+  "triangles": 3616,
+  "sourceBytes": 1958780,
+  "bytes": 46580,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "brakeSystem_brake_booster_b01",
+  "group": "automotive",
+  "sourceTriangles": 65386,
+  "triangles": 983,
+  "sourceBytes": 547028,
+  "bytes": 14296,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "brakeSystem_brake_master_cylinder_a01",
+  "group": "automotive",
+  "sourceTriangles": 156182,
+  "triangles": 2305,
+  "sourceBytes": 1163912,
+  "bytes": 31780,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "brakeSystem_brake_master_cylinder_b01",
+  "group": "automotive",
+  "sourceTriangles": 41042,
+  "triangles": 1398,
+  "sourceBytes": 748160,
+  "bytes": 21432,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "brakeSystem_brake_pad_a01",
+  "group": "automotive",
+  "sourceTriangles": 17046,
+  "triangles": 694,
+  "sourceBytes": 360656,
+  "bytes": 11172,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "brakeSystem_brake_pad_b01",
+  "group": "automotive",
+  "sourceTriangles": 55892,
+  "triangles": 280,
+  "sourceBytes": 478192,
+  "bytes": 4880,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "brakeSystem_brakes_assembly_a01",
+  "group": "automotive",
+  "sourceTriangles": 445322,
+  "triangles": 7203,
+  "sourceBytes": 2774868,
+  "bytes": 87060,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "brakeSystem_brakes_assembly_b01",
+  "group": "automotive",
+  "sourceTriangles": 266792,
+  "triangles": 4979,
+  "sourceBytes": 1886188,
+  "bytes": 64804,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "brakeSystem_caliper_b01",
+  "group": "automotive",
+  "sourceTriangles": 121602,
+  "triangles": 2812,
+  "sourceBytes": 914524,
+  "bytes": 38488,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "brakeSystem_hose_braided_b01",
+  "group": "automotive",
+  "sourceTriangles": 18113,
+  "triangles": 1671,
+  "sourceBytes": 260028,
+  "bytes": 22556,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "brakeSystem_pad_b01",
+  "group": "automotive",
+  "sourceTriangles": 29652,
+  "triangles": 988,
+  "sourceBytes": 463284,
+  "bytes": 14648,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "brakeSystem_rotor_b01",
+  "group": "automotive",
+  "sourceTriangles": 107022,
+  "triangles": 3386,
+  "sourceBytes": 735972,
+  "bytes": 41748,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "carFrame_car_frame_assembled_a01",
+  "group": "automotive",
+  "sourceTriangles": 2749697,
+  "triangles": 33862,
+  "sourceBytes": 17576312,
+  "bytes": 400488,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "consumable_engine_oil_a01",
+  "group": "automotive",
+  "sourceTriangles": 31530,
+  "triangles": 489,
+  "sourceBytes": 704532,
+  "bytes": 7932,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "consumable_lightBulb_c5w_a01",
+  "group": "automotive",
+  "sourceTriangles": 15902,
+  "triangles": 915,
+  "sourceBytes": 183384,
+  "bytes": 12656,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "consumable_lightBulb_h11_a01",
+  "group": "automotive",
+  "sourceTriangles": 32461,
+  "triangles": 1810,
+  "sourceBytes": 291068,
+  "bytes": 25316,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "consumable_lightBulb_h1_a01",
+  "group": "automotive",
+  "sourceTriangles": 14602,
+  "triangles": 837,
+  "sourceBytes": 142992,
+  "bytes": 11684,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "consumable_lightBulb_h7_a01",
+  "group": "automotive",
+  "sourceTriangles": 28874,
+  "triangles": 1769,
+  "sourceBytes": 243228,
+  "bytes": 23124,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "consumable_lightBulb_p21w_clear_a01",
+  "group": "automotive",
+  "sourceTriangles": 25988,
+  "triangles": 919,
+  "sourceBytes": 168984,
+  "bytes": 12872,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "consumable_lightBulb_p21w_small_a01",
+  "group": "automotive",
+  "sourceTriangles": 7114,
+  "triangles": 819,
+  "sourceBytes": 59240,
+  "bytes": 11796,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "consumable_lightBulb_py21w_amber_a01",
+  "group": "automotive",
+  "sourceTriangles": 25946,
+  "triangles": 921,
+  "sourceBytes": 169084,
+  "bytes": 12888,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "consumable_lightBulb_w5w_a01",
+  "group": "automotive",
+  "sourceTriangles": 8450,
+  "triangles": 600,
+  "sourceBytes": 58460,
+  "bytes": 8780,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "consumable_oil_seal_large_b01",
+  "group": "automotive",
+  "sourceTriangles": 21904,
+  "triangles": 1911,
+  "sourceBytes": 251808,
+  "bytes": 26244,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "consumable_oil_seal_large_c01",
+  "group": "automotive",
+  "sourceTriangles": 8440,
+  "triangles": 1823,
+  "sourceBytes": 181348,
+  "bytes": 25268,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "consumable_oil_seal_large_d01",
+  "group": "automotive",
+  "sourceTriangles": 10660,
+  "triangles": 1846,
+  "sourceBytes": 199180,
+  "bytes": 25680,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "consumable_oil_seal_large_e01",
+  "group": "automotive",
+  "sourceTriangles": 9560,
+  "triangles": 1915,
+  "sourceBytes": 192548,
+  "bytes": 25784,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "consumable_oil_seal_large_f01",
+  "group": "automotive",
+  "sourceTriangles": 9000,
+  "triangles": 1797,
+  "sourceBytes": 189580,
+  "bytes": 25200,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "coolingSystem_coolant_reservoir_tank_a01",
+  "group": "automotive",
+  "sourceTriangles": 313380,
+  "triangles": 1817,
+  "sourceBytes": 2354676,
+  "bytes": 23564,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "coolingSystem_coolant_reservoir_tank_c01",
+  "group": "automotive",
+  "sourceTriangles": 94498,
+  "triangles": 3963,
+  "sourceBytes": 764880,
+  "bytes": 59768,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "coolingSystem_coolant_reservoir_tank_e01",
+  "group": "automotive",
+  "sourceTriangles": 44286,
+  "triangles": 1915,
+  "sourceBytes": 436224,
+  "bytes": 25412,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "coolingSystem_fan_shroud_a01",
+  "group": "automotive",
+  "sourceTriangles": 16116,
+  "triangles": 997,
+  "sourceBytes": 140324,
+  "bytes": 12980,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "coolingSystem_fan_shroud_b01",
+  "group": "automotive",
+  "sourceTriangles": 145690,
+  "triangles": 2953,
+  "sourceBytes": 1106124,
+  "bytes": 36956,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "coolingSystem_fan_shroud_c01",
+  "group": "automotive",
+  "sourceTriangles": 146345,
+  "triangles": 3941,
+  "sourceBytes": 1110284,
+  "bytes": 45952,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "coolingSystem_radiator_a01",
+  "group": "automotive",
+  "sourceTriangles": 476680,
+  "triangles": 34122,
+  "sourceBytes": 4238220,
+  "bytes": 414912,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "coolingSystem_radiator_b01",
+  "group": "automotive",
+  "sourceTriangles": 525020,
+  "triangles": 34367,
+  "sourceBytes": 4828084,
+  "bytes": 422956,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "coolingSystem_radiator_c01",
+  "group": "automotive",
+  "sourceTriangles": 2134208,
+  "triangles": 18736,
+  "sourceBytes": 13975836,
+  "bytes": 232316,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "coolingSystem_radiator_d01",
+  "group": "automotive",
+  "sourceTriangles": 954880,
+  "triangles": 22700,
+  "sourceBytes": 7645188,
+  "bytes": 326648,
+  "depthMatch": 0.855
+ },
+ {
+  "name": "coolingSystem_thermostat_a01",
+  "group": "automotive",
+  "sourceTriangles": 54376,
+  "triangles": 2603,
+  "sourceBytes": 647520,
+  "bytes": 35560,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "coolingSystem_thermostat_b01",
+  "group": "automotive",
+  "sourceTriangles": 31842,
+  "triangles": 2599,
+  "sourceBytes": 284956,
+  "bytes": 34800,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "coolingSystem_windshield_washer_reservoir_a01",
+  "group": "automotive",
+  "sourceTriangles": 58002,
+  "triangles": 1414,
+  "sourceBytes": 544156,
+  "bytes": 19716,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "coolingSystem_windshield_washer_reservoir_b01",
+  "group": "automotive",
+  "sourceTriangles": 138156,
+  "triangles": 5991,
+  "sourceBytes": 804336,
+  "bytes": 102668,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "drivetrain_axle_shaft_a01",
+  "group": "automotive",
+  "sourceTriangles": 221976,
+  "triangles": 3294,
+  "sourceBytes": 1338008,
+  "bytes": 41912,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "drivetrain_axle_shaft_b01",
+  "group": "automotive",
+  "sourceTriangles": 858968,
+  "triangles": 5343,
+  "sourceBytes": 4712560,
+  "bytes": 74304,
+  "depthMatch": 0.957
+ },
+ {
+  "name": "drivetrain_axle_shaft_d01",
+  "group": "automotive",
+  "sourceTriangles": 61390,
+  "triangles": 1708,
+  "sourceBytes": 621500,
+  "bytes": 24644,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "drivetrain_clutch_plate_a01",
+  "group": "automotive",
+  "sourceTriangles": 166276,
+  "triangles": 7715,
+  "sourceBytes": 1276956,
+  "bytes": 109740,
+  "depthMatch": 0.956
+ },
+ {
+  "name": "drivetrain_differential_a01",
+  "group": "automotive",
+  "sourceTriangles": 408156,
+  "triangles": 2867,
+  "sourceBytes": 2193108,
+  "bytes": 36348,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "drivetrain_differential_b01",
+  "group": "automotive",
+  "sourceTriangles": 492628,
+  "triangles": 7611,
+  "sourceBytes": 3713360,
+  "bytes": 93272,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "drivetrain_drive_shaft_b01",
+  "group": "automotive",
+  "sourceTriangles": 62966,
+  "triangles": 1966,
+  "sourceBytes": 423544,
+  "bytes": 25176,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "drivetrain_drive_shaft_c01",
+  "group": "automotive",
+  "sourceTriangles": 139048,
+  "triangles": 2753,
+  "sourceBytes": 915224,
+  "bytes": 35592,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "drivetrain_front_axle_differential_a01",
+  "group": "automotive",
+  "sourceTriangles": 259120,
+  "triangles": 4264,
+  "sourceBytes": 1753244,
+  "bytes": 57448,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "drivetrain_front_axle_differential_d01",
+  "group": "automotive",
+  "sourceTriangles": 1399409,
+  "triangles": 7355,
+  "sourceBytes": 8443476,
+  "bytes": 124896,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "drivetrain_transfer_case_a01",
+  "group": "automotive",
+  "sourceTriangles": 240878,
+  "triangles": 5683,
+  "sourceBytes": 1586580,
+  "bytes": 76068,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "drivetrain_transfer_case_b01",
+  "group": "automotive",
+  "sourceTriangles": 297409,
+  "triangles": 5069,
+  "sourceBytes": 2360480,
+  "bytes": 69612,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "drivetrain_transfer_case_c01",
+  "group": "automotive",
+  "sourceTriangles": 249258,
+  "triangles": 3484,
+  "sourceBytes": 2857308,
+  "bytes": 49476,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "drivetrain_transmission_auto_a01",
+  "group": "automotive",
+  "sourceTriangles": 362637,
+  "triangles": 5626,
+  "sourceBytes": 2758928,
+  "bytes": 77468,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "drivetrain_transmission_manual_a01",
+  "group": "automotive",
+  "sourceTriangles": 311320,
+  "triangles": 7602,
+  "sourceBytes": 2723404,
+  "bytes": 96352,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "electricalSystem_alternator_a01",
+  "group": "automotive",
+  "sourceTriangles": 673030,
+  "triangles": 5222,
+  "sourceBytes": 5510752,
+  "bytes": 78160,
+  "depthMatch": 0.85
+ },
+ {
+  "name": "electricalSystem_alternator_c01",
+  "group": "automotive",
+  "sourceTriangles": 1276072,
+  "triangles": 5136,
+  "sourceBytes": 7053680,
+  "bytes": 71180,
+  "depthMatch": 0.916
+ },
+ {
+  "name": "electricalSystem_alternator_d01",
+  "group": "automotive",
+  "sourceTriangles": 820420,
+  "triangles": 6015,
+  "sourceBytes": 4737696,
+  "bytes": 82968,
+  "depthMatch": 0.948
+ },
+ {
+  "name": "electricalSystem_battery_a01",
+  "group": "automotive",
+  "sourceTriangles": 84706,
+  "triangles": 1768,
+  "sourceBytes": 609196,
+  "bytes": 24168,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "electricalSystem_battery_c01",
+  "group": "automotive",
+  "sourceTriangles": 64800,
+  "triangles": 1875,
+  "sourceBytes": 629096,
+  "bytes": 24720,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "electricalSystem_battery_d01",
+  "group": "automotive",
+  "sourceTriangles": 423492,
+  "triangles": 3122,
+  "sourceBytes": 3548224,
+  "bytes": 44932,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "electricalSystem_engine_control_module_a01",
+  "group": "automotive",
+  "sourceTriangles": 102986,
+  "triangles": 2514,
+  "sourceBytes": 819744,
+  "bytes": 33108,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "electricalSystem_engine_control_module_b01",
+  "group": "automotive",
+  "sourceTriangles": 99102,
+  "triangles": 1969,
+  "sourceBytes": 823696,
+  "bytes": 25012,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "electricalSystem_starter_a01",
+  "group": "automotive",
+  "sourceTriangles": 103332,
+  "triangles": 2849,
+  "sourceBytes": 1100568,
+  "bytes": 40356,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "electricalSystem_starter_b01",
+  "group": "automotive",
+  "sourceTriangles": 265920,
+  "triangles": 2407,
+  "sourceBytes": 1926596,
+  "bytes": 33864,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "electricalSystem_starter_c01",
+  "group": "automotive",
+  "sourceTriangles": 288057,
+  "triangles": 2592,
+  "sourceBytes": 1991020,
+  "bytes": 41564,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "electricalSystem_starter_d01",
+  "group": "automotive",
+  "sourceTriangles": 120214,
+  "triangles": 2506,
+  "sourceBytes": 869180,
+  "bytes": 33712,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "engineAssembly_electric_engine_a01",
+  "group": "automotive",
+  "sourceTriangles": 544066,
+  "triangles": 7245,
+  "sourceBytes": 3699908,
+  "bytes": 92856,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "engineAssembly_v12_engine_a01",
+  "group": "automotive",
+  "sourceTriangles": 2528018,
+  "triangles": 6616,
+  "sourceBytes": 18554564,
+  "bytes": 86728,
+  "depthMatch": 0.905
+ },
+ {
+  "name": "engineAssembly_v6_engine_a01",
+  "group": "automotive",
+  "sourceTriangles": 2590435,
+  "triangles": 27340,
+  "sourceBytes": 19289044,
+  "bytes": 367688,
+  "depthMatch": 0.96
+ },
+ {
   "name": "engineAssembly_v8_engine_a01",
   "group": "automotive",
   "sourceTriangles": 958715,
-  "triangles": 7611,
+  "triangles": 7491,
   "sourceBytes": 7396128,
-  "bytes": 99088,
-  "depthMatch": 0.916
+  "bytes": 98212,
+  "depthMatch": 0.911
+ },
+ {
+  "name": "engineComponent_belt_serpentine_a01",
+  "group": "automotive",
+  "sourceTriangles": 96216,
+  "triangles": 3000,
+  "sourceBytes": 460132,
+  "bytes": 37116,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "engineComponent_belt_tensioner_a01",
+  "group": "automotive",
+  "sourceTriangles": 47966,
+  "triangles": 3312,
+  "sourceBytes": 389236,
+  "bytes": 43248,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "engineComponent_camshaft_a01",
+  "group": "automotive",
+  "sourceTriangles": 187390,
+  "triangles": 2919,
+  "sourceBytes": 1088816,
+  "bytes": 36528,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "engineComponent_camshaft_b01",
+  "group": "automotive",
+  "sourceTriangles": 359918,
+  "triangles": 2902,
+  "sourceBytes": 1925736,
+  "bytes": 37352,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "engineComponent_crankshaft_b01",
+  "group": "automotive",
+  "sourceTriangles": 164716,
+  "triangles": 2923,
+  "sourceBytes": 1144952,
+  "bytes": 37616,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "engineComponent_cylinder_head_a01",
+  "group": "automotive",
+  "sourceTriangles": 698787,
+  "triangles": 6341,
+  "sourceBytes": 4909036,
+  "bytes": 116440,
+  "depthMatch": 0.951
+ },
+ {
+  "name": "engineComponent_cylinder_head_b01",
+  "group": "automotive",
+  "sourceTriangles": 390822,
+  "triangles": 6378,
+  "sourceBytes": 2962740,
+  "bytes": 84544,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "engineComponent_cylinder_piston_a01",
+  "group": "automotive",
+  "sourceTriangles": 174530,
+  "triangles": 2639,
+  "sourceBytes": 1257152,
+  "bytes": 36840,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "engineComponent_cylinder_piston_b01",
+  "group": "automotive",
+  "sourceTriangles": 85054,
+  "triangles": 1929,
+  "sourceBytes": 728192,
+  "bytes": 26428,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "engineComponent_cylinder_piston_c01",
+  "group": "automotive",
+  "sourceTriangles": 95422,
+  "triangles": 2433,
+  "sourceBytes": 706444,
+  "bytes": 34840,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "engineComponent_engine_mount_a01",
+  "group": "automotive",
+  "sourceTriangles": 62418,
+  "triangles": 2944,
+  "sourceBytes": 702764,
+  "bytes": 37732,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "engineComponent_engine_mount_b01",
+  "group": "automotive",
+  "sourceTriangles": 45628,
+  "triangles": 1683,
+  "sourceBytes": 434668,
+  "bytes": 22452,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "engineComponent_engine_mount_c01",
+  "group": "automotive",
+  "sourceTriangles": 45890,
+  "triangles": 1901,
+  "sourceBytes": 410028,
+  "bytes": 24600,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "engineComponent_engine_mount_d01",
+  "group": "automotive",
+  "sourceTriangles": 63652,
+  "triangles": 1940,
+  "sourceBytes": 483408,
+  "bytes": 26212,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "engineComponent_engine_mount_e01",
+  "group": "automotive",
+  "sourceTriangles": 88824,
+  "triangles": 4227,
+  "sourceBytes": 809964,
+  "bytes": 61100,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "engineComponent_engine_oil_pan_a01",
+  "group": "automotive",
+  "sourceTriangles": 1481792,
+  "triangles": 1994,
+  "sourceBytes": 6327316,
+  "bytes": 24620,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "engineComponent_engine_oil_pan_b01",
+  "group": "automotive",
+  "sourceTriangles": 56250,
+  "triangles": 1984,
+  "sourceBytes": 444880,
+  "bytes": 24596,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "engineComponent_engine_oil_pan_c01",
+  "group": "automotive",
+  "sourceTriangles": 51614,
+  "triangles": 1987,
+  "sourceBytes": 334924,
+  "bytes": 24700,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "engineComponent_engine_oil_pan_d01",
+  "group": "automotive",
+  "sourceTriangles": 119596,
+  "triangles": 1955,
+  "sourceBytes": 875548,
+  "bytes": 34964,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "engineComponent_flywheel_a01",
+  "group": "automotive",
+  "sourceTriangles": 104004,
+  "triangles": 2960,
+  "sourceBytes": 736584,
+  "bytes": 40476,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "engineComponent_flywheel_c01",
+  "group": "automotive",
+  "sourceTriangles": 74212,
+  "triangles": 2995,
+  "sourceBytes": 476032,
+  "bytes": 36512,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "engineComponent_idler_pulley_a01",
+  "group": "automotive",
+  "sourceTriangles": 110422,
+  "triangles": 1871,
+  "sourceBytes": 617768,
+  "bytes": 24400,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "engineComponent_oil_filter_a01",
+  "group": "automotive",
+  "sourceTriangles": 57632,
+  "triangles": 2347,
+  "sourceBytes": 638900,
+  "bytes": 32280,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "engineComponent_oil_filter_c01",
+  "group": "automotive",
+  "sourceTriangles": 38224,
+  "triangles": 1429,
+  "sourceBytes": 417052,
+  "bytes": 24444,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "engineComponent_oil_filter_d01",
+  "group": "automotive",
+  "sourceTriangles": 30740,
+  "triangles": 1943,
+  "sourceBytes": 289744,
+  "bytes": 25052,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "engineComponent_oil_pump_a01",
+  "group": "automotive",
+  "sourceTriangles": 347018,
+  "triangles": 6451,
+  "sourceBytes": 2076120,
+  "bytes": 85872,
+  "depthMatch": 0.954
+ },
+ {
+  "name": "engineComponent_oil_pump_b01",
+  "group": "automotive",
+  "sourceTriangles": 140526,
+  "triangles": 4406,
+  "sourceBytes": 994392,
+  "bytes": 59032,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "engineComponent_oil_pump_c01",
+  "group": "automotive",
+  "sourceTriangles": 108758,
+  "triangles": 2810,
+  "sourceBytes": 841388,
+  "bytes": 36232,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "engineComponent_spark_plug_b01",
+  "group": "automotive",
+  "sourceTriangles": 19674,
+  "triangles": 2908,
+  "sourceBytes": 258876,
+  "bytes": 37108,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "engineComponent_supercharger_a01",
+  "group": "automotive",
+  "sourceTriangles": 502890,
+  "triangles": 5300,
+  "sourceBytes": 3623004,
+  "bytes": 69904,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "engineComponent_supercharger_b01",
+  "group": "automotive",
+  "sourceTriangles": 215148,
+  "triangles": 2447,
+  "sourceBytes": 1759580,
+  "bytes": 32820,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "engineComponent_supercharger_c01",
+  "group": "automotive",
+  "sourceTriangles": 233622,
+  "triangles": 5850,
+  "sourceBytes": 1549584,
+  "bytes": 84816,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "engineComponent_timing_chain_a01",
+  "group": "automotive",
+  "sourceTriangles": 400242,
+  "triangles": 20597,
+  "sourceBytes": 2372420,
+  "bytes": 280600,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "engineComponent_timing_chain_b01",
+  "group": "automotive",
+  "sourceTriangles": 545986,
+  "triangles": 21285,
+  "sourceBytes": 3252712,
+  "bytes": 288136,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "engineComponent_timing_chain_camSprocket_a01",
+  "group": "automotive",
+  "sourceTriangles": 108576,
+  "triangles": 1863,
+  "sourceBytes": 697396,
+  "bytes": 27024,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "engineComponent_timing_chain_clip_a01",
+  "group": "automotive",
+  "sourceTriangles": 1528,
+  "triangles": 300,
+  "sourceBytes": 65288,
+  "bytes": 4672,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "engineComponent_timing_chain_crankSprocket_a01",
+  "group": "automotive",
+  "sourceTriangles": 33720,
+  "triangles": 953,
+  "sourceBytes": 301512,
+  "bytes": 12932,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "engineComponent_timing_chain_guide_a01",
+  "group": "automotive",
+  "sourceTriangles": 18078,
+  "triangles": 986,
+  "sourceBytes": 216512,
+  "bytes": 13276,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "engineComponent_timing_chain_guide_b01",
+  "group": "automotive",
+  "sourceTriangles": 14462,
+  "triangles": 981,
+  "sourceBytes": 186380,
+  "bytes": 13220,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "engineComponent_timing_chain_guide_c01",
+  "group": "automotive",
+  "sourceTriangles": 18070,
+  "triangles": 971,
+  "sourceBytes": 208404,
+  "bytes": 13180,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "engineComponent_timing_chain_interSprocket_a01",
+  "group": "automotive",
+  "sourceTriangles": 27072,
+  "triangles": 1000,
+  "sourceBytes": 206780,
+  "bytes": 12828,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "engineComponent_timing_chain_tensioner_a01",
+  "group": "automotive",
+  "sourceTriangles": 49998,
+  "triangles": 2877,
+  "sourceBytes": 488388,
+  "bytes": 36300,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "engineComponent_timing_chain_tensioner_b01",
+  "group": "automotive",
+  "sourceTriangles": 29986,
+  "triangles": 1874,
+  "sourceBytes": 363892,
+  "bytes": 24180,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "engineComponent_turbocompressor_a01",
+  "group": "automotive",
+  "sourceTriangles": 361888,
+  "triangles": 4974,
+  "sourceBytes": 2162680,
+  "bytes": 68728,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "engineComponent_turbocompressor_b01",
+  "group": "automotive",
+  "sourceTriangles": 305902,
+  "triangles": 5212,
+  "sourceBytes": 2004612,
+  "bytes": 73868,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "engineComponent_valve_lifter_a01",
+  "group": "automotive",
+  "sourceTriangles": 4928,
+  "triangles": 966,
+  "sourceBytes": 41612,
+  "bytes": 13148,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "engineComponent_valve_rocker_arm_a01",
+  "group": "automotive",
+  "sourceTriangles": 11616,
+  "triangles": 958,
+  "sourceBytes": 93228,
+  "bytes": 12844,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "engineComponent_water_pump_a01",
+  "group": "automotive",
+  "sourceTriangles": 136216,
+  "triangles": 2612,
+  "sourceBytes": 940052,
+  "bytes": 34356,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "engineComponent_water_pump_b01",
+  "group": "automotive",
+  "sourceTriangles": 80942,
+  "triangles": 3473,
+  "sourceBytes": 792920,
+  "bytes": 46992,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "engineComponent_water_pump_c01",
+  "group": "automotive",
+  "sourceTriangles": 54618,
+  "triangles": 2684,
+  "sourceBytes": 460216,
+  "bytes": 34820,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "engineComponent_water_pump_d01",
+  "group": "automotive",
+  "sourceTriangles": 170455,
+  "triangles": 1619,
+  "sourceBytes": 1000592,
+  "bytes": 25740,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "engineComponent_water_pump_e01",
+  "group": "automotive",
+  "sourceTriangles": 66571,
+  "triangles": 2402,
+  "sourceBytes": 557988,
+  "bytes": 32656,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "engine_gasket_head_b01",
+  "group": "automotive",
+  "sourceTriangles": 34316,
+  "triangles": 2000,
+  "sourceBytes": 332580,
+  "bytes": 24420,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "engine_gasket_intakeManifold_a01",
+  "group": "automotive",
+  "sourceTriangles": 27184,
+  "triangles": 1815,
+  "sourceBytes": 547524,
+  "bytes": 25656,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "exhaustSystem_catalytic_converter_c01",
+  "group": "automotive",
+  "sourceTriangles": 261192,
+  "triangles": 4791,
+  "sourceBytes": 1739804,
+  "bytes": 74548,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "exhaustSystem_catalytic_converter_d01",
+  "group": "automotive",
+  "sourceTriangles": 131948,
+  "triangles": 889,
+  "sourceBytes": 785244,
+  "bytes": 13400,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "exhaustSystem_exhaust_assembly_a01",
+  "group": "automotive",
+  "sourceTriangles": 664405,
+  "triangles": 2670,
+  "sourceBytes": 3429048,
+  "bytes": 40696,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "exhaustSystem_exhaust_assembly_b01",
+  "group": "automotive",
+  "sourceTriangles": 587010,
+  "triangles": 3456,
+  "sourceBytes": 4143724,
+  "bytes": 44532,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "exhaustSystem_exhaust_manifold_c01",
+  "group": "automotive",
+  "sourceTriangles": 207968,
+  "triangles": 1866,
+  "sourceBytes": 1170436,
+  "bytes": 23608,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "exhaustSystem_exhaust_manifold_e01",
+  "group": "automotive",
+  "sourceTriangles": 209352,
+  "triangles": 3578,
+  "sourceBytes": 1277504,
+  "bytes": 47464,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "exhaustSystem_exhaust_manifold_f01",
+  "group": "automotive",
+  "sourceTriangles": 273960,
+  "triangles": 2886,
+  "sourceBytes": 1532972,
+  "bytes": 37968,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "exhaustSystem_muffler_c01",
+  "group": "automotive",
+  "sourceTriangles": 18848,
+  "triangles": 770,
+  "sourceBytes": 170988,
+  "bytes": 11788,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "exhaustSystem_muffler_d01",
+  "group": "automotive",
+  "sourceTriangles": 80908,
+  "triangles": 1785,
+  "sourceBytes": 683540,
+  "bytes": 28480,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "exhaustSystem_resonator_b01",
+  "group": "automotive",
+  "sourceTriangles": 48458,
+  "triangles": 476,
+  "sourceBytes": 645252,
+  "bytes": 8064,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "fuelSystem_carburetor_a01",
+  "group": "automotive",
+  "sourceTriangles": 341568,
+  "triangles": 7169,
+  "sourceBytes": 2838748,
+  "bytes": 119004,
+  "depthMatch": 0.953
+ },
+ {
+  "name": "fuelSystem_fuel_injector_a01",
+  "group": "automotive",
+  "sourceTriangles": 101694,
+  "triangles": 2525,
+  "sourceBytes": 793032,
+  "bytes": 33492,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "fuelSystem_fuel_injector_b01",
+  "group": "automotive",
+  "sourceTriangles": 20954,
+  "triangles": 983,
+  "sourceBytes": 243224,
+  "bytes": 13892,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "fuelSystem_fuel_injector_c01",
+  "group": "automotive",
+  "sourceTriangles": 43182,
+  "triangles": 2834,
+  "sourceBytes": 378620,
+  "bytes": 37036,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "fuelSystem_fuel_pump_assembly_b01",
+  "group": "automotive",
+  "sourceTriangles": 136459,
+  "triangles": 2637,
+  "sourceBytes": 1003776,
+  "bytes": 34980,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "fuelSystem_fuel_pump_assembly_c01",
+  "group": "automotive",
+  "sourceTriangles": 70244,
+  "triangles": 2847,
+  "sourceBytes": 541060,
+  "bytes": 37952,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "fuelSystem_fuel_pump_assembly_d01",
+  "group": "automotive",
+  "sourceTriangles": 117248,
+  "triangles": 2856,
+  "sourceBytes": 829024,
+  "bytes": 36644,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "fuelSystem_fuel_tank_c01",
+  "group": "automotive",
+  "sourceTriangles": 477444,
+  "triangles": 762,
+  "sourceBytes": 3063776,
+  "bytes": 10520,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "fuelSystem_fuel_tank_d01",
+  "group": "automotive",
+  "sourceTriangles": 188772,
+  "triangles": 1642,
+  "sourceBytes": 1282312,
+  "bytes": 22120,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "fuelSystem_intake_manifold_a01",
+  "group": "automotive",
+  "sourceTriangles": 143159,
+  "triangles": 2794,
+  "sourceBytes": 914232,
+  "bytes": 38808,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "fuelSystem_intake_manifold_c01",
+  "group": "automotive",
+  "sourceTriangles": 153176,
+  "triangles": 5729,
+  "sourceBytes": 1194408,
+  "bytes": 77064,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "fuelSystem_intake_manifold_d01",
+  "group": "automotive",
+  "sourceTriangles": 404126,
+  "triangles": 5011,
+  "sourceBytes": 2672300,
+  "bytes": 65760,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "fuelSystem_intake_manifold_e01",
+  "group": "automotive",
+  "sourceTriangles": 350842,
+  "triangles": 5345,
+  "sourceBytes": 2424884,
+  "bytes": 66344,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "interiorPart_armrest_assembly_a01",
+  "group": "automotive",
+  "sourceTriangles": 279234,
+  "triangles": 879,
+  "sourceBytes": 1400208,
+  "bytes": 13268,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "interiorPart_armrest_assembly_b01",
+  "group": "automotive",
+  "sourceTriangles": 88382,
+  "triangles": 727,
+  "sourceBytes": 699928,
+  "bytes": 10460,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "interiorPart_armrest_assembly_c01",
+  "group": "automotive",
+  "sourceTriangles": 47097,
+  "triangles": 2275,
+  "sourceBytes": 452424,
+  "bytes": 31504,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "interiorPart_armrest_assembly_d01",
+  "group": "automotive",
+  "sourceTriangles": 53740,
+  "triangles": 802,
+  "sourceBytes": 398868,
+  "bytes": 14124,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "interiorPart_bucket_seat_c01",
+  "group": "automotive",
+  "sourceTriangles": 1469020,
+  "triangles": 3252,
+  "sourceBytes": 11711888,
+  "bytes": 42984,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "interiorPart_dashboard_a01",
+  "group": "automotive",
+  "sourceTriangles": 87677,
+  "triangles": 5360,
+  "sourceBytes": 909824,
+  "bytes": 79876,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "interiorPart_dashboard_b01",
+  "group": "automotive",
+  "sourceTriangles": 116611,
+  "triangles": 2765,
+  "sourceBytes": 800912,
+  "bytes": 36808,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "interiorPart_dashboard_c01",
+  "group": "automotive",
+  "sourceTriangles": 94904,
+  "triangles": 3372,
+  "sourceBytes": 805216,
+  "bytes": 45984,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "interiorPart_dashboard_panel_assembly_a01",
+  "group": "automotive",
+  "sourceTriangles": 117862,
+  "triangles": 2000,
+  "sourceBytes": 1291236,
+  "bytes": 24936,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "interiorPart_dashboard_panel_assembly_b01",
+  "group": "automotive",
+  "sourceTriangles": 1351119,
+  "triangles": 7191,
+  "sourceBytes": 11237900,
+  "bytes": 92252,
+  "depthMatch": 0.943
+ },
+ {
+  "name": "interiorPart_dashboard_panel_assembly_c01",
+  "group": "automotive",
+  "sourceTriangles": 232050,
+  "triangles": 2909,
+  "sourceBytes": 1454512,
+  "bytes": 41076,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "interiorPart_dashboard_panel_assembly_d01",
+  "group": "automotive",
+  "sourceTriangles": 40362,
+  "triangles": 996,
+  "sourceBytes": 349196,
+  "bytes": 13224,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "interiorPart_rear_seat_b01",
+  "group": "automotive",
+  "sourceTriangles": 552684,
+  "triangles": 860,
+  "sourceBytes": 2785008,
+  "bytes": 13372,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "interiorPart_sun_visor_a01",
+  "group": "automotive",
+  "sourceTriangles": 43284,
+  "triangles": 845,
+  "sourceBytes": 467844,
+  "bytes": 12072,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "interiorPart_sun_visor_b01",
+  "group": "automotive",
+  "sourceTriangles": 17316,
+  "triangles": 960,
+  "sourceBytes": 323100,
+  "bytes": 13756,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "interiorPart_sun_visor_c01",
+  "group": "automotive",
+  "sourceTriangles": 63800,
+  "triangles": 805,
+  "sourceBytes": 846700,
+  "bytes": 12692,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "steeringSystem_power_steering_pump_a01",
+  "group": "automotive",
+  "sourceTriangles": 284969,
+  "triangles": 6800,
+  "sourceBytes": 1950016,
+  "bytes": 87248,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "steeringSystem_power_steering_pump_b01",
+  "group": "automotive",
+  "sourceTriangles": 494628,
+  "triangles": 3696,
+  "sourceBytes": 2577212,
+  "bytes": 48880,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "steeringSystem_power_steering_pump_c01",
+  "group": "automotive",
+  "sourceTriangles": 154060,
+  "triangles": 5432,
+  "sourceBytes": 1036340,
+  "bytes": 68488,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "steeringSystem_power_steering_pump_d01",
+  "group": "automotive",
+  "sourceTriangles": 91834,
+  "triangles": 2832,
+  "sourceBytes": 688860,
+  "bytes": 37820,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "steeringSystem_steering_gearbox_a01",
+  "group": "automotive",
+  "sourceTriangles": 305362,
+  "triangles": 3376,
+  "sourceBytes": 1866384,
+  "bytes": 44596,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "steeringSystem_steering_gearbox_b01",
+  "group": "automotive",
+  "sourceTriangles": 314976,
+  "triangles": 1961,
+  "sourceBytes": 1776244,
+  "bytes": 25516,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "steeringSystem_steering_gearbox_c01",
+  "group": "automotive",
+  "sourceTriangles": 221278,
+  "triangles": 2818,
+  "sourceBytes": 1531868,
+  "bytes": 40572,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "steeringSystem_steering_gearbox_d01",
+  "group": "automotive",
+  "sourceTriangles": 206394,
+  "triangles": 5848,
+  "sourceBytes": 1488984,
+  "bytes": 80604,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "steeringSystem_steering_wheel_b01",
+  "group": "automotive",
+  "sourceTriangles": 285666,
+  "triangles": 2575,
+  "sourceBytes": 2511144,
+  "bytes": 34696,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "steeringSystem_steering_wheel_d01",
+  "group": "automotive",
+  "sourceTriangles": 788426,
+  "triangles": 3226,
+  "sourceBytes": 4581616,
+  "bytes": 52104,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "steeringSystem_steering_wheel_e01",
+  "group": "automotive",
+  "sourceTriangles": 275488,
+  "triangles": 1917,
+  "sourceBytes": 1568928,
+  "bytes": 27140,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "steeringSystem_steering_wheel_f01",
+  "group": "automotive",
+  "sourceTriangles": 72483,
+  "triangles": 1952,
+  "sourceBytes": 686508,
+  "bytes": 28384,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "steering_rack_boot_a01",
+  "group": "automotive",
+  "sourceTriangles": 57364,
+  "triangles": 4573,
+  "sourceBytes": 459940,
+  "bytes": 60092,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "steering_tieRod_inner_a01",
+  "group": "automotive",
+  "sourceTriangles": 39720,
+  "triangles": 1941,
+  "sourceBytes": 581296,
+  "bytes": 25288,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "steering_tieRod_outer_a01",
+  "group": "automotive",
+  "sourceTriangles": 79120,
+  "triangles": 2879,
+  "sourceBytes": 1188420,
+  "bytes": 37312,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "suspension_coilover_front_remoteReservoir_b01",
+  "group": "automotive",
+  "sourceTriangles": 1584736,
+  "triangles": 6926,
+  "sourceBytes": 8247040,
+  "bytes": 101176,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "suspension_coilover_rear_b01",
+  "group": "automotive",
+  "sourceTriangles": 1584934,
+  "triangles": 6854,
+  "sourceBytes": 8245716,
+  "bytes": 101220,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "suspension_controlArm_upper_a01",
+  "group": "automotive",
+  "sourceTriangles": 99112,
+  "triangles": 3462,
+  "sourceBytes": 727164,
+  "bytes": 46240,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "suspension_control_arm_link_left_a01",
+  "group": "automotive",
+  "sourceTriangles": 49778,
+  "triangles": 1822,
+  "sourceBytes": 413844,
+  "bytes": 24016,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "suspension_control_arm_link_right_a01",
+  "group": "automotive",
+  "sourceTriangles": 49842,
+  "triangles": 1818,
+  "sourceBytes": 414508,
+  "bytes": 24088,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "suspension_control_arm_lower_left_a01",
+  "group": "automotive",
+  "sourceTriangles": 42036,
+  "triangles": 1937,
+  "sourceBytes": 326664,
+  "bytes": 24932,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "suspension_control_arm_lower_right_a01",
+  "group": "automotive",
+  "sourceTriangles": 42120,
+  "triangles": 1922,
+  "sourceBytes": 327420,
+  "bytes": 24828,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "suspension_control_arm_rearward_left_a01",
+  "group": "automotive",
+  "sourceTriangles": 21060,
+  "triangles": 953,
+  "sourceBytes": 210924,
+  "bytes": 13036,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "suspension_control_arm_rearward_right_a01",
+  "group": "automotive",
+  "sourceTriangles": 21060,
+  "triangles": 956,
+  "sourceBytes": 211100,
+  "bytes": 13052,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "suspension_control_arm_upper_left_a01",
+  "group": "automotive",
+  "sourceTriangles": 22680,
+  "triangles": 954,
+  "sourceBytes": 219452,
+  "bytes": 13076,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "suspension_control_arm_upper_right_a01",
+  "group": "automotive",
+  "sourceTriangles": 22680,
+  "triangles": 940,
+  "sourceBytes": 218696,
+  "bytes": 12984,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "suspension_endLink_adjustable_a01",
+  "group": "automotive",
+  "sourceTriangles": 181022,
+  "triangles": 1946,
+  "sourceBytes": 1066780,
+  "bytes": 30416,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "suspension_shock_absorber_a01",
+  "group": "automotive",
+  "sourceTriangles": 154186,
+  "triangles": 6802,
+  "sourceBytes": 920856,
+  "bytes": 86976,
+  "depthMatch": 0.952
+ },
+ {
+  "name": "suspension_shock_absorber_b01",
+  "group": "automotive",
+  "sourceTriangles": 172276,
+  "triangles": 7250,
+  "sourceBytes": 1249672,
+  "bytes": 90196,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "suspension_shock_absorber_c01",
+  "group": "automotive",
+  "sourceTriangles": 111147,
+  "triangles": 7509,
+  "sourceBytes": 780588,
+  "bytes": 98848,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "suspension_shock_absorber_d01",
+  "group": "automotive",
+  "sourceTriangles": 131142,
+  "triangles": 5464,
+  "sourceBytes": 906296,
+  "bytes": 69372,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "suspension_stabilizerLink_front_a01",
+  "group": "automotive",
+  "sourceTriangles": 37300,
+  "triangles": 1708,
+  "sourceBytes": 478360,
+  "bytes": 23352,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "suspension_strut_assembly_a01",
+  "group": "automotive",
+  "sourceTriangles": 289388,
+  "triangles": 5738,
+  "sourceBytes": 1794672,
+  "bytes": 71888,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "suspension_strut_assembly_b01",
+  "group": "automotive",
+  "sourceTriangles": 58388,
+  "triangles": 5622,
+  "sourceBytes": 400432,
+  "bytes": 71108,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "suspension_strut_assembly_b02",
+  "group": "automotive",
+  "sourceTriangles": 67316,
+  "triangles": 5626,
+  "sourceBytes": 459288,
+  "bytes": 71032,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "suspension_topMount_camperPlate_a01",
+  "group": "automotive",
+  "sourceTriangles": 417030,
+  "triangles": 1655,
+  "sourceBytes": 2832988,
+  "bytes": 26520,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "suspension_wheelHubABS_assembly_a01",
+  "group": "automotive",
+  "sourceTriangles": 549729,
+  "triangles": 6644,
+  "sourceBytes": 3332228,
+  "bytes": 92636,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "wheelAssembly_tire_a01",
+  "group": "automotive",
+  "sourceTriangles": 499844,
+  "triangles": 2993,
+  "sourceBytes": 2845348,
+  "bytes": 38196,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "wheelAssembly_tire_b01",
+  "group": "automotive",
+  "sourceTriangles": 1374754,
+  "triangles": 3942,
+  "sourceBytes": 8626100,
+  "bytes": 48456,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "wheelAssembly_tire_c01",
+  "group": "automotive",
+  "sourceTriangles": 227136,
+  "triangles": 1990,
+  "sourceBytes": 1337316,
+  "bytes": 25060,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "wheelAssembly_tire_d01",
+  "group": "automotive",
+  "sourceTriangles": 262608,
+  "triangles": 996,
+  "sourceBytes": 1805672,
+  "bytes": 13048,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "wheelAssembly_wheel_rim_a01",
+  "group": "automotive",
+  "sourceTriangles": 128916,
+  "triangles": 1996,
+  "sourceBytes": 889372,
+  "bytes": 24840,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "wheelAssembly_wheel_rim_c01",
+  "group": "automotive",
+  "sourceTriangles": 162622,
+  "triangles": 1972,
+  "sourceBytes": 1092864,
+  "bytes": 26040,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "wheelAssembly_wheel_rim_d01",
+  "group": "automotive",
+  "sourceTriangles": 205606,
+  "triangles": 1923,
+  "sourceBytes": 1382048,
+  "bytes": 24412,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "wheelAssembly_wheel_rim_e01",
+  "group": "automotive",
+  "sourceTriangles": 220974,
+  "triangles": 1960,
+  "sourceBytes": 1421992,
+  "bytes": 25988,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "wheelAssembly_wheel_rim_f01",
+  "group": "automotive",
+  "sourceTriangles": 897118,
+  "triangles": 2444,
+  "sourceBytes": 4935784,
+  "bytes": 31364,
+  "depthMatch": 0.966
  },
  {
   "name": "CT_injection_system_a01",
