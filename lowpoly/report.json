@@ -81,6 +81,1941 @@
   "depthMatch": 0.916
  },
  {
+  "name": "CT_injection_system_a01",
+  "group": "medical",
+  "sourceTriangles": 295594,
+  "triangles": 2794,
+  "sourceBytes": 1835076,
+  "bytes": 40740,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "IV_pole_a01",
+  "group": "medical",
+  "sourceTriangles": 456114,
+  "triangles": 5117,
+  "sourceBytes": 2497000,
+  "bytes": 68628,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "IV_pole_a02",
+  "group": "medical",
+  "sourceTriangles": 449742,
+  "triangles": 5037,
+  "sourceBytes": 2474328,
+  "bytes": 66764,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "IV_pole_a03",
+  "group": "medical",
+  "sourceTriangles": 414848,
+  "triangles": 3604,
+  "sourceBytes": 2287876,
+  "bytes": 47652,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "IV_pole_a04",
+  "group": "medical",
+  "sourceTriangles": 419730,
+  "triangles": 5163,
+  "sourceBytes": 2318852,
+  "bytes": 68840,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "IV_pole_b01",
+  "group": "medical",
+  "sourceTriangles": 711064,
+  "triangles": 6487,
+  "sourceBytes": 3927660,
+  "bytes": 86604,
+  "depthMatch": 0.955
+ },
+ {
+  "name": "IV_pole_b02",
+  "group": "medical",
+  "sourceTriangles": 546734,
+  "triangles": 6648,
+  "sourceBytes": 3028500,
+  "bytes": 87564,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "IV_pole_b03",
+  "group": "medical",
+  "sourceTriangles": 488986,
+  "triangles": 6637,
+  "sourceBytes": 2696576,
+  "bytes": 88392,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "Xray_machine_HVgenerator_a01",
+  "group": "medical",
+  "sourceTriangles": 578938,
+  "triangles": 1967,
+  "sourceBytes": 3730864,
+  "bytes": 23908,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "Xray_machine_XrayArmRack_a01",
+  "group": "medical",
+  "sourceTriangles": 642827,
+  "triangles": 5564,
+  "sourceBytes": 4634956,
+  "bytes": 72340,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "Xray_machine_buckyStand_a01",
+  "group": "medical",
+  "sourceTriangles": 142736,
+  "triangles": 882,
+  "sourceBytes": 1250040,
+  "bytes": 12744,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "Xray_machine_buckyTable_a01",
+  "group": "medical",
+  "sourceTriangles": 85672,
+  "triangles": 1263,
+  "sourceBytes": 871788,
+  "bytes": 18896,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "anesthesia_machine_a01",
+  "group": "medical",
+  "sourceTriangles": 639439,
+  "triangles": 6793,
+  "sourceBytes": 5224368,
+  "bytes": 98520,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "anesthesia_mask_a01",
+  "group": "medical",
+  "sourceTriangles": 92954,
+  "triangles": 1857,
+  "sourceBytes": 833496,
+  "bytes": 24212,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "arm_articulated_support_a01",
+  "group": "medical",
+  "sourceTriangles": 423926,
+  "triangles": 2937,
+  "sourceBytes": 2681032,
+  "bytes": 48392,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "bandage_medical_a01",
+  "group": "medical",
+  "sourceTriangles": 14348,
+  "triangles": 1621,
+  "sourceBytes": 262060,
+  "bytes": 26464,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "bandage_medical_a03",
+  "group": "medical",
+  "sourceTriangles": 5696,
+  "triangles": 689,
+  "sourceBytes": 213708,
+  "bytes": 10516,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "bandage_medical_a04",
+  "group": "medical",
+  "sourceTriangles": 8008,
+  "triangles": 901,
+  "sourceBytes": 223696,
+  "bytes": 13936,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "bed_hospital_standard_a01",
+  "group": "medical",
+  "sourceTriangles": 850436,
+  "triangles": 7332,
+  "sourceBytes": 5209944,
+  "bytes": 110680,
+  "depthMatch": 0.947
+ },
+ {
+  "name": "bed_hospital_standard_a02",
+  "group": "medical",
+  "sourceTriangles": 1084836,
+  "triangles": 7195,
+  "sourceBytes": 6758296,
+  "bytes": 108540,
+  "depthMatch": 0.946
+ },
+ {
+  "name": "bedding_a01",
+  "group": "medical",
+  "sourceTriangles": 290628,
+  "triangles": 499,
+  "sourceBytes": 2613876,
+  "bytes": 7860,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "blood_bag_a01",
+  "group": "medical",
+  "sourceTriangles": 42774,
+  "triangles": 696,
+  "sourceBytes": 376276,
+  "bytes": 9944,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "blood_glucosemeter_a01",
+  "group": "medical",
+  "sourceTriangles": 79654,
+  "triangles": 1222,
+  "sourceBytes": 642824,
+  "bytes": 19036,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "blood_line_a01",
+  "group": "medical",
+  "sourceTriangles": 715385,
+  "triangles": 7104,
+  "sourceBytes": 3795460,
+  "bytes": 92436,
+  "depthMatch": 0.955
+ },
+ {
+  "name": "blood_line_a02",
+  "group": "medical",
+  "sourceTriangles": 633886,
+  "triangles": 7009,
+  "sourceBytes": 3101520,
+  "bytes": 92516,
+  "depthMatch": 0.959
+ },
+ {
+  "name": "bottle_laboratory_a01",
+  "group": "medical",
+  "sourceTriangles": 98294,
+  "triangles": 1155,
+  "sourceBytes": 510320,
+  "bytes": 16016,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "bottle_laboratory_a02",
+  "group": "medical",
+  "sourceTriangles": 106086,
+  "triangles": 1169,
+  "sourceBytes": 532656,
+  "bytes": 15864,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "bottle_laboratory_a03",
+  "group": "medical",
+  "sourceTriangles": 107206,
+  "triangles": 1168,
+  "sourceBytes": 593920,
+  "bytes": 15788,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "bottle_laboratory_a04",
+  "group": "medical",
+  "sourceTriangles": 115182,
+  "triangles": 637,
+  "sourceBytes": 640828,
+  "bytes": 9060,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "bottle_laboratory_b01",
+  "group": "medical",
+  "sourceTriangles": 16694,
+  "triangles": 498,
+  "sourceBytes": 105152,
+  "bytes": 8892,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "bottle_laboratory_c01",
+  "group": "medical",
+  "sourceTriangles": 18816,
+  "triangles": 1333,
+  "sourceBytes": 150804,
+  "bytes": 18556,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "cabinet_for_drugs_a01",
+  "group": "medical",
+  "sourceTriangles": 447838,
+  "triangles": 704,
+  "sourceBytes": 2835684,
+  "bytes": 11472,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "cabinet_for_drugs_a02",
+  "group": "medical",
+  "sourceTriangles": 680480,
+  "triangles": 1147,
+  "sourceBytes": 4464796,
+  "bytes": 18232,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "cabinet_for_drugs_a03",
+  "group": "medical",
+  "sourceTriangles": 618289,
+  "triangles": 375,
+  "sourceBytes": 5010900,
+  "bytes": 7248,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "cabinet_for_drugs_a04",
+  "group": "medical",
+  "sourceTriangles": 1082405,
+  "triangles": 678,
+  "sourceBytes": 8508500,
+  "bytes": 12092,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "cabinet_for_drugs_a05",
+  "group": "medical",
+  "sourceTriangles": 680688,
+  "triangles": 688,
+  "sourceBytes": 5060232,
+  "bytes": 11732,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "cabinet_for_drugs_a06",
+  "group": "medical",
+  "sourceTriangles": 1211076,
+  "triangles": 691,
+  "sourceBytes": 8760924,
+  "bytes": 12316,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "cannulae_nasal_a01",
+  "group": "medical",
+  "sourceTriangles": 131926,
+  "triangles": 3854,
+  "sourceBytes": 706676,
+  "bytes": 54064,
+  "depthMatch": 0.936
+ },
+ {
+  "name": "cart_medical_utility_a01",
+  "group": "medical",
+  "sourceTriangles": 743747,
+  "triangles": 3358,
+  "sourceBytes": 4275164,
+  "bytes": 49036,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "cart_medical_utility_a02",
+  "group": "medical",
+  "sourceTriangles": 788045,
+  "triangles": 3296,
+  "sourceBytes": 5005652,
+  "bytes": 47064,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "cart_medical_utility_a03",
+  "group": "medical",
+  "sourceTriangles": 908727,
+  "triangles": 3347,
+  "sourceBytes": 6232548,
+  "bytes": 47852,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "catheter_system_a01",
+  "group": "medical",
+  "sourceTriangles": 103210,
+  "triangles": 1968,
+  "sourceBytes": 729784,
+  "bytes": 26700,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "chair_hospital_a01",
+  "group": "medical",
+  "sourceTriangles": 1102032,
+  "triangles": 3556,
+  "sourceBytes": 7540440,
+  "bytes": 50812,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "chair_hospital_b01",
+  "group": "medical",
+  "sourceTriangles": 1174737,
+  "triangles": 4199,
+  "sourceBytes": 8188408,
+  "bytes": 57732,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "chair_hospital_b02",
+  "group": "medical",
+  "sourceTriangles": 1202837,
+  "triangles": 4184,
+  "sourceBytes": 8106868,
+  "bytes": 57636,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "chair_hospital_b03",
+  "group": "medical",
+  "sourceTriangles": 1205435,
+  "triangles": 4237,
+  "sourceBytes": 8311736,
+  "bytes": 58572,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "chair_patient_mobile_a01",
+  "group": "medical",
+  "sourceTriangles": 1867301,
+  "triangles": 3523,
+  "sourceBytes": 12761488,
+  "bytes": 49544,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "chair_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 874994,
+  "triangles": 4969,
+  "sourceBytes": 5523884,
+  "bytes": 71208,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "chair_surgical_b01",
+  "group": "medical",
+  "sourceTriangles": 147140,
+  "triangles": 5396,
+  "sourceBytes": 1601652,
+  "bytes": 71608,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "clogs_hospital_a01",
+  "group": "medical",
+  "sourceTriangles": 462190,
+  "triangles": 7860,
+  "sourceBytes": 3125988,
+  "bytes": 97360,
+  "depthMatch": 0.93
+ },
+ {
+  "name": "container_system_sterilising_a02",
+  "group": "medical",
+  "sourceTriangles": 76246,
+  "triangles": 828,
+  "sourceBytes": 624568,
+  "bytes": 12380,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "container_system_sterilising_a03",
+  "group": "medical",
+  "sourceTriangles": 76440,
+  "triangles": 799,
+  "sourceBytes": 621944,
+  "bytes": 11964,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "container_system_sterilising_b01",
+  "group": "medical",
+  "sourceTriangles": 6448,
+  "triangles": 300,
+  "sourceBytes": 72640,
+  "bytes": 4740,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "container_system_sterilising_b02",
+  "group": "medical",
+  "sourceTriangles": 6448,
+  "triangles": 300,
+  "sourceBytes": 72272,
+  "bytes": 4740,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "container_system_sterilising_b03",
+  "group": "medical",
+  "sourceTriangles": 6448,
+  "triangles": 300,
+  "sourceBytes": 72660,
+  "bytes": 4740,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "container_system_sterilising_b04",
+  "group": "medical",
+  "sourceTriangles": 6448,
+  "triangles": 300,
+  "sourceBytes": 72460,
+  "bytes": 4744,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "container_system_sterilising_b05",
+  "group": "medical",
+  "sourceTriangles": 6448,
+  "triangles": 300,
+  "sourceBytes": 71996,
+  "bytes": 4744,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "container_system_sterilising_b06",
+  "group": "medical",
+  "sourceTriangles": 6448,
+  "triangles": 300,
+  "sourceBytes": 39904,
+  "bytes": 4696,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "container_system_sterilising_c01",
+  "group": "medical",
+  "sourceTriangles": 12524,
+  "triangles": 1000,
+  "sourceBytes": 97688,
+  "bytes": 13140,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "container_system_sterilising_d01",
+  "group": "medical",
+  "sourceTriangles": 12288,
+  "triangles": 1000,
+  "sourceBytes": 83996,
+  "bytes": 13120,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "container_system_sterilising_d02",
+  "group": "medical",
+  "sourceTriangles": 12288,
+  "triangles": 1000,
+  "sourceBytes": 84044,
+  "bytes": 13100,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "container_system_sterilising_d03",
+  "group": "medical",
+  "sourceTriangles": 12288,
+  "triangles": 1000,
+  "sourceBytes": 84444,
+  "bytes": 13120,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "container_system_sterilising_e01",
+  "group": "medical",
+  "sourceTriangles": 85800,
+  "triangles": 382,
+  "sourceBytes": 545256,
+  "bytes": 6136,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "defibrillator_a01",
+  "group": "medical",
+  "sourceTriangles": 114453,
+  "triangles": 7785,
+  "sourceBytes": 1066948,
+  "bytes": 99420,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "device_blood_pressure_monitor_a01",
+  "group": "medical",
+  "sourceTriangles": 332768,
+  "triangles": 1806,
+  "sourceBytes": 2650408,
+  "bytes": 24132,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "device_catheter_positioning_system_a01",
+  "group": "medical",
+  "sourceTriangles": 147619,
+  "triangles": 6961,
+  "sourceBytes": 914396,
+  "bytes": 93820,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "device_endoscope_a01",
+  "group": "medical",
+  "sourceTriangles": 545712,
+  "triangles": 3511,
+  "sourceBytes": 4075420,
+  "bytes": 48440,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "device_endoscopy_system_b01",
+  "group": "medical",
+  "sourceTriangles": 126820,
+  "triangles": 5141,
+  "sourceBytes": 986692,
+  "bytes": 71572,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "device_inhaler_a01",
+  "group": "medical",
+  "sourceTriangles": 68011,
+  "triangles": 3428,
+  "sourceBytes": 513824,
+  "bytes": 45028,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "device_insulin_lancing_a01",
+  "group": "medical",
+  "sourceTriangles": 30606,
+  "triangles": 583,
+  "sourceBytes": 216932,
+  "bytes": 8876,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "device_insulin_lancing_b01",
+  "group": "medical",
+  "sourceTriangles": 119700,
+  "triangles": 489,
+  "sourceBytes": 555392,
+  "bytes": 7408,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "device_insulin_lancing_c01",
+  "group": "medical",
+  "sourceTriangles": 41872,
+  "triangles": 655,
+  "sourceBytes": 307004,
+  "bytes": 9856,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "device_lancing_a01",
+  "group": "medical",
+  "sourceTriangles": 65614,
+  "triangles": 660,
+  "sourceBytes": 416212,
+  "bytes": 11172,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "device_otoscope_a01",
+  "group": "medical",
+  "sourceTriangles": 48064,
+  "triangles": 1568,
+  "sourceBytes": 555268,
+  "bytes": 23860,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "device_vein_finder_a01",
+  "group": "medical",
+  "sourceTriangles": 59528,
+  "triangles": 1793,
+  "sourceBytes": 549532,
+  "bytes": 26988,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "disinfectant_a01",
+  "group": "medical",
+  "sourceTriangles": 50850,
+  "triangles": 900,
+  "sourceBytes": 477640,
+  "bytes": 13176,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "disinfectant_b01",
+  "group": "medical",
+  "sourceTriangles": 22738,
+  "triangles": 816,
+  "sourceBytes": 336540,
+  "bytes": 12160,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "disinfectant_c01",
+  "group": "medical",
+  "sourceTriangles": 68840,
+  "triangles": 854,
+  "sourceBytes": 536296,
+  "bytes": 18456,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "disinfectant_d01",
+  "group": "medical",
+  "sourceTriangles": 188516,
+  "triangles": 740,
+  "sourceBytes": 808364,
+  "bytes": 11148,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "drainage_a01",
+  "group": "medical",
+  "sourceTriangles": 81030,
+  "triangles": 815,
+  "sourceBytes": 472584,
+  "bytes": 11464,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "drainage_pumpSystem_a01",
+  "group": "medical",
+  "sourceTriangles": 33556,
+  "triangles": 1430,
+  "sourceBytes": 236024,
+  "bytes": 19584,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "drape_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 73340,
+  "triangles": 1280,
+  "sourceBytes": 481936,
+  "bytes": 18960,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "drape_surgical_a02",
+  "group": "medical",
+  "sourceTriangles": 73724,
+  "triangles": 1118,
+  "sourceBytes": 482920,
+  "bytes": 17572,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "facemask_medical_a01",
+  "group": "medical",
+  "sourceTriangles": 2542,
+  "triangles": 1132,
+  "sourceBytes": 310856,
+  "bytes": 20148,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "headlight_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 356026,
+  "triangles": 5283,
+  "sourceBytes": 3639464,
+  "bytes": 72840,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "hemodialysis_machine_a01",
+  "group": "medical",
+  "sourceTriangles": 2071147,
+  "triangles": 6074,
+  "sourceBytes": 11000428,
+  "bytes": 88332,
+  "depthMatch": 0.952
+ },
+ {
+  "name": "humidifier_a01",
+  "group": "medical",
+  "sourceTriangles": 142963,
+  "triangles": 1718,
+  "sourceBytes": 831136,
+  "bytes": 27360,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "instrument_adams_pliers_b01",
+  "group": "medical",
+  "sourceTriangles": 10388,
+  "triangles": 986,
+  "sourceBytes": 90868,
+  "bytes": 13224,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "instrument_artery_forceps_b01",
+  "group": "medical",
+  "sourceTriangles": 15328,
+  "triangles": 2000,
+  "sourceBytes": 108884,
+  "bytes": 25096,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "instrument_artery_forceps_curved_b01",
+  "group": "medical",
+  "sourceTriangles": 17392,
+  "triangles": 2000,
+  "sourceBytes": 122832,
+  "bytes": 25092,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "instrument_bipolar_dissecting_scissors_a01",
+  "group": "medical",
+  "sourceTriangles": 16686,
+  "triangles": 963,
+  "sourceBytes": 113264,
+  "bytes": 12784,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "instrument_bone_clamp_b01",
+  "group": "medical",
+  "sourceTriangles": 56209,
+  "triangles": 1863,
+  "sourceBytes": 315132,
+  "bytes": 24312,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "instrument_bone_forceps_b01",
+  "group": "medical",
+  "sourceTriangles": 13246,
+  "triangles": 1949,
+  "sourceBytes": 102296,
+  "bytes": 24728,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "instrument_bone_hook_b01",
+  "group": "medical",
+  "sourceTriangles": 6464,
+  "triangles": 300,
+  "sourceBytes": 54592,
+  "bytes": 4736,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "instrument_bone_lever_a01",
+  "group": "medical",
+  "sourceTriangles": 3624,
+  "triangles": 300,
+  "sourceBytes": 43416,
+  "bytes": 4716,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "instrument_bone_mallet_b01",
+  "group": "medical",
+  "sourceTriangles": 9962,
+  "triangles": 500,
+  "sourceBytes": 72828,
+  "bytes": 7228,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "instrument_bone_rongeurs_angled_b01",
+  "group": "medical",
+  "sourceTriangles": 26467,
+  "triangles": 1487,
+  "sourceBytes": 190608,
+  "bytes": 20428,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "instrument_bone_rongeurs_b01",
+  "group": "medical",
+  "sourceTriangles": 27558,
+  "triangles": 1497,
+  "sourceBytes": 196064,
+  "bytes": 20348,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "instrument_bone_rongeurs_curved_b01",
+  "group": "medical",
+  "sourceTriangles": 27610,
+  "triangles": 1514,
+  "sourceBytes": 197500,
+  "bytes": 20640,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "instrument_caliper_a01",
+  "group": "medical",
+  "sourceTriangles": 28309,
+  "triangles": 249,
+  "sourceBytes": 192620,
+  "bytes": 4632,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "instrument_clamp_a01",
+  "group": "medical",
+  "sourceTriangles": 47434,
+  "triangles": 1821,
+  "sourceBytes": 274884,
+  "bytes": 22480,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "instrument_dilator_a01",
+  "group": "medical",
+  "sourceTriangles": 2002,
+  "triangles": 261,
+  "sourceBytes": 30716,
+  "bytes": 4584,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "instrument_forceps_a01",
+  "group": "medical",
+  "sourceTriangles": 41198,
+  "triangles": 500,
+  "sourceBytes": 225436,
+  "bytes": 7112,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "instrument_hand_drill_b01",
+  "group": "medical",
+  "sourceTriangles": 111325,
+  "triangles": 1933,
+  "sourceBytes": 599988,
+  "bytes": 25316,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "instrument_handsaw_a01",
+  "group": "medical",
+  "sourceTriangles": 22174,
+  "triangles": 992,
+  "sourceBytes": 149868,
+  "bytes": 13392,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "instrument_knife_a01",
+  "group": "medical",
+  "sourceTriangles": 13718,
+  "triangles": 300,
+  "sourceBytes": 89584,
+  "bytes": 4732,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "instrument_ligature_needle_a01",
+  "group": "medical",
+  "sourceTriangles": 6694,
+  "triangles": 300,
+  "sourceBytes": 54876,
+  "bytes": 4736,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "instrument_mallet_a01",
+  "group": "medical",
+  "sourceTriangles": 39660,
+  "triangles": 992,
+  "sourceBytes": 222364,
+  "bytes": 13168,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "instrument_mirror_a01",
+  "group": "medical",
+  "sourceTriangles": 6078,
+  "triangles": 268,
+  "sourceBytes": 51448,
+  "bytes": 4688,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "instrument_nasal_forceps_b01",
+  "group": "medical",
+  "sourceTriangles": 12962,
+  "triangles": 873,
+  "sourceBytes": 103496,
+  "bytes": 11956,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "instrument_punche_a01",
+  "group": "medical",
+  "sourceTriangles": 15326,
+  "triangles": 940,
+  "sourceBytes": 106816,
+  "bytes": 12980,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "instrument_raspatory_a01",
+  "group": "medical",
+  "sourceTriangles": 17954,
+  "triangles": 500,
+  "sourceBytes": 113316,
+  "bytes": 7112,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "instrument_redonspike_a01",
+  "group": "medical",
+  "sourceTriangles": 4068,
+  "triangles": 300,
+  "sourceBytes": 40364,
+  "bytes": 4736,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "instrument_retractor_a01",
+  "group": "medical",
+  "sourceTriangles": 17064,
+  "triangles": 1000,
+  "sourceBytes": 110992,
+  "bytes": 13068,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "instrument_scalpel_handle_a01",
+  "group": "medical",
+  "sourceTriangles": 19242,
+  "triangles": 300,
+  "sourceBytes": 121860,
+  "bytes": 4716,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "instrument_scissors_a01",
+  "group": "medical",
+  "sourceTriangles": 11286,
+  "triangles": 976,
+  "sourceBytes": 84832,
+  "bytes": 12948,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "instrument_selfretaining_retractor_a01",
+  "group": "medical",
+  "sourceTriangles": 36552,
+  "triangles": 1903,
+  "sourceBytes": 229624,
+  "bytes": 24496,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "instrument_skingrafting_knife_a01",
+  "group": "medical",
+  "sourceTriangles": 58440,
+  "triangles": 935,
+  "sourceBytes": 306716,
+  "bytes": 13132,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "instrument_spatula_a01",
+  "group": "medical",
+  "sourceTriangles": 9480,
+  "triangles": 300,
+  "sourceBytes": 73900,
+  "bytes": 4736,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "instrument_spoon_a01",
+  "group": "medical",
+  "sourceTriangles": 18624,
+  "triangles": 500,
+  "sourceBytes": 117840,
+  "bytes": 7136,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "instrument_storage_a01",
+  "group": "medical",
+  "sourceTriangles": 13952,
+  "triangles": 982,
+  "sourceBytes": 116324,
+  "bytes": 11672,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "instrument_stripper_a01",
+  "group": "medical",
+  "sourceTriangles": 1988,
+  "triangles": 500,
+  "sourceBytes": 30616,
+  "bytes": 7088,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "instrument_suction_a01",
+  "group": "medical",
+  "sourceTriangles": 15800,
+  "triangles": 480,
+  "sourceBytes": 106132,
+  "bytes": 7208,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "instrument_tamper_a01",
+  "group": "medical",
+  "sourceTriangles": 17650,
+  "triangles": 500,
+  "sourceBytes": 113528,
+  "bytes": 7132,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "instrument_wire_cutters_b01",
+  "group": "medical",
+  "sourceTriangles": 20120,
+  "triangles": 1451,
+  "sourceBytes": 157040,
+  "bytes": 19532,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "lamp_table_bedside_a01",
+  "group": "medical",
+  "sourceTriangles": 48926,
+  "triangles": 686,
+  "sourceBytes": 361076,
+  "bytes": 11208,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "lamp_uvc_a01",
+  "group": "medical",
+  "sourceTriangles": 47199,
+  "triangles": 1804,
+  "sourceBytes": 417984,
+  "bytes": 26236,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "lamp_uvc_b01",
+  "group": "medical",
+  "sourceTriangles": 58428,
+  "triangles": 1422,
+  "sourceBytes": 447776,
+  "bytes": 21632,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "lamp_uvc_robot_a01",
+  "group": "medical",
+  "sourceTriangles": 271294,
+  "triangles": 5236,
+  "sourceBytes": 1682196,
+  "bytes": 75764,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "laser_system_a01",
+  "group": "medical",
+  "sourceTriangles": 339610,
+  "triangles": 4379,
+  "sourceBytes": 3245304,
+  "bytes": 57832,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "light_head_bed_a01",
+  "group": "medical",
+  "sourceTriangles": 19046,
+  "triangles": 244,
+  "sourceBytes": 197284,
+  "bytes": 5132,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "light_surgical_ceiling_arm_a01",
+  "group": "medical",
+  "sourceTriangles": 869424,
+  "triangles": 5215,
+  "sourceBytes": 6739040,
+  "bytes": 71572,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "light_surgical_ceiling_arm_b01",
+  "group": "medical",
+  "sourceTriangles": 450880,
+  "triangles": 1857,
+  "sourceBytes": 2947188,
+  "bytes": 26000,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "light_surgical_ceiling_frame_a01",
+  "group": "medical",
+  "sourceTriangles": 888838,
+  "triangles": 2671,
+  "sourceBytes": 6948348,
+  "bytes": 48752,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "light_surgical_ceiling_mobile_a01",
+  "group": "medical",
+  "sourceTriangles": 342196,
+  "triangles": 2860,
+  "sourceBytes": 2123136,
+  "bytes": 40608,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "lung_ventilation_artificial_a01",
+  "group": "medical",
+  "sourceTriangles": 314565,
+  "triangles": 6277,
+  "sourceBytes": 2617776,
+  "bytes": 80544,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "mask_nebulization_a01",
+  "group": "medical",
+  "sourceTriangles": 77400,
+  "triangles": 2666,
+  "sourceBytes": 1391840,
+  "bytes": 38992,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "medical_sample_bag_a01",
+  "group": "medical",
+  "sourceTriangles": 17692,
+  "triangles": 296,
+  "sourceBytes": 813316,
+  "bytes": 5424,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "medicine_a03",
+  "group": "medical",
+  "sourceTriangles": 2068,
+  "triangles": 275,
+  "sourceBytes": 161800,
+  "bytes": 5236,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "medicine_b01",
+  "group": "medical",
+  "sourceTriangles": 10365,
+  "triangles": 991,
+  "sourceBytes": 138288,
+  "bytes": 14084,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "medicine_b02",
+  "group": "medical",
+  "sourceTriangles": 10365,
+  "triangles": 999,
+  "sourceBytes": 138072,
+  "bytes": 14300,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "medicine_b03",
+  "group": "medical",
+  "sourceTriangles": 10365,
+  "triangles": 999,
+  "sourceBytes": 138300,
+  "bytes": 14496,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "medicine_b04",
+  "group": "medical",
+  "sourceTriangles": 10365,
+  "triangles": 996,
+  "sourceBytes": 138316,
+  "bytes": 14188,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "medicine_c01",
+  "group": "medical",
+  "sourceTriangles": 10119,
+  "triangles": 643,
+  "sourceBytes": 230060,
+  "bytes": 11044,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "medicine_c02",
+  "group": "medical",
+  "sourceTriangles": 10123,
+  "triangles": 641,
+  "sourceBytes": 230024,
+  "bytes": 10924,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "medicine_c03",
+  "group": "medical",
+  "sourceTriangles": 10123,
+  "triangles": 438,
+  "sourceBytes": 229928,
+  "bytes": 7976,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "medicine_c04",
+  "group": "medical",
+  "sourceTriangles": 10121,
+  "triangles": 431,
+  "sourceBytes": 228924,
+  "bytes": 7352,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "medicine_c05",
+  "group": "medical",
+  "sourceTriangles": 10123,
+  "triangles": 631,
+  "sourceBytes": 228700,
+  "bytes": 10252,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "medicine_c06",
+  "group": "medical",
+  "sourceTriangles": 10123,
+  "triangles": 639,
+  "sourceBytes": 228736,
+  "bytes": 10444,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "monitor_patient_a01",
+  "group": "medical",
+  "sourceTriangles": 369204,
+  "triangles": 3386,
+  "sourceBytes": 2901360,
+  "bytes": 47772,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "needle_48mm_a01",
+  "group": "medical",
+  "sourceTriangles": 2684,
+  "triangles": 500,
+  "sourceBytes": 35396,
+  "bytes": 7120,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "needle_58mm_a01",
+  "group": "medical",
+  "sourceTriangles": 2766,
+  "triangles": 500,
+  "sourceBytes": 35412,
+  "bytes": 7092,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "needle_68mm_a01",
+  "group": "medical",
+  "sourceTriangles": 2836,
+  "triangles": 500,
+  "sourceBytes": 35568,
+  "bytes": 7112,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "needle_78mm_a01",
+  "group": "medical",
+  "sourceTriangles": 2840,
+  "triangles": 500,
+  "sourceBytes": 35692,
+  "bytes": 7116,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "needle_88mm_a01",
+  "group": "medical",
+  "sourceTriangles": 2870,
+  "triangles": 500,
+  "sourceBytes": 35560,
+  "bytes": 7072,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "needle_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 23064,
+  "triangles": 151,
+  "sourceBytes": 276872,
+  "bytes": 3512,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "oximeter_pulse_a01",
+  "group": "medical",
+  "sourceTriangles": 104726,
+  "triangles": 2797,
+  "sourceBytes": 728372,
+  "bytes": 37172,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "pad_vital_a01",
+  "group": "medical",
+  "sourceTriangles": 81523,
+  "triangles": 895,
+  "sourceBytes": 1105788,
+  "bytes": 13532,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "panel_control_surgery_room_a01",
+  "group": "medical",
+  "sourceTriangles": 150477,
+  "triangles": 856,
+  "sourceBytes": 1939936,
+  "bytes": 14340,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "panel_control_surgery_room_b01",
+  "group": "medical",
+  "sourceTriangles": 237023,
+  "triangles": 902,
+  "sourceBytes": 2441828,
+  "bytes": 14180,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pendant_medical_a01",
+  "group": "medical",
+  "sourceTriangles": 449156,
+  "triangles": 2574,
+  "sourceBytes": 3450244,
+  "bytes": 40216,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "pump_infusion_a01",
+  "group": "medical",
+  "sourceTriangles": 425964,
+  "triangles": 1760,
+  "sourceBytes": 2751820,
+  "bytes": 25184,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "pump_suction_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 796454,
+  "triangles": 5097,
+  "sourceBytes": 5102896,
+  "bytes": 72440,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "pump_system_infusion_a01",
+  "group": "medical",
+  "sourceTriangles": 444316,
+  "triangles": 5795,
+  "sourceBytes": 3376108,
+  "bytes": 82504,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "robot_surgical_c01",
+  "group": "medical",
+  "sourceTriangles": 951116,
+  "triangles": 6040,
+  "sourceBytes": 6927936,
+  "bytes": 83528,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "robotic_system_a01",
+  "group": "medical",
+  "sourceTriangles": 592282,
+  "triangles": 7367,
+  "sourceBytes": 3792916,
+  "bytes": 107712,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "robotic_system_arm_b01",
+  "group": "medical",
+  "sourceTriangles": 762045,
+  "triangles": 2486,
+  "sourceBytes": 5140584,
+  "bytes": 37052,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "robotic_system_console_b01",
+  "group": "medical",
+  "sourceTriangles": 1294818,
+  "triangles": 7131,
+  "sourceBytes": 9478160,
+  "bytes": 102000,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "screen_hospital_a01",
+  "group": "medical",
+  "sourceTriangles": 930252,
+  "triangles": 991,
+  "sourceBytes": 4362476,
+  "bytes": 17208,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "screen_hospital_b01",
+  "group": "medical",
+  "sourceTriangles": 565153,
+  "triangles": 496,
+  "sourceBytes": 3947612,
+  "bytes": 7140,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "screen_hospital_b02",
+  "group": "medical",
+  "sourceTriangles": 490354,
+  "triangles": 990,
+  "sourceBytes": 3552932,
+  "bytes": 13104,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "screen_hospital_b03",
+  "group": "medical",
+  "sourceTriangles": 520970,
+  "triangles": 970,
+  "sourceBytes": 3741548,
+  "bytes": 12820,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "screen_hospital_b04",
+  "group": "medical",
+  "sourceTriangles": 457934,
+  "triangles": 966,
+  "sourceBytes": 3362220,
+  "bytes": 12748,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "screen_hospital_b05",
+  "group": "medical",
+  "sourceTriangles": 549253,
+  "triangles": 976,
+  "sourceBytes": 3898292,
+  "bytes": 13024,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "screen_hospital_b06",
+  "group": "medical",
+  "sourceTriangles": 383794,
+  "triangles": 1901,
+  "sourceBytes": 2963120,
+  "bytes": 24532,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "screen_hospital_b07",
+  "group": "medical",
+  "sourceTriangles": 474593,
+  "triangles": 1883,
+  "sourceBytes": 3557752,
+  "bytes": 24540,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "screen_hospital_b08",
+  "group": "medical",
+  "sourceTriangles": 474593,
+  "triangles": 1869,
+  "sourceBytes": 3499044,
+  "bytes": 24432,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "screen_hospital_b09",
+  "group": "medical",
+  "sourceTriangles": 413972,
+  "triangles": 1921,
+  "sourceBytes": 3155300,
+  "bytes": 24856,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "sign_hospital_board_a01",
+  "group": "medical",
+  "sourceTriangles": 9444,
+  "triangles": 497,
+  "sourceBytes": 695584,
+  "bytes": 11280,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "sign_hospital_board_b01",
+  "group": "medical",
+  "sourceTriangles": 3282,
+  "triangles": 292,
+  "sourceBytes": 65648,
+  "bytes": 6700,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "sign_hospital_board_b02",
+  "group": "medical",
+  "sourceTriangles": 3920,
+  "triangles": 482,
+  "sourceBytes": 77356,
+  "bytes": 10176,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "sink_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 25707,
+  "triangles": 465,
+  "sourceBytes": 264156,
+  "bytes": 7880,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "stapler_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 92605,
+  "triangles": 1575,
+  "sourceBytes": 655952,
+  "bytes": 22048,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "stethoscope_electronic_a01",
+  "group": "medical",
+  "sourceTriangles": 104563,
+  "triangles": 2719,
+  "sourceBytes": 636312,
+  "bytes": 38804,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "supply_beam_system_a01",
+  "group": "medical",
+  "sourceTriangles": 203289,
+  "triangles": 2738,
+  "sourceBytes": 1909128,
+  "bytes": 41936,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "syringe_a01",
+  "group": "medical",
+  "sourceTriangles": 22876,
+  "triangles": 642,
+  "sourceBytes": 220120,
+  "bytes": 9296,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "syringe_a02",
+  "group": "medical",
+  "sourceTriangles": 25346,
+  "triangles": 645,
+  "sourceBytes": 257476,
+  "bytes": 9400,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "syringe_a03",
+  "group": "medical",
+  "sourceTriangles": 22758,
+  "triangles": 638,
+  "sourceBytes": 223116,
+  "bytes": 9284,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "syringe_a04",
+  "group": "medical",
+  "sourceTriangles": 22908,
+  "triangles": 619,
+  "sourceBytes": 228940,
+  "bytes": 9080,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "syringe_a05",
+  "group": "medical",
+  "sourceTriangles": 21442,
+  "triangles": 343,
+  "sourceBytes": 274568,
+  "bytes": 5476,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "syringe_insulin_a01",
+  "group": "medical",
+  "sourceTriangles": 23088,
+  "triangles": 273,
+  "sourceBytes": 331764,
+  "bytes": 4660,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "syringe_insulin_a02",
+  "group": "medical",
+  "sourceTriangles": 17480,
+  "triangles": 724,
+  "sourceBytes": 239364,
+  "bytes": 14328,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "syringe_insulin_b01",
+  "group": "medical",
+  "sourceTriangles": 38090,
+  "triangles": 930,
+  "sourceBytes": 393748,
+  "bytes": 14520,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "table_bedside_b01",
+  "group": "medical",
+  "sourceTriangles": 339216,
+  "triangles": 1786,
+  "sourceBytes": 1681692,
+  "bytes": 25316,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "table_surgical_a01",
+  "group": "medical",
+  "sourceTriangles": 526566,
+  "triangles": 3567,
+  "sourceBytes": 3541548,
+  "bytes": 51352,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "thermometer_fever_a01",
+  "group": "medical",
+  "sourceTriangles": 56079,
+  "triangles": 846,
+  "sourceBytes": 429540,
+  "bytes": 12276,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "tray_sterilization_instrument_c02",
+  "group": "medical",
+  "sourceTriangles": 135488,
+  "triangles": 1244,
+  "sourceBytes": 883644,
+  "bytes": 16996,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "tray_sterilization_instrument_c03",
+  "group": "medical",
+  "sourceTriangles": 135460,
+  "triangles": 1238,
+  "sourceBytes": 883556,
+  "bytes": 16828,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "trolley_emergency_a01",
+  "group": "medical",
+  "sourceTriangles": 445168,
+  "triangles": 2734,
+  "sourceBytes": 3132448,
+  "bytes": 39972,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "trolley_instrument_b01",
+  "group": "medical",
+  "sourceTriangles": 114904,
+  "triangles": 973,
+  "sourceBytes": 782668,
+  "bytes": 13744,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "trolley_instrument_b02",
+  "group": "medical",
+  "sourceTriangles": 251618,
+  "triangles": 1837,
+  "sourceBytes": 1664900,
+  "bytes": 24384,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "trolley_instrument_b03",
+  "group": "medical",
+  "sourceTriangles": 154910,
+  "triangles": 1934,
+  "sourceBytes": 1067280,
+  "bytes": 25308,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "trolley_instrument_b04",
+  "group": "medical",
+  "sourceTriangles": 165268,
+  "triangles": 1890,
+  "sourceBytes": 1213620,
+  "bytes": 25464,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "trolley_instrument_b05",
+  "group": "medical",
+  "sourceTriangles": 147266,
+  "triangles": 1787,
+  "sourceBytes": 691344,
+  "bytes": 25872,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "trolley_instrument_b07",
+  "group": "medical",
+  "sourceTriangles": 200860,
+  "triangles": 2629,
+  "sourceBytes": 770060,
+  "bytes": 37848,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "trolley_instrument_b08",
+  "group": "medical",
+  "sourceTriangles": 561146,
+  "triangles": 765,
+  "sourceBytes": 3581676,
+  "bytes": 12372,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "tube_a02",
+  "group": "medical",
+  "sourceTriangles": 17492,
+  "triangles": 729,
+  "sourceBytes": 228400,
+  "bytes": 10660,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "ultrasound_a01",
+  "group": "medical",
+  "sourceTriangles": 674563,
+  "triangles": 7177,
+  "sourceBytes": 6015592,
+  "bytes": 104384,
+  "depthMatch": 0.944
+ },
+ {
+  "name": "ultrasound_b01",
+  "group": "medical",
+  "sourceTriangles": 211531,
+  "triangles": 3721,
+  "sourceBytes": 2079684,
+  "bytes": 56100,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "unit_electrosurgical_a01",
+  "group": "medical",
+  "sourceTriangles": 161807,
+  "triangles": 5507,
+  "sourceBytes": 1237556,
+  "bytes": 78832,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "unit_head_bed_a01",
+  "group": "medical",
+  "sourceTriangles": 191701,
+  "triangles": 3087,
+  "sourceBytes": 1638988,
+  "bytes": 43508,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "unit_head_bed_b01",
+  "group": "medical",
+  "sourceTriangles": 60239,
+  "triangles": 390,
+  "sourceBytes": 710100,
+  "bytes": 7044,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "video_system_a01",
+  "group": "medical",
+  "sourceTriangles": 1139924,
+  "triangles": 4196,
+  "sourceBytes": 6754148,
+  "bytes": 61340,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "warmer_infusion_a01",
+  "group": "medical",
+  "sourceTriangles": 49907,
+  "triangles": 2883,
+  "sourceBytes": 355488,
+  "bytes": 37956,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "wheelChair_c01",
+  "group": "medical",
+  "sourceTriangles": 1026922,
+  "triangles": 7239,
+  "sourceBytes": 7063392,
+  "bytes": 102328,
+  "depthMatch": 0.937
+ },
+ {
   "name": "TV_a01",
   "group": "furniture",
   "sourceTriangles": 133891,

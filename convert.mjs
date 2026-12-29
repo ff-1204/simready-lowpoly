@@ -97,10 +97,13 @@ function surface(g,lo,hi){ // 원본의 보이는 표면에서 색과 방향을 
     for(let k=0;k<3;k++){const V=g.idx[t*3+k]*3;for(let j=0;j<3;j++)P[i*3+j]+=p[V+j]*w[k];u+=g.uv[t*6+k*2]*w[k];v+=g.uv[t*6+k*2+1]*w[k]}
     const m=g.mat[g.idx[t*3]],c=sample(g.mats[m],u,v);C.set(c,i*3);T[i]=t;MT[i]=g.mats[m].mr?texel(g.mats[m].mr,u,v,2):+(g.mats[m].metal>.5);const k=key(m,cl(P[i*3],0),cl(P[i*3+1],1),cl(P[i*3+2],2));let q=grid.get(k);q?q.push(i):grid.set(k,[i]);const o=mean.get(m)??mean.set(m,[0,0,0,0]).get(m);for(let j=0;j<3;j++)o[j]+=c[j];o[3]++}
   // q 근처(반지름 r)에서 같은 재질, 같은 방향을 본 색의 평균
+  const all=[...new Set(g.mat)],opaque=all.filter(k=>!g.mats[k].glass);
   return {cell,
     metal(m,q,n){for(const rr of [cell,cell*2,cell*5]){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);let a=0,c=0;for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++)for(const e of grid.get(key(m,i,j,k))??[])if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2<=rr*rr&&nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2]>.3){a+=MT[e];c++}if(c>=3)return a/c>.5}return g.mats[m].metal>.5},
-    // 유리 재질 m의 바로 뒤에 어두운 면이 붙어 있는 비율 (화면 유리인지 본다)
-    dark(m){const op=[...new Set(g.mat)].filter(k=>!g.mats[k].glass),L=[];for(let i=0;i<N;i++)if(g.mat[g.idx[T[i]*3]]===m)L.push(i);if(!L.length)return 0;let n=0,d=0;for(let s=0;s<L.length;s+=Math.max(1,L.length>>9)){const i=L[s],x=cl(P[i*3],0),y=cl(P[i*3+1],1),z=cl(P[i*3+2],2);let a=0,c=0;for(const k of op)for(let u=-1;u<=1;u++)for(let v=-1;v<=1;v++)for(let w=-1;w<=1;w++)for(const e of grid.get(key(k,x+u,y+v,z+w))??[]){a+=.3*C[e*3]+.59*C[e*3+1]+.11*C[e*3+2];c++}n++;if(c>=3&&a/c<.12)d++}return d/n},
+    // 점 q 바로 옆에 어두운 불투명 면이 있는지 (화면 유리인지 볼 때 쓴다)
+    dark(q){const x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);let a=0,c=0;for(const k of opaque)for(let u=-1;u<=1;u++)for(let v=-1;v<=1;v++)for(let w=-1;w<=1;w++)for(const e of grid.get(key(k,x+u,y+v,z+w))??[]){a+=.3*C[e*3]+.59*C[e*3+1]+.11*C[e*3+2];c++}return c>=3&&a/c<.12},
+    // 점 q에서 원본 겉면의 재질 (가장 가까운 표본, 같은 방향)
+    top(q,n){const x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);let best=cell*cell,r=-1;for(const k of all)for(let u=-1;u<=1;u++)for(let v=-1;v<=1;v++)for(let w=-1;w<=1;w++)for(const e of grid.get(key(k,x+u,y+v,z+w))??[]){const d=(P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2;if(d<best&&Math.abs(nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2])>.8){best=d;r=k}}return r},
     has(m,q,n,rr){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++)for(const e of grid.get(key(m,i,j,k))??[])if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2<=rr*rr&&Math.abs(nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2])>.3)return true;return false},at(m,q,n,r=cell){for(const rr of [r,cell*2,cell*5]){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2),s=[0,0,0,0],any=[0,0,0,0];
       for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++){const L=grid.get(key(m,i,j,k));if(L)for(const e of L){if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2>rr*rr)continue;const o=!n||nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2]>.3?s:any;o[0]+=C[e*3];o[1]+=C[e*3+1];o[2]+=C[e*3+2];o[3]++}}
       const o=s[3]>=3?s:(rr>cell*4&&any[3]?any:null);if(o)return [o[0]/o[3],o[1]/o[3],o[2]/o[3]]}
@@ -125,7 +128,12 @@ function writeGLB(f,g,sim,cols,lo,hi,sf){ // 좌표 int16, 색 uint8, 번호 uin
   for(const G of groups)for(const v of G)if(!re.has(v)){re.set(v,order.length);order.push(v)}
   const nv=order.length,vb=Buffer.alloc(nv*12),mn=[32767,32767,32767],mx=[-32767,-32767,-32767];
   // 검은 화면 앞의 유리만 어둡게 두어 하얗게 뜨지 않게 한다
-  const clear=v=>{const o=g.mats[g.mat[v]],c=cols.get(v);return o.glass?o.trans*(.3*c[0]+.59*c[1]+.11*c[2]):0},dim=v=>{const m=g.mat[v];if(!screen.has(m))screen.set(m,sf.dark(m)>.6);return screen.get(m)?1-.65*clear(v):1};
+  const clear=v=>{const o=g.mats[g.mat[v]],c=cols.get(v);return o.glass?o.trans*(.3*c[0]+.59*c[1]+.11*c[2]):0},dim=v=>screen.get(root(pk(v)))>.6?1-.65*clear(v):1;
+  // 이어진 유리 조각마다, 뒤에 어두운 면이 붙은 넓이의 비율을 구한다
+  const pk=v=>[0,1,2].map(k=>Math.round((g.pos[v*3+k]-ce[k])/sc*8192)).join(),up=new Map(),root=k=>{while(up.has(k)&&up.get(k)!==k)k=up.get(k);return k};
+  {const G=groups[2],ar=new Map();for(let t=0;t<G.length;t+=3){const [a,b,c]=[0,1,2].map(k=>root(pk(G[t+k])));up.set(a,a);up.set(b,a);up.set(c,a)}
+   for(let t=0;t<G.length;t+=3){const V=[0,1,2].map(k=>G[t+k]*3),A=Math.hypot(...cross(g.pos,...V)),r=root(pk(G[t])),o=ar.get(r)??ar.set(r,[0,0]).get(r);let d=0;for(const [x,y] of [[.33,.33],[.1,.1],[.8,.1],[.1,.8],[.45,.45],[.1,.45],[.45,.1],[.2,.6],[.6,.2],[.2,.2]])if(sf.dark([0,1,2].map(k=>g.pos[V[0]+k]*(1-x-y)+g.pos[V[1]+k]*x+g.pos[V[2]+k]*y)))d++;o[0]+=A*d/10;o[1]+=A}
+   for(const [r,[d,a]] of ar)screen.set(r,a?d/a:0)}
   // 유리: 흰 배경에서는 원래 색, 어두운 배경에서는 어둡게 보이도록 투명도와 색을 나눈다
   const tint=new Map();for(const v of order)if(g.mats[g.mat[v]].glass){const c=cols.get(v).map(x=>Math.max(0,Math.min(1,x))),a=Math.max(.18,1-g.mats[g.mat[v]].trans*Math.min(...c)),d=dim(v);tint.set(v,{a,c:c.map(x=>Math.max(0,(x-1+a)/a)*d)})}
   order.forEach((v,i)=>{for(let k=0;k<3;k++){const q=Math.round(Math.max(-1,Math.min(1,(g.pos[v*3+k]-ce[k])/sc))*32767);vb.writeInt16LE(q,i*12+k*2);mn[k]=Math.min(mn[k],q);mx[k]=Math.max(mx[k],q);vb[i*12+8+k]=Math.round(Math.max(0,Math.min(1,(tint.get(v)?.c??cols.get(v))[k]))*255)}vb[i*12+11]=Math.round((tint.get(v)?.a??1)*255)});
@@ -152,12 +160,23 @@ for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has
   const log=[],ALL=process.env.ALL;let sim,err,tier,fit,pt;const ref=masks(g,g.idx,lo,hi),sf=surface(src,lo,hi),strict=hit.filter((_,t)=>keep[t]),
     // 원본에서 제대로 보이던 표면. 스치듯 보인 안쪽 면은 뺀다
     sv0=surface({...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]&&strict[(i/3)|0]>=4),uv:g.uv.filter((_,i)=>vis[(i/6)|0]&&strict[(i/6)|0]>=4)},lo,hi),NV=g.mat.length,att=new Float32Array(NV*3);for(let v=0;v<NV;v++)att.set(g.mats[g.mat[v]].t?enc(sf.at(g.mat[v],[g.pos[v*3],g.pos[v*3+1],g.pos[v*3+2]])):enc(g.mats[g.mat[v]].f.slice(0,3)),v*3);const refc=masks(g,g.idx,lo,hi,att);let rfit;const usedM=new Set(g.mat),RAW=raw.idx.length/3; // 삼각형 수는 원본을 넘지 않는다
-  for(tier of TIERS){[sim,err]=tiny?[g.idx,0]:MS.simplifyWithAttributes(g.idx,g.pos,3,att,3,[CW,CW,CW],null,Math.min(tier*3,RAW*3,g.idx.length),1,['Prune','Permissive']);
+  // 화면이나 표지판처럼 면이 몇 장뿐인 넓은 판은 단순화하면 통째로 지워지므로 따로 두었다가 그대로 붙인다
+  const plates=[];{const pr=Int32Array.from(g.mat,(_,i)=>i),fr=i=>{while(pr[i]!==i)i=pr[i]=pr[pr[i]];return i};for(let i=0;i<g.idx.length;i+=3){pr[fr(g.idx[i])]=fr(g.idx[i+1]);pr[fr(g.idx[i+1])]=fr(g.idx[i+2])}
+    const by=new Map();for(let t=0;t<g.idx.length/3;t++){const r=fr(g.idx[t*3]),o=by.get(r)??by.set(r,{n:0,a:0,l:[]}).get(r);o.n++;if(o.n<=12){o.l.push(t);if(vis[t])o.a+=Math.hypot(...cross(g.pos,g.idx[t*3]*3,g.idx[t*3+1]*3,g.idx[t*3+2]*3))/2}}
+    const R=Math.hypot(...hi.map((h,k)=>h-lo[k]))/2;for(const o of by.values())if(o.n<=12&&o.a>(R*.06)**2)plates.push(o);plates.sort((a,b)=>b.a-a.a)}
+  const simplify=tier=>{const hold=new Set();for(const o of plates)if((hold.size+o.n)<=Math.min(tier,RAW)*.25)for(const t of o.l)hold.add(t);
+    if(!hold.size)return MS.simplifyWithAttributes(g.idx,g.pos,3,att,3,[CW,CW,CW],null,Math.min(tier*3,RAW*3,g.idx.length),1,['Prune','Permissive']);
+    const rest=g.idx.filter((_,i)=>!hold.has((i/3)|0)),kept=g.idx.filter((_,i)=>hold.has((i/3)|0)&&vis[(i/3)|0]);if(!rest.length)return [kept,0];
+    const [a,e]=MS.simplifyWithAttributes(rest,g.pos,3,att,3,[CW,CW,CW],null,Math.min(rest.length,Math.max(3,Math.min(tier,RAW)*3-kept.length)),1,['Prune','Permissive']);const out=new Uint32Array(a.length+kept.length);out.set(a);out.set(kept,a.length);return [out,e]};
+  for(tier of TIERS){[sim,err]=tiny?[g.idx,0]:simplify(tier);
     if(!tiny){const sv=visible({...g,idx:sim}).seen;sim=sim.filter((_,i)=>sv[(i/3)|0]||g.mats[g.mat[sim[i-i%3]]].shell);
       // 줄이면서 바깥으로 뚫고 나온 안쪽 면을 뺀다. 원본의 그 자리에서 보이지 않던 재질이면 안쪽 면이다
       const ok=new Uint8Array(sim.length/3);for(let t=0;t<ok.length;t++){const V=[0,1,2].map(k=>sim[t*3+k]*3),n=cross(g.pos,...V),l=Math.hypot(...n)||1,un=n.map(x=>x/l),m=g.mat[sim[t*3]],ce=[0,1,2].map(k=>(g.pos[V[0]+k]+g.pos[V[1]+k]+g.pos[V[2]+k])/3);ok[t]=process.env.BIG||sv0.has(m,ce,un,sv0.cell*1.5)||V.some(v=>sv0.has(m,[0,1,2].map(k=>g.pos[v+k]*.6+ce[k]*.4),un,sv0.cell))?1:0}
       sim=sim.filter((_,i)=>ok[(i/3)|0])}
-    fit=iou(ref,masks(g,sim,lo,hi));if(!ALL&&fit<MINIOU&&tier!==TIERS.at(-1)&&tier<RAW)continue;pt=paint(g,sim,sf);{const c=new Float32Array(pt.g.mat.length*3);for(const [v,x] of pt.cols)c.set(enc(x),v*3);rfit=seenColor(refc,masks(pt.g,pt.sim,lo,hi,c))}log.push(tier+':'+fit.toFixed(3)+'/'+pt.cfit.toFixed(3)+'/'+rfit.toFixed(3));
+    fit=iou(ref,masks(g,sim,lo,hi));
+    // 화면 뒤판처럼 바로 뒤에 있던 면이 앞으로 뚫고 나온 것을 뺀다. 빼서 모양이 나빠지면 그대로 둔다
+    if(!tiny&&g.mats.length>1){const bad=new Uint8Array(sim.length/3);for(let t=0;t<bad.length;t++){const m=g.mat[sim[t*3]];if(g.mats[m].glass)continue;const V=[0,1,2].map(k=>sim[t*3+k]*3),n=cross(g.pos,...V),l=Math.hypot(...n)||1,un=n.map(x=>x/l);if(l<(sf.cell*1.5)**2)continue;let o=0,c=0;for(const [x,y] of [[.33,.33],[.15,.15],[.7,.15],[.15,.7],[.42,.42],[.15,.42],[.42,.15],[.2,.6],[.6,.2],[.25,.25]]){const r=sf.top([0,1,2].map(k=>g.pos[V[0]+k]*(1-x-y)+g.pos[V[1]+k]*x+g.pos[V[2]+k]*y),un);if(r>=0&&!g.mats[r].glass){c++;if(r!==m)o++}}if(c>=6&&o>=c*.9)bad[t]=1}
+      if(bad.some(x=>x)){const s2=sim.filter((_,i)=>!bad[(i/3)|0]),f2=iou(ref,masks(g,s2,lo,hi));if(f2>=fit-.002){sim=s2;fit=f2}}}if(!ALL&&fit<MINIOU&&tier!==TIERS.at(-1)&&tier<RAW)continue;pt=paint(g,sim,sf);{const c=new Float32Array(pt.g.mat.length*3);for(const [v,x] of pt.cols)c.set(enc(x),v*3);rfit=seenColor(refc,masks(pt.g,pt.sim,lo,hi,c))}log.push(tier+':'+fit.toFixed(3)+'/'+pt.cfit.toFixed(3)+'/'+rfit.toFixed(3));
     // 유리나 거의 겹친 면이 있으면 조금만 줄여도 안쪽 면이 뚫고 나오므로 모양 기준을 높인다
     const layered=rfit<LAYERED||g.mats.some((o,i)=>o.glass&&usedM.has(i));if(!ALL&&tier>=RAW)break;if(!ALL&&(!process.env.BIG||fit>=MINIOU||tier===TIERS.at(-1))&&(!layered||fit>=LAYERFIT||tier>=LAYERTIER)&&(pt.cfit>=MINCOL||tier>=COLTIER))break}
   if(ALL){console.log(f,log.join('  '));continue}

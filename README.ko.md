@@ -2,7 +2,7 @@
 
 [English](README.md) | 한국어 | [日本語](README.ja.md)
 
-NVIDIA SimReady 3D 모델 534개를 로우폴리로 줄인 파일입니다. 529.7 MB를 13.4 MB로 줄였습니다. 텍스처 없이 꼭짓점 색만 담은 GLB라서 three.js 등 `KHR_mesh_quantization`을 지원하는 glTF 2.0 뷰어에서 바로 열립니다.
+NVIDIA SimReady 3D 모델 749개를 로우폴리로 줄인 파일입니다. 913.4 MB를 19.6 MB로 줄였습니다. 텍스처 없이 꼭짓점 색만 담은 GLB라서 three.js 등 `KHR_mesh_quantization`을 지원하는 glTF 2.0 뷰어에서 바로 열립니다.
 
 ![왼쪽이 원본, 오른쪽이 로우폴리](compare.png)
 
@@ -42,7 +42,7 @@ NVIDIA SimReady 3D 모델 534개를 로우폴리로 줄인 파일입니다. 529.
 | `logistics` | 물류·보관 | 157 | 3 | 164 KB | - |
 | `tools` | 공구·정비 | 403 | 1 | 23 KB | - |
 | `automotive` | 자동차 부품 | 283 | 1 | 99 KB | - |
-| `medical` | 의료 | 215 | 0 | - | - |
+| `medical` | 의료 | 215 | 215 | 6.2 MB | [보기](preview/medical.png) |
 | `furniture` | 가구·사무 | 78 | 77 | 1.2 MB | [보기](preview/furniture.png) |
 | `safety` | 안전·표지 | 95 | 95 | 2.6 MB | [보기](preview/safety.png) |
 | `cleaning` | 청소·폐기물 | 66 | 66 | 1.2 MB | [보기](preview/cleaning.png) |
