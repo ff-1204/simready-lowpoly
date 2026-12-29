@@ -774,6 +774,861 @@
   "depthMatch": 0.968
  },
  {
+  "name": "barrier_fence_metal_a02",
+  "group": "safety",
+  "sourceTriangles": 3388,
+  "triangles": 500,
+  "sourceBytes": 204316,
+  "bytes": 7984,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "barrier_fence_metal_a03",
+  "group": "safety",
+  "sourceTriangles": 4924,
+  "triangles": 1000,
+  "sourceBytes": 214152,
+  "bytes": 14064,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "barrier_gate_safetyDock_a02",
+  "group": "safety",
+  "sourceTriangles": 73004,
+  "triangles": 1417,
+  "sourceBytes": 501328,
+  "bytes": 23704,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "barrier_gate_safety_a02",
+  "group": "safety",
+  "sourceTriangles": 184925,
+  "triangles": 4872,
+  "sourceBytes": 1927616,
+  "bytes": 73644,
+  "depthMatch": 0.953
+ },
+ {
+  "name": "barrier_wall_plastic_orange_a03",
+  "group": "safety",
+  "sourceTriangles": 286982,
+  "triangles": 1925,
+  "sourceBytes": 2284984,
+  "bytes": 26564,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "cabinet_drum_flammable_a02",
+  "group": "safety",
+  "sourceTriangles": 185480,
+  "triangles": 234,
+  "sourceBytes": 1748332,
+  "bytes": 5084,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "construction_fireSafetyPoint_trolley_a01",
+  "group": "safety",
+  "sourceTriangles": 77794,
+  "triangles": 3590,
+  "sourceBytes": 1215184,
+  "bytes": 48656,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "construction_firstAidPoint_trolley_a01",
+  "group": "safety",
+  "sourceTriangles": 99670,
+  "triangles": 4919,
+  "sourceBytes": 1393996,
+  "bytes": 67268,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "construction_wheelbarrow_metal_a01",
+  "group": "safety",
+  "sourceTriangles": 65940,
+  "triangles": 1949,
+  "sourceBytes": 947012,
+  "bytes": 25292,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "detector_camera_a01",
+  "group": "safety",
+  "sourceTriangles": 125199,
+  "triangles": 1386,
+  "sourceBytes": 829912,
+  "bytes": 20252,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "detector_smoke_fire_a01",
+  "group": "safety",
+  "sourceTriangles": 165626,
+  "triangles": 1381,
+  "sourceBytes": 1056892,
+  "bytes": 19356,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "detector_thermal_fire_a01",
+  "group": "safety",
+  "sourceTriangles": 50839,
+  "triangles": 488,
+  "sourceBytes": 374892,
+  "bytes": 7392,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "fireExtinguisher_abc_a03",
+  "group": "safety",
+  "sourceTriangles": 109084,
+  "triangles": 3867,
+  "sourceBytes": 853276,
+  "bytes": 59744,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "fireExtinguisher_stand_a01",
+  "group": "safety",
+  "sourceTriangles": 108098,
+  "triangles": 1780,
+  "sourceBytes": 1455672,
+  "bytes": 28112,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "fireProtection_extinguisher_portable_a01",
+  "group": "safety",
+  "sourceTriangles": 107232,
+  "triangles": 1917,
+  "sourceBytes": 848248,
+  "bytes": 30644,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "fireProtection_extinguisher_portable_b01",
+  "group": "safety",
+  "sourceTriangles": 49658,
+  "triangles": 1917,
+  "sourceBytes": 432264,
+  "bytes": 28904,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "fireProtection_spillKit_bag_a01",
+  "group": "safety",
+  "sourceTriangles": 643832,
+  "triangles": 877,
+  "sourceBytes": 5115132,
+  "bytes": 12560,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "fireProtection_spillKit_bucket_a01",
+  "group": "safety",
+  "sourceTriangles": 23040,
+  "triangles": 816,
+  "sourceBytes": 326108,
+  "bytes": 11428,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "fireProtection_spillKit_cabinet_wheeled_a01",
+  "group": "safety",
+  "sourceTriangles": 226756,
+  "triangles": 1536,
+  "sourceBytes": 1296260,
+  "bytes": 21684,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "fireProtection_suppressionCylinder_fixed_a01",
+  "group": "safety",
+  "sourceTriangles": 65603,
+  "triangles": 2824,
+  "sourceBytes": 718500,
+  "bytes": 37140,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "fireProtection_suppressionCylinder_fixed_b01",
+  "group": "safety",
+  "sourceTriangles": 328874,
+  "triangles": 2832,
+  "sourceBytes": 1989148,
+  "bytes": 36896,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "machineGuard_a01",
+  "group": "safety",
+  "sourceTriangles": 25600,
+  "triangles": 994,
+  "sourceBytes": 215844,
+  "bytes": 14568,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "machineGuard_a02",
+  "group": "safety",
+  "sourceTriangles": 25600,
+  "triangles": 996,
+  "sourceBytes": 217520,
+  "bytes": 14540,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "ppe_eyeProtection_goggles_a01",
+  "group": "safety",
+  "sourceTriangles": 222778,
+  "triangles": 1786,
+  "sourceBytes": 1415604,
+  "bytes": 25108,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "ppe_eyeProtection_safetyGlasses_a01",
+  "group": "safety",
+  "sourceTriangles": 12584,
+  "triangles": 973,
+  "sourceBytes": 93184,
+  "bytes": 13256,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "ppe_faceProtection_faceShield_a01",
+  "group": "safety",
+  "sourceTriangles": 73692,
+  "triangles": 995,
+  "sourceBytes": 372464,
+  "bytes": 12996,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "ppe_gloves_chemical_a01",
+  "group": "safety",
+  "sourceTriangles": 134368,
+  "triangles": 1709,
+  "sourceBytes": 817456,
+  "bytes": 25156,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "ppe_gloves_cloth_a01",
+  "group": "safety",
+  "sourceTriangles": 202266,
+  "triangles": 1849,
+  "sourceBytes": 1662560,
+  "bytes": 26076,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "ppe_gloves_leather_a01",
+  "group": "safety",
+  "sourceTriangles": 305204,
+  "triangles": 2648,
+  "sourceBytes": 2317024,
+  "bytes": 39212,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "ppe_gloves_lightDuty_a01",
+  "group": "safety",
+  "sourceTriangles": 114384,
+  "triangles": 992,
+  "sourceBytes": 725388,
+  "bytes": 13692,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "ppe_hearingProtection_earMuffs_a01",
+  "group": "safety",
+  "sourceTriangles": 64432,
+  "triangles": 2785,
+  "sourceBytes": 653860,
+  "bytes": 36048,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "ppe_hearingProtection_earPlugs_a01",
+  "group": "safety",
+  "sourceTriangles": 78062,
+  "triangles": 7323,
+  "sourceBytes": 511036,
+  "bytes": 90684,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "ppe_helmet_hardHat_a01",
+  "group": "safety",
+  "sourceTriangles": 107196,
+  "triangles": 1816,
+  "sourceBytes": 1051544,
+  "bytes": 23448,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "ppe_helmet_hardHat_faceShield_a01",
+  "group": "safety",
+  "sourceTriangles": 159786,
+  "triangles": 2465,
+  "sourceBytes": 1289276,
+  "bytes": 32992,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "ppe_respirator_halfMask_a01",
+  "group": "safety",
+  "sourceTriangles": 217488,
+  "triangles": 6528,
+  "sourceBytes": 1786500,
+  "bytes": 81296,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "ppe_respirator_halfMask_b01",
+  "group": "safety",
+  "sourceTriangles": 98556,
+  "triangles": 1865,
+  "sourceBytes": 601336,
+  "bytes": 25848,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "rail_corner_a01",
+  "group": "safety",
+  "sourceTriangles": 1098,
+  "triangles": 998,
+  "sourceBytes": 192016,
+  "bytes": 14732,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "rail_guard_a09",
+  "group": "safety",
+  "sourceTriangles": 118244,
+  "triangles": 467,
+  "sourceBytes": 851784,
+  "bytes": 7396,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "safetyBoard_hseInformation_a01",
+  "group": "safety",
+  "sourceTriangles": 4530,
+  "triangles": 904,
+  "sourceBytes": 353184,
+  "bytes": 15596,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "safety_eyewashStation_combo_shower_a01",
+  "group": "safety",
+  "sourceTriangles": 113084,
+  "triangles": 3014,
+  "sourceBytes": 973340,
+  "bytes": 40288,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "safety_eyewashStation_stand_selfContained_a01",
+  "group": "safety",
+  "sourceTriangles": 223854,
+  "triangles": 1752,
+  "sourceBytes": 1830804,
+  "bytes": 24408,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "safety_firstAidCabinet_wallMounted_a01",
+  "group": "safety",
+  "sourceTriangles": 39426,
+  "triangles": 270,
+  "sourceBytes": 375896,
+  "bytes": 5112,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "safety_firstAidKit_box_plastic_a01",
+  "group": "safety",
+  "sourceTriangles": 15514,
+  "triangles": 468,
+  "sourceBytes": 259380,
+  "bytes": 7104,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "safety_firstAidKit_case_plastic_a01",
+  "group": "safety",
+  "sourceTriangles": 38619,
+  "triangles": 1527,
+  "sourceBytes": 351492,
+  "bytes": 20880,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "safety_firstAidKit_case_soft_a01",
+  "group": "safety",
+  "sourceTriangles": 258049,
+  "triangles": 1854,
+  "sourceBytes": 2928256,
+  "bytes": 29344,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "safety_firstAidKit_pouch_tactical_a01",
+  "group": "safety",
+  "sourceTriangles": 104440,
+  "triangles": 1665,
+  "sourceBytes": 1207816,
+  "bytes": 27220,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "safety_mobileShutoff_a01",
+  "group": "safety",
+  "sourceTriangles": 406924,
+  "triangles": 7422,
+  "sourceBytes": 2895520,
+  "bytes": 93868,
+  "depthMatch": 0.929
+ },
+ {
+  "name": "safety_mobileShutoff_a02",
+  "group": "safety",
+  "sourceTriangles": 412012,
+  "triangles": 7701,
+  "sourceBytes": 2921668,
+  "bytes": 95664,
+  "depthMatch": 0.937
+ },
+ {
+  "name": "safety_mobileShutoff_a03",
+  "group": "safety",
+  "sourceTriangles": 411073,
+  "triangles": 7925,
+  "sourceBytes": 2916332,
+  "bytes": 97084,
+  "depthMatch": 0.958
+ },
+ {
+  "name": "safety_msdsBinder_portable_a01",
+  "group": "safety",
+  "sourceTriangles": 42760,
+  "triangles": 2605,
+  "sourceBytes": 478368,
+  "bytes": 39920,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "safety_msdsBinder_wallMounted_a01",
+  "group": "safety",
+  "sourceTriangles": 119018,
+  "triangles": 2557,
+  "sourceBytes": 958076,
+  "bytes": 40644,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "sign_floor_movable_a01",
+  "group": "safety",
+  "sourceTriangles": 167880,
+  "triangles": 2659,
+  "sourceBytes": 1465724,
+  "bytes": 38304,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "sign_hospital_doNotEnter_a01",
+  "group": "safety",
+  "sourceTriangles": 5904,
+  "triangles": 1688,
+  "sourceBytes": 76988,
+  "bytes": 22728,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "sign_hospital_sidewall_a01",
+  "group": "safety",
+  "sourceTriangles": 14184,
+  "triangles": 1948,
+  "sourceBytes": 148200,
+  "bytes": 25676,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "sign_hospital_sidewall_a02",
+  "group": "safety",
+  "sourceTriangles": 10800,
+  "triangles": 1962,
+  "sourceBytes": 129048,
+  "bytes": 25844,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a03",
+  "group": "safety",
+  "sourceTriangles": 2568,
+  "triangles": 1755,
+  "sourceBytes": 72740,
+  "bytes": 24236,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a04",
+  "group": "safety",
+  "sourceTriangles": 5884,
+  "triangles": 1928,
+  "sourceBytes": 94720,
+  "bytes": 25404,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a05",
+  "group": "safety",
+  "sourceTriangles": 8136,
+  "triangles": 1962,
+  "sourceBytes": 110944,
+  "bytes": 25556,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a06",
+  "group": "safety",
+  "sourceTriangles": 8136,
+  "triangles": 1959,
+  "sourceBytes": 111096,
+  "bytes": 25540,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a07",
+  "group": "safety",
+  "sourceTriangles": 8752,
+  "triangles": 1971,
+  "sourceBytes": 115644,
+  "bytes": 25612,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a08",
+  "group": "safety",
+  "sourceTriangles": 9408,
+  "triangles": 1967,
+  "sourceBytes": 120512,
+  "bytes": 25588,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "sign_hospital_sidewall_a09",
+  "group": "safety",
+  "sourceTriangles": 8208,
+  "triangles": 1970,
+  "sourceBytes": 111768,
+  "bytes": 25560,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a10",
+  "group": "safety",
+  "sourceTriangles": 8928,
+  "triangles": 2744,
+  "sourceBytes": 121516,
+  "bytes": 41992,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "sign_hospital_sidewall_a11",
+  "group": "safety",
+  "sourceTriangles": 9192,
+  "triangles": 1968,
+  "sourceBytes": 118776,
+  "bytes": 25544,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a12",
+  "group": "safety",
+  "sourceTriangles": 8136,
+  "triangles": 1956,
+  "sourceBytes": 111100,
+  "bytes": 25520,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_a13",
+  "group": "safety",
+  "sourceTriangles": 9888,
+  "triangles": 1967,
+  "sourceBytes": 123716,
+  "bytes": 25496,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "sign_hospital_sidewall_a14",
+  "group": "safety",
+  "sourceTriangles": 9360,
+  "triangles": 1971,
+  "sourceBytes": 119808,
+  "bytes": 25564,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_b02",
+  "group": "safety",
+  "sourceTriangles": 1428,
+  "triangles": 1191,
+  "sourceBytes": 54008,
+  "bytes": 17044,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_hospital_sidewall_b03",
+  "group": "safety",
+  "sourceTriangles": 3084,
+  "triangles": 1878,
+  "sourceBytes": 65380,
+  "bytes": 24644,
+  "depthMatch": 1
+ },
+ {
+  "name": "sign_warning_a04",
+  "group": "safety",
+  "sourceTriangles": 34896,
+  "triangles": 980,
+  "sourceBytes": 292740,
+  "bytes": 16436,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "sign_wetFloor_a01",
+  "group": "safety",
+  "sourceTriangles": 17200,
+  "triangles": 997,
+  "sourceBytes": 212092,
+  "bytes": 16836,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "sign_wetFloor_a02",
+  "group": "safety",
+  "sourceTriangles": 24216,
+  "triangles": 1719,
+  "sourceBytes": 256316,
+  "bytes": 28932,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "sign_wetFloor_b02",
+  "group": "safety",
+  "sourceTriangles": 23755,
+  "triangles": 498,
+  "sourceBytes": 384816,
+  "bytes": 8936,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "tape_safety_white_2m10cm_b01",
+  "group": "safety",
+  "sourceTriangles": 12,
+  "triangles": 12,
+  "sourceBytes": 93268,
+  "bytes": 1188,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_white_8m10cm_b04",
+  "group": "safety",
+  "sourceTriangles": 36,
+  "triangles": 36,
+  "sourceBytes": 93736,
+  "bytes": 1544,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_white_c01",
+  "group": "safety",
+  "sourceTriangles": 144,
+  "triangles": 144,
+  "sourceBytes": 47760,
+  "bytes": 2840,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_10m10cm_b05",
+  "group": "safety",
+  "sourceTriangles": 20,
+  "triangles": 20,
+  "sourceBytes": 74356,
+  "bytes": 1288,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_12m10cm_b06",
+  "group": "safety",
+  "sourceTriangles": 10,
+  "triangles": 10,
+  "sourceBytes": 74160,
+  "bytes": 1172,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_2m5cm_a01",
+  "group": "safety",
+  "sourceTriangles": 12,
+  "triangles": 12,
+  "sourceBytes": 74224,
+  "bytes": 1188,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_4m10cm_b02",
+  "group": "safety",
+  "sourceTriangles": 12,
+  "triangles": 12,
+  "sourceBytes": 74248,
+  "bytes": 1184,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_4m5cm_a02",
+  "group": "safety",
+  "sourceTriangles": 20,
+  "triangles": 20,
+  "sourceBytes": 74372,
+  "bytes": 1288,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_black_10m10cm_e05",
+  "group": "safety",
+  "sourceTriangles": 20,
+  "triangles": 20,
+  "sourceBytes": 93516,
+  "bytes": 1516,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_black_12m15cm_f06",
+  "group": "safety",
+  "sourceTriangles": 12,
+  "triangles": 12,
+  "sourceBytes": 55628,
+  "bytes": 1372,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_black_4m15cm_f02",
+  "group": "safety",
+  "sourceTriangles": 12,
+  "triangles": 12,
+  "sourceBytes": 55588,
+  "bytes": 1408,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_safety_yellow_black_8m15cm_f04",
+  "group": "safety",
+  "sourceTriangles": 10,
+  "triangles": 10,
+  "sourceBytes": 55596,
+  "bytes": 1348,
+  "depthMatch": 1
+ },
+ {
+  "name": "tape_transportRack_a01",
+  "group": "safety",
+  "sourceTriangles": 80,
+  "triangles": 80,
+  "sourceBytes": 77776,
+  "bytes": 2060,
+  "depthMatch": 1
+ },
+ {
+  "name": "tools_fireExtinguisher_CO2_a01",
+  "group": "safety",
+  "sourceTriangles": 40894,
+  "triangles": 1896,
+  "sourceBytes": 500628,
+  "bytes": 26844,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "tools_fireExtinguisher_powder_a01",
+  "group": "safety",
+  "sourceTriangles": 40894,
+  "triangles": 1894,
+  "sourceBytes": 485936,
+  "bytes": 26724,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "warehouse_fireAlarm_wallSwitch_a01",
+  "group": "safety",
+  "sourceTriangles": 4048,
+  "triangles": 459,
+  "sourceBytes": 485912,
+  "bytes": 8200,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "wire_machineGuard_a01",
+  "group": "safety",
+  "sourceTriangles": 70645,
+  "triangles": 2614,
+  "sourceBytes": 571936,
+  "bytes": 41344,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "wire_machineGuard_a02",
+  "group": "safety",
+  "sourceTriangles": 15790,
+  "triangles": 950,
+  "sourceBytes": 182292,
+  "bytes": 16160,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "wire_machineGuard_a03",
+  "group": "safety",
+  "sourceTriangles": 16030,
+  "triangles": 1865,
+  "sourceBytes": 185280,
+  "bytes": 31796,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "wire_machineGuard_a04",
+  "group": "safety",
+  "sourceTriangles": 18718,
+  "triangles": 1853,
+  "sourceBytes": 207180,
+  "bytes": 32212,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "wire_securityRoom_b01",
+  "group": "safety",
+  "sourceTriangles": 73751,
+  "triangles": 5740,
+  "sourceBytes": 631388,
+  "bytes": 82832,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "wire_securityRoom_b03",
+  "group": "safety",
+  "sourceTriangles": 54000,
+  "triangles": 5391,
+  "sourceBytes": 442216,
+  "bytes": 77572,
+  "depthMatch": 0.991
+ },
+ {
   "name": "bin_waste_a01",
   "group": "cleaning",
   "sourceTriangles": 44276,
