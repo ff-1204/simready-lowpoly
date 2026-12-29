@@ -2061,31 +2061,1417 @@
   "depthMatch": 0.96
  },
  {
+  "name": "cart_computer_a01",
+  "group": "logistics",
+  "sourceTriangles": 185492,
+  "triangles": 2672,
+  "sourceBytes": 2018500,
+  "bytes": 35384,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "cart_equipment_diagnostic_a01",
+  "group": "logistics",
+  "sourceTriangles": 615640,
+  "triangles": 2432,
+  "sourceBytes": 3269612,
+  "bytes": 36896,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "cart_luggage_platform_a01",
+  "group": "logistics",
+  "sourceTriangles": 186606,
+  "triangles": 3879,
+  "sourceBytes": 2351092,
+  "bytes": 55428,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "cart_mobile_a01",
+  "group": "logistics",
+  "sourceTriangles": 157214,
+  "triangles": 2672,
+  "sourceBytes": 1075372,
+  "bytes": 37992,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "cart_mobile_b01",
+  "group": "logistics",
+  "sourceTriangles": 146513,
+  "triangles": 3405,
+  "sourceBytes": 844196,
+  "bytes": 47192,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "cart_mobile_c01",
+  "group": "logistics",
+  "sourceTriangles": 213415,
+  "triangles": 3336,
+  "sourceBytes": 1449968,
+  "bytes": 47172,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "cart_mobile_d01",
+  "group": "logistics",
+  "sourceTriangles": 162200,
+  "triangles": 2633,
+  "sourceBytes": 943932,
+  "bytes": 37208,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "cart_mobile_e01",
+  "group": "logistics",
+  "sourceTriangles": 298096,
+  "triangles": 7176,
+  "sourceBytes": 1801212,
+  "bytes": 95040,
+  "depthMatch": 0.862
+ },
+ {
+  "name": "cart_mobile_f01",
+  "group": "logistics",
+  "sourceTriangles": 350294,
+  "triangles": 2843,
+  "sourceBytes": 2447996,
+  "bytes": 38552,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "conveyor_belt_a02",
+  "group": "logistics",
+  "sourceTriangles": 289274,
+  "triangles": 7507,
+  "sourceBytes": 2640120,
+  "bytes": 93564,
+  "depthMatch": 0.947
+ },
+ {
+  "name": "conveyor_belt_a05",
+  "group": "logistics",
+  "sourceTriangles": 228824,
+  "triangles": 7564,
+  "sourceBytes": 2139512,
+  "bytes": 94116,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "conveyor_belt_a08",
+  "group": "logistics",
+  "sourceTriangles": 621426,
+  "triangles": 7322,
+  "sourceBytes": 5095596,
+  "bytes": 94916,
+  "depthMatch": 0.94
+ },
+ {
+  "name": "conveyor_belt_a35",
+  "group": "logistics",
+  "sourceTriangles": 398430,
+  "triangles": 6630,
+  "sourceBytes": 3450004,
+  "bytes": 93084,
+  "depthMatch": 0.958
+ },
+ {
+  "name": "conveyor_belt_a47",
+  "group": "logistics",
+  "sourceTriangles": 937064,
+  "triangles": 7127,
+  "sourceBytes": 7859036,
+  "bytes": 88308,
+  "depthMatch": 0.901
+ },
+ {
+  "name": "conveyor_belt_a61",
+  "group": "logistics",
+  "sourceTriangles": 1122813,
+  "triangles": 7570,
+  "sourceBytes": 9341420,
+  "bytes": 91852,
+  "depthMatch": 0.912
+ },
+ {
+  "name": "handTruck_convertible_aluminum_a02",
+  "group": "logistics",
+  "sourceTriangles": 159068,
+  "triangles": 7426,
+  "sourceBytes": 1237476,
+  "bytes": 100652,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "handTruck_convertible_aluminum_a04",
+  "group": "logistics",
+  "sourceTriangles": 161902,
+  "triangles": 7237,
+  "sourceBytes": 1416556,
+  "bytes": 97808,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "handTruck_convertible_steel_orange_a01",
+  "group": "logistics",
+  "sourceTriangles": 108972,
+  "triangles": 5595,
+  "sourceBytes": 1008596,
+  "bytes": 79704,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "handTruck_convertible_steel_red_a01",
+  "group": "logistics",
+  "sourceTriangles": 108972,
+  "triangles": 5632,
+  "sourceBytes": 1008588,
+  "bytes": 80116,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "ladder_extention_fiberglass_a03",
+  "group": "logistics",
+  "sourceTriangles": 289064,
+  "triangles": 5018,
+  "sourceBytes": 2514624,
+  "bytes": 77028,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "ladder_multiPurpose_aluminium_a03",
+  "group": "logistics",
+  "sourceTriangles": 142682,
+  "triangles": 1979,
+  "sourceBytes": 1143952,
+  "bytes": 27816,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "ladder_multiPurpose_aluminium_a05",
+  "group": "logistics",
+  "sourceTriangles": 108188,
+  "triangles": 1925,
+  "sourceBytes": 901908,
+  "bytes": 27324,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "ladder_rolling_yellow_a02",
+  "group": "logistics",
+  "sourceTriangles": 268930,
+  "triangles": 6717,
+  "sourceBytes": 2132920,
+  "bytes": 89764,
+  "depthMatch": 0.877
+ },
+ {
+  "name": "ladder_step_aluminium_a06",
+  "group": "logistics",
+  "sourceTriangles": 143283,
+  "triangles": 2882,
+  "sourceBytes": 1292392,
+  "bytes": 46864,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "ladder_step_aluminium_b02",
+  "group": "logistics",
+  "sourceTriangles": 29890,
+  "triangles": 994,
+  "sourceBytes": 327444,
+  "bytes": 14768,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "ladder_step_aluminium_b05",
+  "group": "logistics",
+  "sourceTriangles": 45770,
+  "triangles": 1992,
+  "sourceBytes": 486724,
+  "bytes": 28932,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "ladder_step_aluminium_c03",
+  "group": "logistics",
+  "sourceTriangles": 29130,
+  "triangles": 494,
+  "sourceBytes": 277324,
+  "bytes": 9212,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "ladder_step_aluminium_d04",
+  "group": "logistics",
+  "sourceTriangles": 106504,
+  "triangles": 965,
+  "sourceBytes": 932460,
+  "bytes": 16184,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "ladder_step_aluminium_double_a01",
+  "group": "logistics",
+  "sourceTriangles": 154282,
+  "triangles": 1886,
+  "sourceBytes": 1690884,
+  "bytes": 27228,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "ladder_step_fiberglass_heavyDuty_a03",
+  "group": "logistics",
+  "sourceTriangles": 242564,
+  "triangles": 1862,
+  "sourceBytes": 1831260,
+  "bytes": 32084,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "ladder_step_folding_a01",
+  "group": "logistics",
+  "sourceTriangles": 129946,
+  "triangles": 1960,
+  "sourceBytes": 1049692,
+  "bytes": 31732,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "ladder_step_rolling_a01",
+  "group": "logistics",
+  "sourceTriangles": 338039,
+  "triangles": 7856,
+  "sourceBytes": 2734444,
+  "bytes": 93920,
+  "depthMatch": 0.924
+ },
+ {
+  "name": "palletJack_heavyDuty_a01",
+  "group": "logistics",
+  "sourceTriangles": 377752,
+  "triangles": 5320,
+  "sourceBytes": 2395836,
+  "bytes": 77388,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "palletJack_lowProfile_a01",
+  "group": "logistics",
+  "sourceTriangles": 180681,
+  "triangles": 5444,
+  "sourceBytes": 1381116,
+  "bytes": 86448,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "palletJack_scale_a01",
+  "group": "logistics",
+  "sourceTriangles": 192699,
+  "triangles": 3843,
+  "sourceBytes": 1367632,
+  "bytes": 67436,
+  "depthMatch": 0.962
+ },
+ {
   "name": "pallet_a01",
   "group": "logistics",
   "sourceTriangles": 2052,
-  "triangles": 300,
+  "triangles": 499,
   "sourceBytes": 248648,
-  "bytes": 5124,
+  "bytes": 9612,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "pallet_assembly_a02",
+  "group": "logistics",
+  "sourceTriangles": 103017,
+  "triangles": 1363,
+  "sourceBytes": 1413912,
+  "bytes": 24744,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "pallet_assembly_a03",
+  "group": "logistics",
+  "sourceTriangles": 102243,
+  "triangles": 1458,
+  "sourceBytes": 1406140,
+  "bytes": 27880,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "pallet_assembly_a05",
+  "group": "logistics",
+  "sourceTriangles": 89376,
+  "triangles": 1310,
+  "sourceBytes": 1283736,
+  "bytes": 25252,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_assembly_a06",
+  "group": "logistics",
+  "sourceTriangles": 148329,
+  "triangles": 1372,
+  "sourceBytes": 1748952,
+  "bytes": 26124,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "pallet_assembly_b01",
+  "group": "logistics",
+  "sourceTriangles": 53028,
+  "triangles": 593,
+  "sourceBytes": 1118872,
+  "bytes": 9568,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "pallet_assembly_b02",
+  "group": "logistics",
+  "sourceTriangles": 120530,
+  "triangles": 1158,
+  "sourceBytes": 1579792,
+  "bytes": 16396,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "pallet_assembly_brown_e04",
+  "group": "logistics",
+  "sourceTriangles": 200197,
+  "triangles": 2023,
+  "sourceBytes": 2290752,
+  "bytes": 38244,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "pallet_assembly_brown_e05",
+  "group": "logistics",
+  "sourceTriangles": 174751,
+  "triangles": 2075,
+  "sourceBytes": 2083960,
+  "bytes": 39468,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "pallet_assembly_brown_f05",
+  "group": "logistics",
+  "sourceTriangles": 72580,
+  "triangles": 1338,
+  "sourceBytes": 1605388,
+  "bytes": 25668,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_assembly_brown_f06",
+  "group": "logistics",
+  "sourceTriangles": 191827,
+  "triangles": 1662,
+  "sourceBytes": 2443240,
+  "bytes": 36828,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_assembly_c01",
+  "group": "logistics",
+  "sourceTriangles": 292951,
+  "triangles": 2015,
+  "sourceBytes": 2869260,
+  "bytes": 29240,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "pallet_assembly_c02",
+  "group": "logistics",
+  "sourceTriangles": 388807,
+  "triangles": 1460,
+  "sourceBytes": 3613816,
+  "bytes": 21092,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "pallet_assembly_d01",
+  "group": "logistics",
+  "sourceTriangles": 249352,
+  "triangles": 1531,
+  "sourceBytes": 2479116,
+  "bytes": 23652,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "pallet_assembly_d02",
+  "group": "logistics",
+  "sourceTriangles": 279318,
+  "triangles": 1535,
+  "sourceBytes": 2588404,
+  "bytes": 23576,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "pallet_assembly_mixed_e05",
+  "group": "logistics",
+  "sourceTriangles": 335599,
+  "triangles": 4858,
+  "sourceBytes": 2907364,
+  "bytes": 84096,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "pallet_assembly_red_a01",
+  "group": "logistics",
+  "sourceTriangles": 211619,
+  "triangles": 5148,
+  "sourceBytes": 1845556,
+  "bytes": 89864,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_red_a02",
+  "group": "logistics",
+  "sourceTriangles": 260933,
+  "triangles": 4845,
+  "sourceBytes": 2742668,
+  "bytes": 89504,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_assembly_red_a03",
+  "group": "logistics",
+  "sourceTriangles": 291739,
+  "triangles": 4906,
+  "sourceBytes": 2931072,
+  "bytes": 84708,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "pallet_assembly_red_a04",
+  "group": "logistics",
+  "sourceTriangles": 271685,
+  "triangles": 4506,
+  "sourceBytes": 2848752,
+  "bytes": 82692,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_red_a05",
+  "group": "logistics",
+  "sourceTriangles": 231492,
+  "triangles": 4917,
+  "sourceBytes": 2491580,
+  "bytes": 89804,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "pallet_assembly_red_a06",
+  "group": "logistics",
+  "sourceTriangles": 274653,
+  "triangles": 4987,
+  "sourceBytes": 2855252,
+  "bytes": 88736,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "pallet_assembly_transparent_a01",
+  "group": "logistics",
+  "sourceTriangles": 211619,
+  "triangles": 5107,
+  "sourceBytes": 1845588,
+  "bytes": 89056,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_transparent_a02",
+  "group": "logistics",
+  "sourceTriangles": 260933,
+  "triangles": 4846,
+  "sourceBytes": 2084920,
+  "bytes": 89496,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_assembly_transparent_a03",
+  "group": "logistics",
+  "sourceTriangles": 291739,
+  "triangles": 4937,
+  "sourceBytes": 2238132,
+  "bytes": 84512,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "pallet_assembly_transparent_a04",
+  "group": "logistics",
+  "sourceTriangles": 271685,
+  "triangles": 4489,
+  "sourceBytes": 2246628,
+  "bytes": 82604,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_transparent_a05",
+  "group": "logistics",
+  "sourceTriangles": 231492,
+  "triangles": 4944,
+  "sourceBytes": 1909308,
+  "bytes": 90516,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_transparent_a06",
+  "group": "logistics",
+  "sourceTriangles": 274653,
+  "triangles": 4928,
+  "sourceBytes": 2313960,
+  "bytes": 88068,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "pallet_assembly_white_e02",
+  "group": "logistics",
+  "sourceTriangles": 281454,
+  "triangles": 4155,
+  "sourceBytes": 2570768,
+  "bytes": 72596,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_yellow_a01",
+  "group": "logistics",
+  "sourceTriangles": 211619,
+  "triangles": 5108,
+  "sourceBytes": 1845596,
+  "bytes": 88988,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "pallet_assembly_yellow_a02",
+  "group": "logistics",
+  "sourceTriangles": 260933,
+  "triangles": 4871,
+  "sourceBytes": 2085256,
+  "bytes": 89540,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "pallet_assembly_yellow_a03",
+  "group": "logistics",
+  "sourceTriangles": 291739,
+  "triangles": 4914,
+  "sourceBytes": 2186740,
+  "bytes": 84564,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "pallet_assembly_yellow_a04",
+  "group": "logistics",
+  "sourceTriangles": 271685,
+  "triangles": 4566,
+  "sourceBytes": 2195292,
+  "bytes": 83052,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "pallet_assembly_yellow_a05",
+  "group": "logistics",
+  "sourceTriangles": 231492,
+  "triangles": 4956,
+  "sourceBytes": 1909324,
+  "bytes": 90420,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "pallet_assembly_yellow_a06",
+  "group": "logistics",
+  "sourceTriangles": 274653,
+  "triangles": 4924,
+  "sourceBytes": 2313968,
+  "bytes": 88092,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "pallet_b01",
+  "group": "logistics",
+  "sourceTriangles": 2160,
+  "triangles": 300,
+  "sourceBytes": 226364,
+  "bytes": 6756,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "pallet_b03",
+  "group": "logistics",
+  "sourceTriangles": 2916,
+  "triangles": 500,
+  "sourceBytes": 205084,
+  "bytes": 10056,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "pallet_block_a01",
+  "group": "logistics",
+  "sourceTriangles": 5492,
+  "triangles": 270,
+  "sourceBytes": 161336,
+  "bytes": 6280,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "pallet_block_a02",
+  "group": "logistics",
+  "sourceTriangles": 12244,
+  "triangles": 280,
+  "sourceBytes": 222376,
+  "bytes": 5356,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "pallet_block_a03",
+  "group": "logistics",
+  "sourceTriangles": 6044,
+  "triangles": 213,
+  "sourceBytes": 170044,
+  "bytes": 4688,
+  "depthMatch": 0.999
+ },
+ {
+  "name": "pallet_block_a04",
+  "group": "logistics",
+  "sourceTriangles": 12244,
+  "triangles": 278,
+  "sourceBytes": 203096,
+  "bytes": 5308,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "pallet_block_a05",
+  "group": "logistics",
+  "sourceTriangles": 8784,
+  "triangles": 226,
+  "sourceBytes": 189116,
+  "bytes": 4712,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "pallet_block_a06",
+  "group": "logistics",
+  "sourceTriangles": 11540,
+  "triangles": 299,
+  "sourceBytes": 198844,
+  "bytes": 5284,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "pallet_block_a07",
+  "group": "logistics",
+  "sourceTriangles": 9520,
+  "triangles": 250,
+  "sourceBytes": 194512,
+  "bytes": 5156,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "pallet_block_a08",
+  "group": "logistics",
+  "sourceTriangles": 17348,
+  "triangles": 389,
+  "sourceBytes": 238244,
+  "bytes": 7252,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "pallet_block_a09",
+  "group": "logistics",
+  "sourceTriangles": 18132,
+  "triangles": 464,
+  "sourceBytes": 275672,
+  "bytes": 7964,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "pallet_block_b02",
+  "group": "logistics",
+  "sourceTriangles": 2160,
+  "triangles": 300,
+  "sourceBytes": 210688,
+  "bytes": 6744,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_block_b03",
+  "group": "logistics",
+  "sourceTriangles": 2916,
+  "triangles": 500,
+  "sourceBytes": 192036,
+  "bytes": 10092,
   "depthMatch": 0.992
+ },
+ {
+  "name": "pallet_block_c01",
+  "group": "logistics",
+  "sourceTriangles": 5940,
+  "triangles": 300,
+  "sourceBytes": 170488,
+  "bytes": 6228,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "pallet_collar_wood_a06",
+  "group": "logistics",
+  "sourceTriangles": 12624,
+  "triangles": 500,
+  "sourceBytes": 339296,
+  "bytes": 8248,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "pallet_composition_a13",
+  "group": "logistics",
+  "sourceTriangles": 66439,
+  "triangles": 823,
+  "sourceBytes": 1055428,
+  "bytes": 14956,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "pallet_composition_a59",
+  "group": "logistics",
+  "sourceTriangles": 39864,
+  "triangles": 763,
+  "sourceBytes": 1827264,
+  "bytes": 15056,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "pallet_drum_wood_recycled_a05",
+  "group": "logistics",
+  "sourceTriangles": 18636,
+  "triangles": 300,
+  "sourceBytes": 277900,
+  "bytes": 5072,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "pallet_drum_wood_recycled_a06",
+  "group": "logistics",
+  "sourceTriangles": 29182,
+  "triangles": 300,
+  "sourceBytes": 347292,
+  "bytes": 5260,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "pallet_drum_wood_recycled_a07",
+  "group": "logistics",
+  "sourceTriangles": 20364,
+  "triangles": 300,
+  "sourceBytes": 287012,
+  "bytes": 5144,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "pallet_hygiene_a03",
+  "group": "logistics",
+  "sourceTriangles": 116144,
+  "triangles": 7976,
+  "sourceBytes": 1030548,
+  "bytes": 91580,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "pallet_rackable_black_a01",
+  "group": "logistics",
+  "sourceTriangles": 461642,
+  "triangles": 7797,
+  "sourceBytes": 3552380,
+  "bytes": 79732,
+  "depthMatch": 0.861
+ },
+ {
+  "name": "pallet_rackable_blue_a01",
+  "group": "logistics",
+  "sourceTriangles": 461642,
+  "triangles": 7862,
+  "sourceBytes": 3556036,
+  "bytes": 80288,
+  "depthMatch": 0.857
+ },
+ {
+  "name": "pallet_rackable_solid_top_blue_a02",
+  "group": "logistics",
+  "sourceTriangles": 24003,
+  "triangles": 492,
+  "sourceBytes": 216060,
+  "bytes": 6780,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "pallet_rough_black_a02",
+  "group": "logistics",
+  "sourceTriangles": 86240,
+  "triangles": 5996,
+  "sourceBytes": 579912,
+  "bytes": 70580,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "pallet_rough_black_a03",
+  "group": "logistics",
+  "sourceTriangles": 110260,
+  "triangles": 5998,
+  "sourceBytes": 1047292,
+  "bytes": 65312,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "pallet_steel_galvanized_a01",
+  "group": "logistics",
+  "sourceTriangles": 229539,
+  "triangles": 1922,
+  "sourceBytes": 1626956,
+  "bytes": 27080,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "pallet_wood_recycled_a05",
+  "group": "logistics",
+  "sourceTriangles": 9173,
+  "triangles": 299,
+  "sourceBytes": 215500,
+  "bytes": 5020,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "pallet_wood_wing_a01",
+  "group": "logistics",
+  "sourceTriangles": 15478,
+  "triangles": 300,
+  "sourceBytes": 225904,
+  "bytes": 5040,
+  "depthMatch": 0.975
  },
  {
   "name": "rack_bulk_storage_a03",
   "group": "logistics",
   "sourceTriangles": 323200,
-  "triangles": 5846,
+  "triangles": 5787,
   "sourceBytes": 3471016,
-  "bytes": 62732,
+  "bytes": 62620,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "rack_composition_a04",
+  "group": "logistics",
+  "sourceTriangles": 836237,
+  "triangles": 7193,
+  "sourceBytes": 8051228,
+  "bytes": 97964,
+  "depthMatch": 0.936
+ },
+ {
+  "name": "rack_composition_a05",
+  "group": "logistics",
+  "sourceTriangles": 687201,
+  "triangles": 7241,
+  "sourceBytes": 7142416,
+  "bytes": 95916,
+  "depthMatch": 0.93
+ },
+ {
+  "name": "rack_composition_a06",
+  "group": "logistics",
+  "sourceTriangles": 823606,
+  "triangles": 7136,
+  "sourceBytes": 9232208,
+  "bytes": 91212,
+  "depthMatch": 0.955
+ },
+ {
+  "name": "rack_composition_a08",
+  "group": "logistics",
+  "sourceTriangles": 798521,
+  "triangles": 29776,
+  "sourceBytes": 8459404,
+  "bytes": 584036,
+  "depthMatch": 0.935
+ },
+ {
+  "name": "rack_composition_a20",
+  "group": "logistics",
+  "sourceTriangles": 789771,
+  "triangles": 7329,
+  "sourceBytes": 8035492,
+  "bytes": 93432,
+  "depthMatch": 0.957
+ },
+ {
+  "name": "rack_composition_l03",
+  "group": "logistics",
+  "sourceTriangles": 2545164,
+  "triangles": 17045,
+  "sourceBytes": 17752372,
+  "bytes": 277616,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "rack_composition_l04",
+  "group": "logistics",
+  "sourceTriangles": 1965620,
+  "triangles": 6571,
+  "sourceBytes": 14379732,
+  "bytes": 100212,
+  "depthMatch": 0.925
+ },
+ {
+  "name": "rack_composition_l05",
+  "group": "logistics",
+  "sourceTriangles": 1931916,
+  "triangles": 6593,
+  "sourceBytes": 14019832,
+  "bytes": 99636,
+  "depthMatch": 0.929
+ },
+ {
+  "name": "rack_composition_l06",
+  "group": "logistics",
+  "sourceTriangles": 2250817,
+  "triangles": 15716,
+  "sourceBytes": 16393680,
+  "bytes": 234444,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "rack_composition_l07",
+  "group": "logistics",
+  "sourceTriangles": 4014010,
+  "triangles": 28872,
+  "sourceBytes": 28828300,
+  "bytes": 562552,
+  "depthMatch": 0.943
+ },
+ {
+  "name": "rack_composition_l08",
+  "group": "logistics",
+  "sourceTriangles": 1797054,
+  "triangles": 7410,
+  "sourceBytes": 12238832,
+  "bytes": 96788,
+  "depthMatch": 0.939
+ },
+ {
+  "name": "rack_composition_l09",
+  "group": "logistics",
+  "sourceTriangles": 1740322,
+  "triangles": 7410,
+  "sourceBytes": 11439588,
+  "bytes": 91520,
+  "depthMatch": 0.955
+ },
+ {
+  "name": "rack_composition_l10",
+  "group": "logistics",
+  "sourceTriangles": 1765961,
+  "triangles": 7178,
+  "sourceBytes": 11442564,
+  "bytes": 90884,
+  "depthMatch": 0.954
+ },
+ {
+  "name": "rack_f04",
+  "group": "logistics",
+  "sourceTriangles": 151541,
+  "triangles": 1926,
+  "sourceBytes": 1147352,
+  "bytes": 23664,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "rack_f10",
+  "group": "logistics",
+  "sourceTriangles": 345944,
+  "triangles": 3797,
+  "sourceBytes": 2525116,
+  "bytes": 45688,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "rack_h3m_s01",
+  "group": "logistics",
+  "sourceTriangles": 301376,
+  "triangles": 34590,
+  "sourceBytes": 2684996,
+  "bytes": 493700,
+  "depthMatch": 0.929
+ },
+ {
+  "name": "rack_h3m_s02",
+  "group": "logistics",
+  "sourceTriangles": 284216,
+  "triangles": 34422,
+  "sourceBytes": 2542644,
+  "bytes": 487636,
+  "depthMatch": 0.941
+ },
+ {
+  "name": "rack_l16",
+  "group": "logistics",
+  "sourceTriangles": 1585718,
+  "triangles": 7798,
+  "sourceBytes": 10863104,
+  "bytes": 83980,
+  "depthMatch": 0.932
+ },
+ {
+  "name": "rack_large_empty_a01",
+  "group": "logistics",
+  "sourceTriangles": 44104,
+  "triangles": 2830,
+  "sourceBytes": 793196,
+  "bytes": 40704,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "rack_large_empty_a02",
+  "group": "logistics",
+  "sourceTriangles": 53128,
+  "triangles": 2668,
+  "sourceBytes": 873176,
+  "bytes": 38336,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "rack_long_empty_a01",
+  "group": "logistics",
+  "sourceTriangles": 44080,
+  "triangles": 2856,
+  "sourceBytes": 795216,
+  "bytes": 41328,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "ramp_long_a01",
+  "group": "logistics",
+  "sourceTriangles": 1348,
+  "triangles": 300,
+  "sourceBytes": 116712,
+  "bytes": 5448,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "scaffold_rolling_steel_a01",
+  "group": "logistics",
+  "sourceTriangles": 142522,
+  "triangles": 3621,
+  "sourceBytes": 1444728,
+  "bytes": 48812,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "scaffold_rolling_steel_a03",
+  "group": "logistics",
+  "sourceTriangles": 374988,
+  "triangles": 7607,
+  "sourceBytes": 3242228,
+  "bytes": 99632,
+  "depthMatch": 0.959
+ },
+ {
+  "name": "shelve_steel_heavyDuty_a06",
+  "group": "logistics",
+  "sourceTriangles": 261756,
+  "triangles": 2956,
+  "sourceBytes": 1968444,
+  "bytes": 31112,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "storageSystem_rack_heavyDuty_d01",
+  "group": "logistics",
+  "sourceTriangles": 663445,
+  "triangles": 5099,
+  "sourceBytes": 4047732,
+  "bytes": 75880,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "storageSystem_rack_heavyDuty_e01",
+  "group": "logistics",
+  "sourceTriangles": 918720,
+  "triangles": 7566,
+  "sourceBytes": 5832476,
+  "bytes": 94936,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "storageSystem_rack_heavyDuty_f01",
+  "group": "logistics",
+  "sourceTriangles": 37421,
+  "triangles": 843,
+  "sourceBytes": 397348,
+  "bytes": 13512,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "storage_basket_fruitHanger_a01",
+  "group": "logistics",
+  "sourceTriangles": 486406,
+  "triangles": 7689,
+  "sourceBytes": 2477976,
+  "bytes": 92776,
+  "depthMatch": 0.903
+ },
+ {
+  "name": "storage_basket_plastic_a01",
+  "group": "logistics",
+  "sourceTriangles": 242562,
+  "triangles": 7940,
+  "sourceBytes": 1450720,
+  "bytes": 86256,
+  "depthMatch": 0.901
+ },
+ {
+  "name": "storage_basket_plastic_mini_a01",
+  "group": "logistics",
+  "sourceTriangles": 164400,
+  "triangles": 2918,
+  "sourceBytes": 869564,
+  "bytes": 35512,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "storage_box_a01",
+  "group": "logistics",
+  "sourceTriangles": 275206,
+  "triangles": 1700,
+  "sourceBytes": 2617276,
+  "bytes": 28180,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "storage_box_b01",
+  "group": "logistics",
+  "sourceTriangles": 269062,
+  "triangles": 1623,
+  "sourceBytes": 2576872,
+  "bytes": 26200,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "storage_box_c01",
+  "group": "logistics",
+  "sourceTriangles": 198825,
+  "triangles": 1435,
+  "sourceBytes": 1983596,
+  "bytes": 19956,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "storage_locker_double_bench_b01",
+  "group": "logistics",
+  "sourceTriangles": 34080,
+  "triangles": 282,
+  "sourceBytes": 440520,
+  "bytes": 4820,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "storage_locker_double_bench_b03",
+  "group": "logistics",
+  "sourceTriangles": 56792,
+  "triangles": 498,
+  "sourceBytes": 555264,
+  "bytes": 7336,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "storage_shelf_basic_a01",
+  "group": "logistics",
+  "sourceTriangles": 1024984,
+  "triangles": 3180,
+  "sourceBytes": 6881772,
+  "bytes": 42160,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "storage_shelf_basic_b01",
+  "group": "logistics",
+  "sourceTriangles": 230720,
+  "triangles": 2220,
+  "sourceBytes": 1893768,
+  "bytes": 29692,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "storage_shelf_basic_c01",
+  "group": "logistics",
+  "sourceTriangles": 457736,
+  "triangles": 7879,
+  "sourceBytes": 2976336,
+  "bytes": 111272,
+  "depthMatch": 0.865
+ },
+ {
+  "name": "storage_tire_rack_a01",
+  "group": "logistics",
+  "sourceTriangles": 277012,
+  "triangles": 3899,
+  "sourceBytes": 1778584,
+  "bytes": 53744,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "storage_tire_rack_b01",
+  "group": "logistics",
+  "sourceTriangles": 12080,
+  "triangles": 492,
+  "sourceBytes": 165948,
+  "bytes": 7244,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "storage_tire_rack_c01",
+  "group": "logistics",
+  "sourceTriangles": 83060,
+  "triangles": 2867,
+  "sourceBytes": 656000,
+  "bytes": 37968,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "storage_tire_rack_d01",
+  "group": "logistics",
+  "sourceTriangles": 429558,
+  "triangles": 7686,
+  "sourceBytes": 3203440,
+  "bytes": 83632,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "storage_tire_rack_e01",
+  "group": "logistics",
+  "sourceTriangles": 50992,
+  "triangles": 1889,
+  "sourceBytes": 434072,
+  "bytes": 31872,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "storage_toolbox_carry_hardCase_b01",
+  "group": "logistics",
+  "sourceTriangles": 193962,
+  "triangles": 1069,
+  "sourceBytes": 1814132,
+  "bytes": 16064,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "storage_toolbox_carry_hardCase_c01",
+  "group": "logistics",
+  "sourceTriangles": 222586,
+  "triangles": 1707,
+  "sourceBytes": 1916044,
+  "bytes": 23940,
   "depthMatch": 0.976
+ },
+ {
+  "name": "storage_toolbox_foldout_hardCase_a01",
+  "group": "logistics",
+  "sourceTriangles": 660718,
+  "triangles": 520,
+  "sourceBytes": 4554160,
+  "bytes": 8592,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "storage_toolbox_standard_hardCase_d01",
+  "group": "logistics",
+  "sourceTriangles": 292187,
+  "triangles": 1768,
+  "sourceBytes": 2197404,
+  "bytes": 23208,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "tiltTruck_gray_a01",
+  "group": "logistics",
+  "sourceTriangles": 146064,
+  "triangles": 1655,
+  "sourceBytes": 1378108,
+  "bytes": 23384,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "tiltTruck_gray_a05",
+  "group": "logistics",
+  "sourceTriangles": 197900,
+  "triangles": 2418,
+  "sourceBytes": 1807792,
+  "bytes": 33460,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "tiltTruck_red_a04",
+  "group": "logistics",
+  "sourceTriangles": 160818,
+  "triangles": 1598,
+  "sourceBytes": 1544836,
+  "bytes": 22796,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "trolley_wheelBase_a01",
+  "group": "logistics",
+  "sourceTriangles": 147360,
+  "triangles": 2914,
+  "sourceBytes": 1295844,
+  "bytes": 39572,
+  "depthMatch": 0.963
  },
  {
   "name": "vehicle_forklift_blue_a01",
   "group": "logistics",
   "sourceTriangles": 329784,
-  "triangles": 5026,
+  "triangles": 4918,
   "sourceBytes": 2550780,
-  "bytes": 96228,
-  "depthMatch": 0.963
+  "bytes": 101864,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "vehicle_forklift_blue_c01",
+  "group": "logistics",
+  "sourceTriangles": 996959,
+  "triangles": 6838,
+  "sourceBytes": 7779188,
+  "bytes": 123544,
+  "depthMatch": 0.899
+ },
+ {
+  "name": "vehicle_forklift_orange_a01",
+  "group": "logistics",
+  "sourceTriangles": 329784,
+  "triangles": 4918,
+  "sourceBytes": 2550780,
+  "bytes": 101864,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "vehicle_forklift_red_b01",
+  "group": "logistics",
+  "sourceTriangles": 865854,
+  "triangles": 5400,
+  "sourceBytes": 6277780,
+  "bytes": 109116,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "vehicle_forklift_red_c01",
+  "group": "logistics",
+  "sourceTriangles": 996959,
+  "triangles": 6841,
+  "sourceBytes": 7591060,
+  "bytes": 124356,
+  "depthMatch": 0.899
  },
  {
   "name": "powerTool_drill_b01",
