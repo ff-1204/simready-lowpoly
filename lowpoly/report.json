@@ -81,13 +81,697 @@
   "depthMatch": 0.916
  },
  {
+  "name": "TV_a01",
+  "group": "furniture",
+  "sourceTriangles": 133891,
+  "triangles": 800,
+  "sourceBytes": 1059980,
+  "bytes": 12680,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "book_open_a01",
+  "group": "furniture",
+  "sourceTriangles": 28888,
+  "triangles": 362,
+  "sourceBytes": 819860,
+  "bytes": 7856,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "cabinet_file_a01",
+  "group": "furniture",
+  "sourceTriangles": 72792,
+  "triangles": 388,
+  "sourceBytes": 692848,
+  "bytes": 7636,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "cabinet_file_a02",
+  "group": "furniture",
+  "sourceTriangles": 13480,
+  "triangles": 255,
+  "sourceBytes": 184828,
+  "bytes": 5480,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "cabinet_file_a03",
+  "group": "furniture",
+  "sourceTriangles": 19720,
+  "triangles": 357,
+  "sourceBytes": 211696,
+  "bytes": 7332,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "cabinet_file_a04",
+  "group": "furniture",
+  "sourceTriangles": 19456,
+  "triangles": 218,
+  "sourceBytes": 236080,
+  "bytes": 4840,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "cabinet_file_b01",
+  "group": "furniture",
+  "sourceTriangles": 62246,
+  "triangles": 432,
+  "sourceBytes": 466760,
+  "bytes": 8280,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "cabinet_file_b02",
+  "group": "furniture",
+  "sourceTriangles": 15692,
+  "triangles": 262,
+  "sourceBytes": 209120,
+  "bytes": 5592,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "cabinet_file_b03",
+  "group": "furniture",
+  "sourceTriangles": 15784,
+  "triangles": 274,
+  "sourceBytes": 209072,
+  "bytes": 5844,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "cabinet_file_b04",
+  "group": "furniture",
+  "sourceTriangles": 14556,
+  "triangles": 263,
+  "sourceBytes": 170312,
+  "bytes": 5636,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "cabinet_file_c01",
+  "group": "furniture",
+  "sourceTriangles": 14622,
+  "triangles": 238,
+  "sourceBytes": 192288,
+  "bytes": 5340,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "cabinet_file_c02",
+  "group": "furniture",
+  "sourceTriangles": 13988,
+  "triangles": 249,
+  "sourceBytes": 165144,
+  "bytes": 5316,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "cabinet_file_c03",
+  "group": "furniture",
+  "sourceTriangles": 49194,
+  "triangles": 381,
+  "sourceBytes": 422544,
+  "bytes": 7560,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "cabinet_file_c04",
+  "group": "furniture",
+  "sourceTriangles": 58830,
+  "triangles": 368,
+  "sourceBytes": 441028,
+  "bytes": 6828,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "cabinet_file_d01",
+  "group": "furniture",
+  "sourceTriangles": 59048,
+  "triangles": 361,
+  "sourceBytes": 447564,
+  "bytes": 6732,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "cabinet_file_d02",
+  "group": "furniture",
+  "sourceTriangles": 5184,
+  "triangles": 219,
+  "sourceBytes": 81868,
+  "bytes": 4840,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "cabinet_file_d03",
+  "group": "furniture",
+  "sourceTriangles": 10366,
+  "triangles": 213,
+  "sourceBytes": 133796,
+  "bytes": 4940,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "cabinet_file_d04",
+  "group": "furniture",
+  "sourceTriangles": 22464,
+  "triangles": 253,
+  "sourceBytes": 236260,
+  "bytes": 4936,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "chair_office_amf_black_a01",
+  "group": "furniture",
+  "sourceTriangles": 32253,
+  "triangles": 979,
+  "sourceBytes": 1645160,
+  "bytes": 14420,
+  "depthMatch": 0.967
+ },
+ {
   "name": "chair_office_fabric_manager_a01",
   "group": "furniture",
   "sourceTriangles": 91424,
-  "triangles": 1963,
+  "triangles": 1959,
   "sourceBytes": 1719156,
-  "bytes": 27468,
+  "bytes": 27372,
   "depthMatch": 0.965
+ },
+ {
+  "name": "computer_desktop_tower_a01",
+  "group": "furniture",
+  "sourceTriangles": 85454,
+  "triangles": 2883,
+  "sourceBytes": 1865952,
+  "bytes": 38176,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "computer_keyboard_a01",
+  "group": "furniture",
+  "sourceTriangles": 27118,
+  "triangles": 991,
+  "sourceBytes": 221420,
+  "bytes": 17004,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "computer_monitor_office_a01",
+  "group": "furniture",
+  "sourceTriangles": 10867,
+  "triangles": 254,
+  "sourceBytes": 221928,
+  "bytes": 5288,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "computer_mouse_office_b01",
+  "group": "furniture",
+  "sourceTriangles": 25858,
+  "triangles": 765,
+  "sourceBytes": 416980,
+  "bytes": 11976,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "computer_printer_barcode_a01",
+  "group": "furniture",
+  "sourceTriangles": 32681,
+  "triangles": 2767,
+  "sourceBytes": 619776,
+  "bytes": 42832,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "computer_printer_office_a01",
+  "group": "furniture",
+  "sourceTriangles": 28523,
+  "triangles": 1835,
+  "sourceBytes": 281412,
+  "bytes": 25352,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "computer_scanner_barcode_a01",
+  "group": "furniture",
+  "sourceTriangles": 72935,
+  "triangles": 7536,
+  "sourceBytes": 768140,
+  "bytes": 98472,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "computer_scanner_barcode_b01",
+  "group": "furniture",
+  "sourceTriangles": 42485,
+  "triangles": 2560,
+  "sourceBytes": 546532,
+  "bytes": 34752,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "computer_scanner_barcode_c01",
+  "group": "furniture",
+  "sourceTriangles": 44178,
+  "triangles": 2378,
+  "sourceBytes": 618056,
+  "bytes": 37804,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "computer_scanner_barcode_d01",
+  "group": "furniture",
+  "sourceTriangles": 37579,
+  "triangles": 2642,
+  "sourceBytes": 499800,
+  "bytes": 36324,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "computer_scanner_barcode_e01",
+  "group": "furniture",
+  "sourceTriangles": 41935,
+  "triangles": 2332,
+  "sourceBytes": 541328,
+  "bytes": 34384,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "computer_terminal_pos_c01",
+  "group": "furniture",
+  "sourceTriangles": 56862,
+  "triangles": 940,
+  "sourceBytes": 556028,
+  "bytes": 15480,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "desk_a01",
+  "group": "furniture",
+  "sourceTriangles": 175452,
+  "triangles": 892,
+  "sourceBytes": 1676128,
+  "bytes": 12836,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "digitalSystem_displayPanel_wall_a01",
+  "group": "furniture",
+  "sourceTriangles": 300213,
+  "triangles": 1568,
+  "sourceBytes": 3336772,
+  "bytes": 19028,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "digitalSystem_infoKiosk_vertical_a01",
+  "group": "furniture",
+  "sourceTriangles": 28932,
+  "triangles": 843,
+  "sourceBytes": 410340,
+  "bytes": 10976,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "digitalSystem_touchTerminal_standing_a01",
+  "group": "furniture",
+  "sourceTriangles": 17374,
+  "triangles": 257,
+  "sourceBytes": 283964,
+  "bytes": 4528,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "facilityFurniture_lockerUnit_multiDoor_a01",
+  "group": "furniture",
+  "sourceTriangles": 1482657,
+  "triangles": 4448,
+  "sourceBytes": 10841148,
+  "bytes": 56684,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "furniture_counter_coffeeStation_a01",
+  "group": "furniture",
+  "sourceTriangles": 275789,
+  "triangles": 437,
+  "sourceBytes": 2242432,
+  "bytes": 8816,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "furniture_table_coffee_low_a01",
+  "group": "furniture",
+  "sourceTriangles": 9908,
+  "triangles": 284,
+  "sourceBytes": 215896,
+  "bytes": 5076,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "magazines_stack_a01",
+  "group": "furniture",
+  "sourceTriangles": 93504,
+  "triangles": 898,
+  "sourceBytes": 1153816,
+  "bytes": 19308,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "misc_printerPaper_a01",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 300,
+  "sourceBytes": 50944,
+  "bytes": 5328,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "misc_printerPaper_a02",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 300,
+  "sourceBytes": 40584,
+  "bytes": 5324,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "monitor_a01",
+  "group": "furniture",
+  "sourceTriangles": 75751,
+  "triangles": 857,
+  "sourceBytes": 764276,
+  "bytes": 12884,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "monitor_a02",
+  "group": "furniture",
+  "sourceTriangles": 82466,
+  "triangles": 850,
+  "sourceBytes": 777592,
+  "bytes": 12792,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "monitor_a03",
+  "group": "furniture",
+  "sourceTriangles": 82161,
+  "triangles": 852,
+  "sourceBytes": 773408,
+  "bytes": 13024,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "monitor_b01",
+  "group": "furniture",
+  "sourceTriangles": 52273,
+  "triangles": 1595,
+  "sourceBytes": 448660,
+  "bytes": 24228,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "monitor_c01",
+  "group": "furniture",
+  "sourceTriangles": 50814,
+  "triangles": 381,
+  "sourceBytes": 421252,
+  "bytes": 6652,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "monitor_c02",
+  "group": "furniture",
+  "sourceTriangles": 48029,
+  "triangles": 371,
+  "sourceBytes": 419136,
+  "bytes": 6656,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "monitor_c03",
+  "group": "furniture",
+  "sourceTriangles": 44413,
+  "triangles": 411,
+  "sourceBytes": 404868,
+  "bytes": 7096,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "monitor_surgical_a01",
+  "group": "furniture",
+  "sourceTriangles": 29765,
+  "triangles": 996,
+  "sourceBytes": 356984,
+  "bytes": 14996,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "pack_paper_office_black_a02",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 728,
+  "sourceBytes": 81864,
+  "bytes": 12004,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "pack_paper_office_blue_a01",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 728,
+  "sourceBytes": 98300,
+  "bytes": 12784,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "pack_paper_office_gray_a01",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 500,
+  "sourceBytes": 80584,
+  "bytes": 8104,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "pack_paper_office_light_blue_a02",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 728,
+  "sourceBytes": 86472,
+  "bytes": 11572,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "pack_paper_office_light_green_a02",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 728,
+  "sourceBytes": 84188,
+  "bytes": 12076,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "pack_paper_office_mint_a01",
+  "group": "furniture",
+  "sourceTriangles": 728,
+  "triangles": 728,
+  "sourceBytes": 82628,
+  "bytes": 11500,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "paper_roll_a01",
+  "group": "furniture",
+  "sourceTriangles": 2538,
+  "triangles": 300,
+  "sourceBytes": 159208,
+  "bytes": 4572,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "paper_roll_a02",
+  "group": "furniture",
+  "sourceTriangles": 2564,
+  "triangles": 299,
+  "sourceBytes": 159832,
+  "bytes": 4600,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "paper_stack_a01",
+  "group": "furniture",
+  "sourceTriangles": 688,
+  "triangles": 299,
+  "sourceBytes": 190448,
+  "bytes": 4884,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "paper_stack_a02",
+  "group": "furniture",
+  "sourceTriangles": 1632,
+  "triangles": 200,
+  "sourceBytes": 197576,
+  "bytes": 4344,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "paper_stack_a03",
+  "group": "furniture",
+  "sourceTriangles": 1118,
+  "triangles": 226,
+  "sourceBytes": 193908,
+  "bytes": 4524,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "paper_stack_a04",
+  "group": "furniture",
+  "sourceTriangles": 37804,
+  "triangles": 369,
+  "sourceBytes": 473692,
+  "bytes": 7960,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "paper_stack_a05",
+  "group": "furniture",
+  "sourceTriangles": 108984,
+  "triangles": 643,
+  "sourceBytes": 768900,
+  "bytes": 12336,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "phone_reception_b01",
+  "group": "furniture",
+  "sourceTriangles": 36309,
+  "triangles": 918,
+  "sourceBytes": 488064,
+  "bytes": 14300,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "security_terminal_a01",
+  "group": "furniture",
+  "sourceTriangles": 848538,
+  "triangles": 7336,
+  "sourceBytes": 8032436,
+  "bytes": 96808,
+  "depthMatch": 0.915
+ },
+ {
+  "name": "sofa_soft_b01",
+  "group": "furniture",
+  "sourceTriangles": 45640,
+  "triangles": 452,
+  "sourceBytes": 443688,
+  "bytes": 7388,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "sofa_soft_b02",
+  "group": "furniture",
+  "sourceTriangles": 59144,
+  "triangles": 459,
+  "sourceBytes": 976436,
+  "bytes": 7468,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "sofa_soft_b03",
+  "group": "furniture",
+  "sourceTriangles": 97240,
+  "triangles": 473,
+  "sourceBytes": 1242484,
+  "bytes": 7408,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "sofa_visitor_a01",
+  "group": "furniture",
+  "sourceTriangles": 334295,
+  "triangles": 924,
+  "sourceBytes": 2359492,
+  "bytes": 14588,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "stool_mobile_padded_vinyl_a01",
+  "group": "furniture",
+  "sourceTriangles": 68143,
+  "triangles": 1937,
+  "sourceBytes": 1239180,
+  "bytes": 28668,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "table_deluxe_packing_a01",
+  "group": "furniture",
+  "sourceTriangles": 350824,
+  "triangles": 4976,
+  "sourceBytes": 3281132,
+  "bytes": 65848,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "table_metal_a02",
+  "group": "furniture",
+  "sourceTriangles": 860184,
+  "triangles": 1709,
+  "sourceBytes": 10235876,
+  "bytes": 23180,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "table_metal_stainless_a03",
+  "group": "furniture",
+  "sourceTriangles": 13912,
+  "triangles": 292,
+  "sourceBytes": 177260,
+  "bytes": 5080,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "table_packing_heavyduty_c01",
+  "group": "furniture",
+  "sourceTriangles": 98441,
+  "triangles": 452,
+  "sourceBytes": 2284184,
+  "bytes": 7680,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "table_packing_heavyduty_c02",
+  "group": "furniture",
+  "sourceTriangles": 176339,
+  "triangles": 868,
+  "sourceBytes": 2905708,
+  "bytes": 13240,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "warehouse_chair_office_amf_black_a01",
+  "group": "furniture",
+  "sourceTriangles": 25597,
+  "triangles": 987,
+  "sourceBytes": 291192,
+  "bytes": 15184,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "warehouse_computer_keyboard_a01",
+  "group": "furniture",
+  "sourceTriangles": 27118,
+  "triangles": 988,
+  "sourceBytes": 220240,
+  "bytes": 16960,
+  "depthMatch": 0.968
  },
  {
   "name": "bin_waste_a01",

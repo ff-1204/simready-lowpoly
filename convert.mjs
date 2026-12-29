@@ -3,7 +3,7 @@ import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-
 import {MeshoptDecoder,MeshoptSimplifier as MS} from 'meshoptimizer';import sharp from 'sharp';import fs from 'fs';import path from 'path';import zlib from 'zlib';
 await MeshoptDecoder.ready;await MS.ready;
 const [,,IN,OUT,LIST,REP='report.json']=process.argv;const only=LIST&&new Set(fs.readFileSync(LIST,'utf8').split(/\s+/).filter(Boolean));fs.mkdirSync(OUT,{recursive:true});
-const TIERS=[300,500,1000,2000,3000,4000,6000,8000],MINIOU=0.96,MINCOL=.93,COLTIER=2000,LAYERED=.9,LAYERFIT=.985,LAYERTIER=6000,CW=+(process.env.CW??.2),VIEWS=80,RES=512;
+const TIERS=process.env.BIG?[12000,20000,35000]:[300,500,1000,2000,3000,4000,6000,8000].filter(t=>t>=+(process.env.MINTIER??0)),MINIOU=0.96,MINCOL=.93,COLTIER=2000,LAYERED=.9,LAYERFIT=.985,LAYERTIER=6000,CW=+(process.env.CW??.2),VIEWS=80,RES=process.env.BIG?1500:512;
 const io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.decoder':MeshoptDecoder});
 const lin=c=>c<=.04045?c/12.92:((c+.055)/1.055)**2.4;
 const LUT=Float32Array.from({length:256},(_,i)=>lin(i/255));
@@ -119,12 +119,16 @@ function writeGLB(f,g,sim,cols,lo,hi){ // 좌표 int16, 색 uint8, 번호 uint16
   for(let t=0;t<sim.length;t+=3){const o=g.mats[g.mat[sim[t]]];used[kind(o)].add(o);groups[kind(o)].push(sim[t],sim[t+1],sim[t+2])}
   for(const G of groups)for(const v of G)if(!re.has(v)){re.set(v,order.length);order.push(v)}
   const nv=order.length,vb=Buffer.alloc(nv*12),mn=[32767,32767,32767],mx=[-32767,-32767,-32767];
-  order.forEach((v,i)=>{for(let k=0;k<3;k++){const q=Math.round(Math.max(-1,Math.min(1,(g.pos[v*3+k]-ce[k])/sc))*32767);vb.writeInt16LE(q,i*12+k*2);mn[k]=Math.min(mn[k],q);mx[k]=Math.max(mx[k],q);vb[i*12+8+k]=Math.round(Math.max(0,Math.min(1,cols.get(v)[k]))*255)}const o=g.mats[g.mat[v]],c=cols.get(v);vb[i*12+11]=o.glass?Math.round(Math.max(.22,1-o.trans*(.3*c[0]+.59*c[1]+.11*c[2])*.8)*255):255});
-  const all=groups.flat().map(v=>re.get(v));let ib=Buffer.from(Uint16Array.from(all).buffer);if(ib.length%4)ib=Buffer.concat([ib,Buffer.alloc(2)]);const bin=Buffer.concat([vb,ib]);
+  // 맑은 유리는 옅고 어둡게 두어, 뒤의 검은 화면이 하얗게 뜨지 않게 한다
+  const clear=v=>{const o=g.mats[g.mat[v]],c=cols.get(v);return o.glass?o.trans*(.3*c[0]+.59*c[1]+.11*c[2]):0},dim=v=>1-.65*clear(v);
+  // 유리: 흰 배경에서는 원래 색, 어두운 배경에서는 어둡게 보이도록 투명도와 색을 나눈다
+  const tint=new Map();for(const v of order)if(g.mats[g.mat[v]].glass){const c=cols.get(v).map(x=>Math.max(0,Math.min(1,x))),a=Math.max(.18,1-g.mats[g.mat[v]].trans*Math.min(...c)),d=dim(v);tint.set(v,{a,c:c.map(x=>Math.max(0,(x-1+a)/a)*d)})}
+  order.forEach((v,i)=>{for(let k=0;k<3;k++){const q=Math.round(Math.max(-1,Math.min(1,(g.pos[v*3+k]-ce[k])/sc))*32767);vb.writeInt16LE(q,i*12+k*2);mn[k]=Math.min(mn[k],q);mx[k]=Math.max(mx[k],q);vb[i*12+8+k]=Math.round(Math.max(0,Math.min(1,(tint.get(v)?.c??cols.get(v))[k]))*255)}vb[i*12+11]=Math.round((tint.get(v)?.a??1)*255)});
+  const all=groups.flat().map(v=>re.get(v));const wide=nv>65535;let ib=Buffer.from((wide?Uint32Array:Uint16Array).from(all).buffer);if(ib.length%4)ib=Buffer.concat([ib,Buffer.alloc(2)]);const bin=Buffer.concat([vb,ib]);
   const J={asset:{version:'2.0',copyright:'NVIDIA SimReady, CC BY 4.0, modified (low-poly)'},extensionsUsed:['KHR_mesh_quantization'],extensionsRequired:['KHR_mesh_quantization'],scene:0,scenes:[{nodes:[0]}],nodes:[{mesh:0,translation:ce,scale:[sc,sc,sc]}],meshes:[{primitives:[]}],materials:[],buffers:[{byteLength:bin.length}],
-    bufferViews:[{buffer:0,byteLength:vb.length,byteStride:12,target:34962},{buffer:0,byteOffset:vb.length,byteLength:all.length*2,target:34963}],
+    bufferViews:[{buffer:0,byteLength:vb.length,byteStride:12,target:34962},{buffer:0,byteOffset:vb.length,byteLength:all.length*(wide?4:2),target:34963}],
     accessors:[{bufferView:0,componentType:5122,normalized:true,count:nv,type:'VEC3',min:mn,max:mx},{bufferView:0,byteOffset:8,componentType:5121,normalized:true,count:nv,type:'VEC4'}]};
-  let off=0;groups.forEach((G,i)=>{if(!G.length)return;J.accessors.push({bufferView:1,byteOffset:off*2,componentType:5123,count:G.length,type:'SCALAR'});off+=G.length;
+  let off=0;groups.forEach((G,i)=>{if(!G.length)return;J.accessors.push({bufferView:1,byteOffset:off*(wide?4:2),componentType:wide?5125:5123,count:G.length,type:'SCALAR'});off+=G.length;
     const av=k=>[...used[i]].reduce((a,o)=>a+o[k],0)/used[i].size,r2=x=>+x.toFixed(2);
     J.materials.push({pbrMetallicRoughness:{metallicFactor:i===1?1:0,roughnessFactor:r2(Math.max([.65,.45,.2][i],av('rough')))},doubleSided:true,...(i===2?{alphaMode:'BLEND'}:{})});J.meshes[0].primitives.push({attributes:{POSITION:0,COLOR_0:1},indices:J.accessors.length-1,material:J.materials.length-1})});
   let js=Buffer.from(JSON.stringify(J));js=Buffer.concat([js,Buffer.alloc((4-js.length%4)%4,32)]);const h=Buffer.alloc(20);h.write('glTF');h.writeUInt32LE(2,4);h.writeUInt32LE(28+js.length+bin.length,8);h.writeUInt32LE(js.length,12);h.write('JSON',16);const h2=Buffer.alloc(8);h2.writeUInt32LE(bin.length);h2.write('BIN\0',4);
@@ -133,23 +137,24 @@ function writeGLB(f,g,sim,cols,lo,hi){ // 좌표 int16, 색 uint8, 번호 uint16
   return {verts:nv,bytes:o.length,gz:zlib.gzipSync(o).length,json:Buffer.byteLength(json)}}
 
 const rep=[];
-for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has(f.slice(0,-4))))){try{const t0=Date.now(),raw=await load(path.join(IN,f)),g0=subdivide(raw);const {seen,hit,lo,hi}=visible(g0);
+for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has(f.slice(0,-4))))){try{const t0=Date.now(),raw=await load(path.join(IN,f)),tiny=raw.idx.length/3<=300,g0=tiny?raw:subdivide(raw);const {seen,hit,lo,hi}=visible(g0);
   // 통째로 안 보이는 부품만 먼저 뺀다. 삼각형 단위로 미리 빼면 메시가 찢어져 단순화가 깨진다
   const par=Int32Array.from(g0.mat,(_,i)=>i),fd=i=>{while(par[i]!==i)i=par[i]=par[par[i]];return i};
   for(let i=0;i<g0.idx.length;i+=3){par[fd(g0.idx[i])]=fd(g0.idx[i+1]);par[fd(g0.idx[i+1])]=fd(g0.idx[i+2])}
-  const live=new Set();seen.forEach((v,t)=>{if(v)live.add(fd(g0.idx[t*3]))});
+  const live=new Set();seen.forEach((v,t)=>{if(v||tiny)live.add(fd(g0.idx[t*3]))});
   const keep=seen.map((_,t)=>live.has(fd(g0.idx[t*3]))&&(seen[t]||!g0.mats[g0.mat[g0.idx[t*3]]].shell)?1:0),g=compact(g0,keep),vis=seen.filter((_,t)=>keep[t]);
   const src={...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]),uv:g.uv.filter((_,i)=>vis[(i/6)|0])};
   const log=[],ALL=process.env.ALL;let sim,err,tier,fit,pt;const ref=masks(g,g.idx,lo,hi),sf=surface(src,lo,hi),strict=hit.filter((_,t)=>keep[t]),
     // 원본에서 제대로 보이던 표면. 스치듯 보인 안쪽 면은 뺀다
-    sv0=surface({...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]&&strict[(i/3)|0]>=4),uv:g.uv.filter((_,i)=>vis[(i/6)|0]&&strict[(i/6)|0]>=4)},lo,hi),NV=g.mat.length,att=new Float32Array(NV*3);for(let v=0;v<NV;v++)att.set(g.mats[g.mat[v]].t?enc(sf.at(g.mat[v],[g.pos[v*3],g.pos[v*3+1],g.pos[v*3+2]])):enc(g.mats[g.mat[v]].f.slice(0,3)),v*3);const refc=masks(g,g.idx,lo,hi,att);let rfit;const usedM=new Set(g.mat);for(tier of TIERS){[sim,err]=MS.simplifyWithAttributes(g.idx,g.pos,3,att,3,[CW,CW,CW],null,Math.min(tier*3,g.idx.length),1,['Prune','Permissive']);
-    {const sv=visible({...g,idx:sim}).seen;sim=sim.filter((_,i)=>sv[(i/3)|0]||g.mats[g.mat[sim[i-i%3]]].shell);
+    sv0=surface({...g,idx:g.idx.filter((_,i)=>vis[(i/3)|0]&&strict[(i/3)|0]>=4),uv:g.uv.filter((_,i)=>vis[(i/6)|0]&&strict[(i/6)|0]>=4)},lo,hi),NV=g.mat.length,att=new Float32Array(NV*3);for(let v=0;v<NV;v++)att.set(g.mats[g.mat[v]].t?enc(sf.at(g.mat[v],[g.pos[v*3],g.pos[v*3+1],g.pos[v*3+2]])):enc(g.mats[g.mat[v]].f.slice(0,3)),v*3);const refc=masks(g,g.idx,lo,hi,att);let rfit;const usedM=new Set(g.mat),RAW=raw.idx.length/3; // 삼각형 수는 원본을 넘지 않는다
+  for(tier of TIERS){[sim,err]=tiny?[g.idx,0]:MS.simplifyWithAttributes(g.idx,g.pos,3,att,3,[CW,CW,CW],null,Math.min(tier*3,RAW*3,g.idx.length),1,['Prune','Permissive']);
+    if(!tiny){const sv=visible({...g,idx:sim}).seen;sim=sim.filter((_,i)=>sv[(i/3)|0]||g.mats[g.mat[sim[i-i%3]]].shell);
       // 줄이면서 바깥으로 뚫고 나온 안쪽 면을 뺀다. 원본의 그 자리에서 보이지 않던 재질이면 안쪽 면이다
-      const ok=new Uint8Array(sim.length/3);for(let t=0;t<ok.length;t++){const V=[0,1,2].map(k=>sim[t*3+k]*3),n=cross(g.pos,...V),l=Math.hypot(...n)||1,un=n.map(x=>x/l),m=g.mat[sim[t*3]],ce=[0,1,2].map(k=>(g.pos[V[0]+k]+g.pos[V[1]+k]+g.pos[V[2]+k])/3);ok[t]=sv0.has(m,ce,un,sv0.cell*1.5)||V.some(v=>sv0.has(m,[0,1,2].map(k=>g.pos[v+k]*.6+ce[k]*.4),un,sv0.cell))?1:0}
+      const ok=new Uint8Array(sim.length/3);for(let t=0;t<ok.length;t++){const V=[0,1,2].map(k=>sim[t*3+k]*3),n=cross(g.pos,...V),l=Math.hypot(...n)||1,un=n.map(x=>x/l),m=g.mat[sim[t*3]],ce=[0,1,2].map(k=>(g.pos[V[0]+k]+g.pos[V[1]+k]+g.pos[V[2]+k])/3);ok[t]=process.env.BIG||sv0.has(m,ce,un,sv0.cell*1.5)||V.some(v=>sv0.has(m,[0,1,2].map(k=>g.pos[v+k]*.6+ce[k]*.4),un,sv0.cell))?1:0}
       sim=sim.filter((_,i)=>ok[(i/3)|0])}
-    fit=iou(ref,masks(g,sim,lo,hi));if(!ALL&&fit<MINIOU&&tier!==TIERS.at(-1))continue;pt=paint(g,sim,sf);{const c=new Float32Array(pt.g.mat.length*3);for(const [v,x] of pt.cols)c.set(enc(x),v*3);rfit=seenColor(refc,masks(pt.g,pt.sim,lo,hi,c))}log.push(tier+':'+fit.toFixed(3)+'/'+pt.cfit.toFixed(3)+'/'+rfit.toFixed(3));
+    fit=iou(ref,masks(g,sim,lo,hi));if(!ALL&&fit<MINIOU&&tier!==TIERS.at(-1)&&tier<RAW)continue;pt=paint(g,sim,sf);{const c=new Float32Array(pt.g.mat.length*3);for(const [v,x] of pt.cols)c.set(enc(x),v*3);rfit=seenColor(refc,masks(pt.g,pt.sim,lo,hi,c))}log.push(tier+':'+fit.toFixed(3)+'/'+pt.cfit.toFixed(3)+'/'+rfit.toFixed(3));
     // 유리나 거의 겹친 면이 있으면 조금만 줄여도 안쪽 면이 뚫고 나오므로 모양 기준을 높인다
-    const layered=rfit<LAYERED||g.mats.some((o,i)=>o.glass&&usedM.has(i));if(!ALL&&(!layered||fit>=LAYERFIT||tier>=LAYERTIER)&&(pt.cfit>=MINCOL||tier>=COLTIER))break}
+    const layered=rfit<LAYERED||g.mats.some((o,i)=>o.glass&&usedM.has(i));if(!ALL&&tier>=RAW)break;if(!ALL&&(!process.env.BIG||fit>=MINIOU||tier===TIERS.at(-1))&&(!layered||fit>=LAYERFIT||tier>=LAYERTIER)&&(pt.cfit>=MINCOL||tier>=COLTIER))break}
   if(ALL){console.log(f,log.join('  '));continue}
     const r=writeGLB(path.join(OUT,f),pt.g,pt.sim,pt.cols,lo,hi);
   const x={name:f.slice(0,-4),srcTris:raw.idx.length/3,visTris:src.idx.length/3,target:tier,tris:sim.length/3,err:+err.toFixed(4),fit:+fit.toFixed(3),cfit:+pt.cfit.toFixed(3),rfit:+rfit.toFixed(3),src:fs.statSync(path.join(IN,f)).size,...r,sec:(Date.now()-t0)/1e3};rep.push(x);console.log(JSON.stringify(x))}catch(e){console.log('FAIL',f,e.message)}}
