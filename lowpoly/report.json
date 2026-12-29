@@ -3211,5 +3211,1598 @@
   "sourceBytes": 1058344,
   "bytes": 57184,
   "depthMatch": 0.985
+ },
+ {
+  "name": "accessory_eyeglasses_a01",
+  "group": "hobby",
+  "sourceTriangles": 42168,
+  "triangles": 1787,
+  "sourceBytes": 440540,
+  "bytes": 29276,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "decor_candle_a01",
+  "group": "hobby",
+  "sourceTriangles": 9804,
+  "triangles": 440,
+  "sourceBytes": 89048,
+  "bytes": 6592,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "decor_candle_b01",
+  "group": "hobby",
+  "sourceTriangles": 9194,
+  "triangles": 485,
+  "sourceBytes": 90312,
+  "bytes": 7148,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "decor_candle_c01",
+  "group": "hobby",
+  "sourceTriangles": 12326,
+  "triangles": 495,
+  "sourceBytes": 130216,
+  "bytes": 7540,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "decor_candle_d01",
+  "group": "hobby",
+  "sourceTriangles": 9232,
+  "triangles": 981,
+  "sourceBytes": 194312,
+  "bytes": 14020,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "decor_candle_e01",
+  "group": "hobby",
+  "sourceTriangles": 14490,
+  "triangles": 857,
+  "sourceBytes": 129316,
+  "bytes": 12408,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "decor_candle_f01",
+  "group": "hobby",
+  "sourceTriangles": 13806,
+  "triangles": 986,
+  "sourceBytes": 186540,
+  "bytes": 13756,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "decor_candle_g01",
+  "group": "hobby",
+  "sourceTriangles": 12366,
+  "triangles": 982,
+  "sourceBytes": 137772,
+  "bytes": 13160,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "decor_candle_h01",
+  "group": "hobby",
+  "sourceTriangles": 14080,
+  "triangles": 991,
+  "sourceBytes": 127792,
+  "bytes": 13300,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "decor_candle_i01",
+  "group": "hobby",
+  "sourceTriangles": 12338,
+  "triangles": 988,
+  "sourceBytes": 137016,
+  "bytes": 13204,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "decor_candle_j01",
+  "group": "hobby",
+  "sourceTriangles": 15764,
+  "triangles": 911,
+  "sourceBytes": 232292,
+  "bytes": 12644,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "decor_candle_k01",
+  "group": "hobby",
+  "sourceTriangles": 12018,
+  "triangles": 499,
+  "sourceBytes": 93848,
+  "bytes": 7244,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "decor_candle_l01",
+  "group": "hobby",
+  "sourceTriangles": 13712,
+  "triangles": 969,
+  "sourceBytes": 131288,
+  "bytes": 13464,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "decor_candle_m01",
+  "group": "hobby",
+  "sourceTriangles": 15756,
+  "triangles": 994,
+  "sourceBytes": 219276,
+  "bytes": 13536,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "decor_candle_n01",
+  "group": "hobby",
+  "sourceTriangles": 9346,
+  "triangles": 962,
+  "sourceBytes": 444464,
+  "bytes": 13172,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "decor_candle_o01",
+  "group": "hobby",
+  "sourceTriangles": 12376,
+  "triangles": 866,
+  "sourceBytes": 177116,
+  "bytes": 12072,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "misc_basket_plastic_a01",
+  "group": "hobby",
+  "sourceTriangles": 277456,
+  "triangles": 7980,
+  "sourceBytes": 1588944,
+  "bytes": 87032,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "misc_boards_wooden_a01",
+  "group": "hobby",
+  "sourceTriangles": 53638,
+  "triangles": 300,
+  "sourceBytes": 804608,
+  "bytes": 5628,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "misc_boards_wooden_a02",
+  "group": "hobby",
+  "sourceTriangles": 53638,
+  "triangles": 300,
+  "sourceBytes": 730368,
+  "bytes": 5804,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "misc_bottle_corked_a01",
+  "group": "hobby",
+  "sourceTriangles": 134600,
+  "triangles": 1988,
+  "sourceBytes": 914468,
+  "bytes": 26536,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "misc_cube_3in_a01",
+  "group": "hobby",
+  "sourceTriangles": 1258,
+  "triangles": 273,
+  "sourceBytes": 11280,
+  "bytes": 4600,
+  "depthMatch": 1
+ },
+ {
+  "name": "misc_eyeGlasses_a01",
+  "group": "hobby",
+  "sourceTriangles": 44558,
+  "triangles": 2997,
+  "sourceBytes": 393864,
+  "bytes": 45440,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "misc_eyeGlasses_b01",
+  "group": "hobby",
+  "sourceTriangles": 47378,
+  "triangles": 2754,
+  "sourceBytes": 380408,
+  "bytes": 40428,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "misc_glass_vase_a01",
+  "group": "hobby",
+  "sourceTriangles": 96466,
+  "triangles": 996,
+  "sourceBytes": 376628,
+  "bytes": 15344,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "misc_golfBall_a01",
+  "group": "hobby",
+  "sourceTriangles": 12288,
+  "triangles": 500,
+  "sourceBytes": 156772,
+  "bytes": 7220,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "misc_golfBall_a02",
+  "group": "hobby",
+  "sourceTriangles": 12288,
+  "triangles": 500,
+  "sourceBytes": 156744,
+  "bytes": 7184,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "misc_golfBall_a03",
+  "group": "hobby",
+  "sourceTriangles": 12288,
+  "triangles": 500,
+  "sourceBytes": 156320,
+  "bytes": 7172,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "misc_golfBall_a04",
+  "group": "hobby",
+  "sourceTriangles": 12288,
+  "triangles": 500,
+  "sourceBytes": 156756,
+  "bytes": 7112,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "misc_notebook_a01",
+  "group": "hobby",
+  "sourceTriangles": 5005,
+  "triangles": 273,
+  "sourceBytes": 237232,
+  "bytes": 4972,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "misc_notebook_a02",
+  "group": "hobby",
+  "sourceTriangles": 6913,
+  "triangles": 260,
+  "sourceBytes": 241448,
+  "bytes": 4520,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "misc_notebook_a03",
+  "group": "hobby",
+  "sourceTriangles": 6913,
+  "triangles": 274,
+  "sourceBytes": 241204,
+  "bytes": 4616,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "misc_notebook_a04",
+  "group": "hobby",
+  "sourceTriangles": 6913,
+  "triangles": 269,
+  "sourceBytes": 241516,
+  "bytes": 4564,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "misc_tape_dispenser_a01",
+  "group": "hobby",
+  "sourceTriangles": 53030,
+  "triangles": 808,
+  "sourceBytes": 569504,
+  "bytes": 12000,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "misc_tape_dispenser_disposable_a01",
+  "group": "hobby",
+  "sourceTriangles": 33228,
+  "triangles": 2936,
+  "sourceBytes": 278404,
+  "bytes": 40688,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "misc_tape_refill_a01",
+  "group": "hobby",
+  "sourceTriangles": 9740,
+  "triangles": 942,
+  "sourceBytes": 197748,
+  "bytes": 13156,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "misc_tape_refill_a02",
+  "group": "hobby",
+  "sourceTriangles": 14257,
+  "triangles": 942,
+  "sourceBytes": 149816,
+  "bytes": 12868,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "misc_tape_refill_a03",
+  "group": "hobby",
+  "sourceTriangles": 9868,
+  "triangles": 942,
+  "sourceBytes": 127604,
+  "bytes": 12852,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "misc_toy_phantomMask_a01",
+  "group": "hobby",
+  "sourceTriangles": 9962,
+  "triangles": 500,
+  "sourceBytes": 66316,
+  "bytes": 7000,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "misc_toy_pongPaddle_ball_a01",
+  "group": "hobby",
+  "sourceTriangles": 1620,
+  "triangles": 1000,
+  "sourceBytes": 594612,
+  "bytes": 13100,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "misc_toy_pongPaddle_ball_a02",
+  "group": "hobby",
+  "sourceTriangles": 1620,
+  "triangles": 1000,
+  "sourceBytes": 594600,
+  "bytes": 13136,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "misc_toy_pongPaddle_bat_a01",
+  "group": "hobby",
+  "sourceTriangles": 4182,
+  "triangles": 194,
+  "sourceBytes": 613820,
+  "bytes": 4008,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "misc_toy_pongPaddle_bat_a02",
+  "group": "hobby",
+  "sourceTriangles": 3964,
+  "triangles": 205,
+  "sourceBytes": 609080,
+  "bytes": 4108,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "paint_container_bottle_blue_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1116,
+  "sourceBytes": 315336,
+  "bytes": 17064,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "paint_container_bottle_blue_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1144,
+  "sourceBytes": 319908,
+  "bytes": 16992,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "paint_container_bottle_blue_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1327,
+  "sourceBytes": 317760,
+  "bytes": 19364,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "paint_container_bottle_blue_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1818,
+  "sourceBytes": 329624,
+  "bytes": 24748,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "paint_container_bottle_green_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1135,
+  "sourceBytes": 305396,
+  "bytes": 17120,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_bottle_green_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1159,
+  "sourceBytes": 309964,
+  "bytes": 17084,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_green_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1371,
+  "sourceBytes": 307816,
+  "bytes": 19916,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_green_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1812,
+  "sourceBytes": 319684,
+  "bytes": 24724,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "paint_container_bottle_mint_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1119,
+  "sourceBytes": 315240,
+  "bytes": 16640,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "paint_container_bottle_mint_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1153,
+  "sourceBytes": 319812,
+  "bytes": 16856,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_mint_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1363,
+  "sourceBytes": 317664,
+  "bytes": 19364,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_mint_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1805,
+  "sourceBytes": 329528,
+  "bytes": 24336,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "paint_container_bottle_orange_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1103,
+  "sourceBytes": 314032,
+  "bytes": 17168,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "paint_container_bottle_orange_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1159,
+  "sourceBytes": 318600,
+  "bytes": 17396,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_orange_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1330,
+  "sourceBytes": 316452,
+  "bytes": 19512,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "paint_container_bottle_orange_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1776,
+  "sourceBytes": 328320,
+  "bytes": 24208,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "paint_container_bottle_pink_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1125,
+  "sourceBytes": 308016,
+  "bytes": 16856,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_pink_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1168,
+  "sourceBytes": 312588,
+  "bytes": 16920,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_bottle_pink_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1366,
+  "sourceBytes": 310440,
+  "bytes": 19884,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "paint_container_bottle_pink_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1775,
+  "sourceBytes": 322304,
+  "bytes": 24348,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "paint_container_bottle_red_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1137,
+  "sourceBytes": 315296,
+  "bytes": 17876,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_red_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1144,
+  "sourceBytes": 319736,
+  "bytes": 17700,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "paint_container_bottle_red_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1363,
+  "sourceBytes": 317588,
+  "bytes": 20744,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_bottle_red_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1807,
+  "sourceBytes": 329448,
+  "bytes": 25284,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "paint_container_bottle_yellowLight_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1155,
+  "sourceBytes": 322720,
+  "bytes": 17432,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_container_bottle_yellowLight_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1162,
+  "sourceBytes": 327296,
+  "bytes": 17376,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "paint_container_bottle_yellowLight_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1346,
+  "sourceBytes": 325148,
+  "bytes": 19488,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "paint_container_bottle_yellowLight_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1810,
+  "sourceBytes": 337008,
+  "bytes": 24580,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "paint_container_bottle_yellow_a01",
+  "group": "hobby",
+  "sourceTriangles": 34468,
+  "triangles": 1160,
+  "sourceBytes": 325256,
+  "bytes": 17772,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_bottle_yellow_a02",
+  "group": "hobby",
+  "sourceTriangles": 35086,
+  "triangles": 1167,
+  "sourceBytes": 329832,
+  "bytes": 17384,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_bottle_yellow_a03",
+  "group": "hobby",
+  "sourceTriangles": 34864,
+  "triangles": 1338,
+  "sourceBytes": 327684,
+  "bytes": 20148,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "paint_container_bottle_yellow_a04",
+  "group": "hobby",
+  "sourceTriangles": 34692,
+  "triangles": 1798,
+  "sourceBytes": 339544,
+  "bytes": 24844,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "paint_container_jar_blue_c01",
+  "group": "hobby",
+  "sourceTriangles": 33680,
+  "triangles": 930,
+  "sourceBytes": 290808,
+  "bytes": 15596,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "paint_container_jar_green_a01",
+  "group": "hobby",
+  "sourceTriangles": 19374,
+  "triangles": 1298,
+  "sourceBytes": 202968,
+  "bytes": 20776,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "paint_container_jar_orange_a01",
+  "group": "hobby",
+  "sourceTriangles": 20830,
+  "triangles": 1323,
+  "sourceBytes": 212804,
+  "bytes": 22152,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "paint_container_jar_pink_a01",
+  "group": "hobby",
+  "sourceTriangles": 20478,
+  "triangles": 1313,
+  "sourceBytes": 212364,
+  "bytes": 21224,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "paint_container_jar_violet_a01",
+  "group": "hobby",
+  "sourceTriangles": 21142,
+  "triangles": 1377,
+  "sourceBytes": 210136,
+  "bytes": 20904,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "paint_container_spraycan_a01",
+  "group": "hobby",
+  "sourceTriangles": 27761,
+  "triangles": 1306,
+  "sourceBytes": 307852,
+  "bytes": 19988,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "paint_container_spraycan_a02",
+  "group": "hobby",
+  "sourceTriangles": 27761,
+  "triangles": 1282,
+  "sourceBytes": 309920,
+  "bytes": 19580,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "paint_container_tube_a01",
+  "group": "hobby",
+  "sourceTriangles": 79961,
+  "triangles": 642,
+  "sourceBytes": 735052,
+  "bytes": 11116,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "paint_container_tube_b01",
+  "group": "hobby",
+  "sourceTriangles": 47262,
+  "triangles": 1684,
+  "sourceBytes": 571880,
+  "bytes": 25700,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "paint_container_tube_c02",
+  "group": "hobby",
+  "sourceTriangles": 109550,
+  "triangles": 1254,
+  "sourceBytes": 911912,
+  "bytes": 20900,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_tube_d01",
+  "group": "hobby",
+  "sourceTriangles": 95478,
+  "triangles": 1368,
+  "sourceBytes": 872452,
+  "bytes": 20856,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "paint_container_tube_d02",
+  "group": "hobby",
+  "sourceTriangles": 95432,
+  "triangles": 702,
+  "sourceBytes": 812932,
+  "bytes": 11372,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_tube_e01",
+  "group": "hobby",
+  "sourceTriangles": 83978,
+  "triangles": 399,
+  "sourceBytes": 792784,
+  "bytes": 7748,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "paint_container_tube_e02",
+  "group": "hobby",
+  "sourceTriangles": 83942,
+  "triangles": 370,
+  "sourceBytes": 733588,
+  "bytes": 6396,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "paint_container_tube_f01",
+  "group": "hobby",
+  "sourceTriangles": 88298,
+  "triangles": 768,
+  "sourceBytes": 784512,
+  "bytes": 12180,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "paint_container_tube_f02",
+  "group": "hobby",
+  "sourceTriangles": 88324,
+  "triangles": 761,
+  "sourceBytes": 844220,
+  "bytes": 11672,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "paint_supplies_brush_a01",
+  "group": "hobby",
+  "sourceTriangles": 86110,
+  "triangles": 5300,
+  "sourceBytes": 1189056,
+  "bytes": 125092,
+  "depthMatch": 0.855
+ },
+ {
+  "name": "paint_supplies_brush_a02",
+  "group": "hobby",
+  "sourceTriangles": 85760,
+  "triangles": 5261,
+  "sourceBytes": 1254764,
+  "bytes": 119420,
+  "depthMatch": 0.859
+ },
+ {
+  "name": "paint_supplies_brush_a03",
+  "group": "hobby",
+  "sourceTriangles": 86384,
+  "triangles": 6098,
+  "sourceBytes": 1178836,
+  "bytes": 136436,
+  "depthMatch": 0.902
+ },
+ {
+  "name": "paint_supplies_brush_a04",
+  "group": "hobby",
+  "sourceTriangles": 86966,
+  "triangles": 6480,
+  "sourceBytes": 1196444,
+  "bytes": 144272,
+  "depthMatch": 0.85
+ },
+ {
+  "name": "paint_supplies_brush_a05",
+  "group": "hobby",
+  "sourceTriangles": 76100,
+  "triangles": 1034,
+  "sourceBytes": 1258880,
+  "bytes": 20300,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "paint_supplies_brush_a06",
+  "group": "hobby",
+  "sourceTriangles": 109616,
+  "triangles": 1875,
+  "sourceBytes": 1488940,
+  "bytes": 34068,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "paint_supplies_brush_a07",
+  "group": "hobby",
+  "sourceTriangles": 66903,
+  "triangles": 1081,
+  "sourceBytes": 1073460,
+  "bytes": 15852,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "paint_supplies_brush_a08",
+  "group": "hobby",
+  "sourceTriangles": 107390,
+  "triangles": 3513,
+  "sourceBytes": 1379216,
+  "bytes": 75888,
+  "depthMatch": 0.879
+ },
+ {
+  "name": "paint_supplies_brush_a09",
+  "group": "hobby",
+  "sourceTriangles": 106808,
+  "triangles": 2161,
+  "sourceBytes": 1370156,
+  "bytes": 40416,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "paint_supplies_brush_a10",
+  "group": "hobby",
+  "sourceTriangles": 120207,
+  "triangles": 1477,
+  "sourceBytes": 1537664,
+  "bytes": 28140,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "paint_supplies_brush_a11",
+  "group": "hobby",
+  "sourceTriangles": 141572,
+  "triangles": 2382,
+  "sourceBytes": 1677088,
+  "bytes": 32428,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "paint_supplies_brush_a12",
+  "group": "hobby",
+  "sourceTriangles": 73209,
+  "triangles": 3001,
+  "sourceBytes": 1283200,
+  "bytes": 63972,
+  "depthMatch": 0.854
+ },
+ {
+  "name": "paint_supplies_palletknife_a01",
+  "group": "hobby",
+  "sourceTriangles": 8984,
+  "triangles": 297,
+  "sourceBytes": 353160,
+  "bytes": 5500,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "paint_supplies_palletknife_a02",
+  "group": "hobby",
+  "sourceTriangles": 9088,
+  "triangles": 295,
+  "sourceBytes": 353780,
+  "bytes": 5464,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "paint_supplies_palletknife_a03",
+  "group": "hobby",
+  "sourceTriangles": 9078,
+  "triangles": 298,
+  "sourceBytes": 353812,
+  "bytes": 5400,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "paint_supplies_palletknife_a04",
+  "group": "hobby",
+  "sourceTriangles": 9476,
+  "triangles": 298,
+  "sourceBytes": 356104,
+  "bytes": 5636,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "paint_supplies_palletknife_a05",
+  "group": "hobby",
+  "sourceTriangles": 9550,
+  "triangles": 295,
+  "sourceBytes": 356224,
+  "bytes": 5376,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "paint_supplies_spraygun_a01",
+  "group": "hobby",
+  "sourceTriangles": 224300,
+  "triangles": 1887,
+  "sourceBytes": 1535124,
+  "bytes": 27204,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "paint_supplies_spraygun_b01",
+  "group": "hobby",
+  "sourceTriangles": 116472,
+  "triangles": 1821,
+  "sourceBytes": 849528,
+  "bytes": 26828,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "paint_supplies_thinner_a01",
+  "group": "hobby",
+  "sourceTriangles": 79913,
+  "triangles": 991,
+  "sourceBytes": 695840,
+  "bytes": 17524,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "stationary_pastel_blue_a01",
+  "group": "hobby",
+  "sourceTriangles": 1800,
+  "triangles": 300,
+  "sourceBytes": 325996,
+  "bytes": 4736,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "stationary_pastel_mint_a01",
+  "group": "hobby",
+  "sourceTriangles": 1382,
+  "triangles": 298,
+  "sourceBytes": 323580,
+  "bytes": 4696,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "stationary_pastel_red_a01",
+  "group": "hobby",
+  "sourceTriangles": 1334,
+  "triangles": 300,
+  "sourceBytes": 289524,
+  "bytes": 4708,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "stationary_pastel_violet_a01",
+  "group": "hobby",
+  "sourceTriangles": 1858,
+  "triangles": 298,
+  "sourceBytes": 326484,
+  "bytes": 4672,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "stationary_pastel_yellow_a01",
+  "group": "hobby",
+  "sourceTriangles": 1754,
+  "triangles": 297,
+  "sourceBytes": 292600,
+  "bytes": 4692,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "stationary_pastel_yellow_a02",
+  "group": "hobby",
+  "sourceTriangles": 1790,
+  "triangles": 300,
+  "sourceBytes": 292968,
+  "bytes": 4744,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "stationery_chalk_stick_a01",
+  "group": "hobby",
+  "sourceTriangles": 2300,
+  "triangles": 278,
+  "sourceBytes": 257420,
+  "bytes": 4472,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "stationery_chalk_stick_a02",
+  "group": "hobby",
+  "sourceTriangles": 2008,
+  "triangles": 278,
+  "sourceBytes": 255384,
+  "bytes": 4472,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "stationery_chalk_stick_a03",
+  "group": "hobby",
+  "sourceTriangles": 998,
+  "triangles": 300,
+  "sourceBytes": 249520,
+  "bytes": 4740,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "stationery_chalk_stick_a04",
+  "group": "hobby",
+  "sourceTriangles": 1842,
+  "triangles": 278,
+  "sourceBytes": 268512,
+  "bytes": 4472,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "stationery_chalk_stick_a05",
+  "group": "hobby",
+  "sourceTriangles": 1342,
+  "triangles": 287,
+  "sourceBytes": 264372,
+  "bytes": 4592,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "stationery_chalk_stick_a06",
+  "group": "hobby",
+  "sourceTriangles": 1478,
+  "triangles": 295,
+  "sourceBytes": 265256,
+  "bytes": 4688,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "stationery_marker_alcohol_box_a01",
+  "group": "hobby",
+  "sourceTriangles": 67408,
+  "triangles": 443,
+  "sourceBytes": 473144,
+  "bytes": 6784,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "stationery_marker_alcohol_burntSienna_a01",
+  "group": "hobby",
+  "sourceTriangles": 53502,
+  "triangles": 372,
+  "sourceBytes": 464956,
+  "bytes": 6180,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "stationery_marker_alcohol_chromeOrange_a01",
+  "group": "hobby",
+  "sourceTriangles": 53528,
+  "triangles": 393,
+  "sourceBytes": 465164,
+  "bytes": 6440,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "stationery_marker_alcohol_lemonYellow_a01",
+  "group": "hobby",
+  "sourceTriangles": 53518,
+  "triangles": 388,
+  "sourceBytes": 465028,
+  "bytes": 6360,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "stationery_marker_alcohol_pink_a01",
+  "group": "hobby",
+  "sourceTriangles": 53508,
+  "triangles": 384,
+  "sourceBytes": 464948,
+  "bytes": 6264,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "stationery_marker_alcohol_prussianBlue_a01",
+  "group": "hobby",
+  "sourceTriangles": 53522,
+  "triangles": 376,
+  "sourceBytes": 465028,
+  "bytes": 6180,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "stationery_marker_alcohol_ultramarine_a01",
+  "group": "hobby",
+  "sourceTriangles": 53508,
+  "triangles": 388,
+  "sourceBytes": 464884,
+  "bytes": 6336,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "stationery_marker_alcohol_vermilion_a01",
+  "group": "hobby",
+  "sourceTriangles": 53510,
+  "triangles": 371,
+  "sourceBytes": 465420,
+  "bytes": 6224,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "stationery_marker_alcohol_violet_a01",
+  "group": "hobby",
+  "sourceTriangles": 53508,
+  "triangles": 390,
+  "sourceBytes": 464960,
+  "bytes": 6312,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "stationery_marker_alcohol_yellowGreen_a01",
+  "group": "hobby",
+  "sourceTriangles": 53514,
+  "triangles": 382,
+  "sourceBytes": 464944,
+  "bytes": 6288,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "stationery_marker_thin_blue_a01",
+  "group": "hobby",
+  "sourceTriangles": 81158,
+  "triangles": 282,
+  "sourceBytes": 637092,
+  "bytes": 5300,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "stationery_marker_thin_green_a01",
+  "group": "hobby",
+  "sourceTriangles": 81142,
+  "triangles": 460,
+  "sourceBytes": 630448,
+  "bytes": 7664,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "stationery_marker_thin_peach_a01",
+  "group": "hobby",
+  "sourceTriangles": 81294,
+  "triangles": 457,
+  "sourceBytes": 631024,
+  "bytes": 7756,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "stationery_marker_thin_pink_a01",
+  "group": "hobby",
+  "sourceTriangles": 81206,
+  "triangles": 285,
+  "sourceBytes": 636528,
+  "bytes": 5428,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "stationery_pen_metal_a01",
+  "group": "hobby",
+  "sourceTriangles": 31966,
+  "triangles": 467,
+  "sourceBytes": 309368,
+  "bytes": 8040,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "stationery_pen_plastic_a01",
+  "group": "hobby",
+  "sourceTriangles": 79518,
+  "triangles": 669,
+  "sourceBytes": 510972,
+  "bytes": 9820,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "stationery_pencil_watercolor_azure_a01",
+  "group": "hobby",
+  "sourceTriangles": 1920,
+  "triangles": 300,
+  "sourceBytes": 135956,
+  "bytes": 5228,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "stationery_pencil_watercolor_black_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 135916,
+  "bytes": 5228,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "stationery_pencil_watercolor_burntSienna_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 136152,
+  "bytes": 5036,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "stationery_pencil_watercolor_grassGreen_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 136104,
+  "bytes": 5084,
+  "depthMatch": 0.989
+ },
+ {
+  "name": "stationery_pencil_watercolor_lushGreen_a01",
+  "group": "hobby",
+  "sourceTriangles": 1892,
+  "triangles": 298,
+  "sourceBytes": 135536,
+  "bytes": 5356,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "stationery_pencil_watercolor_orange_a01",
+  "group": "hobby",
+  "sourceTriangles": 1892,
+  "triangles": 299,
+  "sourceBytes": 141256,
+  "bytes": 5356,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "stationery_pencil_watercolor_plum_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 135908,
+  "bytes": 5180,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "stationery_pencil_watercolor_red_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 141880,
+  "bytes": 5368,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "stationery_pencil_watercolor_softPeach_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 141848,
+  "bytes": 4940,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "stationery_pencil_watercolor_trueBlue_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 141848,
+  "bytes": 5252,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "stationery_pencil_watercolor_white_a01",
+  "group": "hobby",
+  "sourceTriangles": 1952,
+  "triangles": 300,
+  "sourceBytes": 141652,
+  "bytes": 4880,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "stationery_pencil_watercolor_yellow_a01",
+  "group": "hobby",
+  "sourceTriangles": 1920,
+  "triangles": 300,
+  "sourceBytes": 141684,
+  "bytes": 5296,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "stationery_tacks_cork_a02",
+  "group": "hobby",
+  "sourceTriangles": 49486,
+  "triangles": 1000,
+  "sourceBytes": 784572,
+  "bytes": 13856,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "stationery_tacks_cork_a03",
+  "group": "hobby",
+  "sourceTriangles": 49484,
+  "triangles": 1000,
+  "sourceBytes": 784372,
+  "bytes": 13988,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "tape_clear_a01",
+  "group": "hobby",
+  "sourceTriangles": 2816,
+  "triangles": 1120,
+  "sourceBytes": 240064,
+  "bytes": 20200,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "tape_clear_a02",
+  "group": "hobby",
+  "sourceTriangles": 1826,
+  "triangles": 729,
+  "sourceBytes": 234876,
+  "bytes": 14636,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "tape_dispenser_a02",
+  "group": "hobby",
+  "sourceTriangles": 28146,
+  "triangles": 4296,
+  "sourceBytes": 478236,
+  "bytes": 61256,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "tape_dispenser_a03",
+  "group": "hobby",
+  "sourceTriangles": 28146,
+  "triangles": 3126,
+  "sourceBytes": 478168,
+  "bytes": 45060,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "toy_marble_a01",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 500,
+  "sourceBytes": 61852,
+  "bytes": 7128,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "toy_marble_a02",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 500,
+  "sourceBytes": 36648,
+  "bytes": 7248,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "toy_marble_a03",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 999,
+  "sourceBytes": 197400,
+  "bytes": 14636,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "toy_marble_a04",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 500,
+  "sourceBytes": 35912,
+  "bytes": 7332,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "toy_marble_a05",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 999,
+  "sourceBytes": 100072,
+  "bytes": 13268,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "toy_marble_a06",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 499,
+  "sourceBytes": 53840,
+  "bytes": 7460,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "toy_marble_a07",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 500,
+  "sourceBytes": 53248,
+  "bytes": 7704,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "toy_marble_a08",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 996,
+  "sourceBytes": 58864,
+  "bytes": 14772,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "toy_marble_a09",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 999,
+  "sourceBytes": 86464,
+  "bytes": 14468,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "toy_marble_a10",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 1000,
+  "sourceBytes": 73624,
+  "bytes": 14172,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "toy_marble_a11",
+  "group": "hobby",
+  "sourceTriangles": 2000,
+  "triangles": 500,
+  "sourceBytes": 62224,
+  "bytes": 7416,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "utensils_scissors_a01",
+  "group": "hobby",
+  "sourceTriangles": 15154,
+  "triangles": 1952,
+  "sourceBytes": 134360,
+  "bytes": 25648,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "utensils_scissors_b01",
+  "group": "hobby",
+  "sourceTriangles": 21429,
+  "triangles": 914,
+  "sourceBytes": 167496,
+  "bytes": 13512,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "utensils_scissors_c01",
+  "group": "hobby",
+  "sourceTriangles": 14116,
+  "triangles": 996,
+  "sourceBytes": 119924,
+  "bytes": 13964,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "utensils_scissors_e01",
+  "group": "hobby",
+  "sourceTriangles": 58648,
+  "triangles": 974,
+  "sourceBytes": 300672,
+  "bytes": 14292,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "utensils_scissors_f01",
+  "group": "hobby",
+  "sourceTriangles": 18246,
+  "triangles": 952,
+  "sourceBytes": 170508,
+  "bytes": 14508,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "utensils_scissors_g01",
+  "group": "hobby",
+  "sourceTriangles": 14352,
+  "triangles": 996,
+  "sourceBytes": 120876,
+  "bytes": 13788,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "utensils_scissors_h01",
+  "group": "hobby",
+  "sourceTriangles": 20516,
+  "triangles": 1000,
+  "sourceBytes": 154544,
+  "bytes": 14140,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "utensils_scissors_i01",
+  "group": "hobby",
+  "sourceTriangles": 16916,
+  "triangles": 483,
+  "sourceBytes": 133156,
+  "bytes": 7752,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "utensils_scissors_j01",
+  "group": "hobby",
+  "sourceTriangles": 9387,
+  "triangles": 996,
+  "sourceBytes": 126388,
+  "bytes": 13956,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "utensils_scissors_k01",
+  "group": "hobby",
+  "sourceTriangles": 24598,
+  "triangles": 1842,
+  "sourceBytes": 174028,
+  "bytes": 28996,
+  "depthMatch": 0.985
  }
 ]

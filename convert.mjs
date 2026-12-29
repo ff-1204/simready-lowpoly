@@ -13,7 +13,7 @@ async function load(f){ // 모든 부품을 한 좌표계로 합치고 (위치, 
   const getMat=async m=>{if(mi.has(m))return mi.get(m);const o={f:m?m.getBaseColorFactor():[1,1,1,1],glass:!!m?.getExtension('KHR_materials_transmission')||m?.getAlphaMode()==='BLEND'};
     const t=m?.getBaseColorTexture();if(t){const r=await sharp(t.getImage()).removeAlpha().raw().toBuffer({resolveWithObject:true});o.t=r.data;o.w=r.info.width;o.h=r.info.height;const x=m.getBaseColorTextureInfo().getExtension('KHR_texture_transform');if(x)o.x=[x.getOffset(),x.getScale(),x.getRotation()]}
     o.metal=m?.getMetallicFactor()??0;o.rough=m?.getRoughnessFactor()??.8;o.trans=m?.getExtension('KHR_materials_transmission')?.getTransmissionFactor()??.6;
-    const mr=m?.getMetallicRoughnessTexture();if(mr){const q=(await sharp(mr.getImage()).removeAlpha().stats()).channels;o.rough*=q[1].mean/255;o.metal*=q[2].mean/255}
+    const mr=m?.getMetallicRoughnessTexture();if(mr){const q=(await sharp(mr.getImage()).removeAlpha().stats()).channels;if(q[2].stdev>40&&o.metal>0){const r=await sharp(mr.getImage()).removeAlpha().raw().toBuffer({resolveWithObject:true});o.mr={t:r.data,w:r.info.width,h:r.info.height,x:o.x,f:[1,1,1]}}o.rough*=q[1].mean/255;o.metal*=q[2].mean/255}
     if(o.glass){o.shell=true;if(o.trans<=.6&&m.getAlphaMode()!=="BLEND")o.glass=false}
     mats.push(o);mi.set(m,mats.length-1);return mats.length-1};
   const tris=[]; // 삼각형별 uv, 재질
@@ -86,17 +86,22 @@ function compact(g,seen){const {idx,uv}=g,ni=[],nu=[];for(let t=0;t<seen.length;
 function sample(o,u,v){let c=[o.f[0],o.f[1],o.f[2]];if(o.t){if(o.x){const [of,sc,r]=o.x;const a=u*sc[0],b=v*sc[1];u=Math.cos(r)*a+Math.sin(r)*b+of[0];v=-Math.sin(r)*a+Math.cos(r)*b+of[1]}
   const x=Math.min(o.w-1,((u%1+1)%1*o.w)|0),y=Math.min(o.h-1,((v%1+1)%1*o.h)|0),i=(y*o.w+x)*3;c=c.map((f,k)=>f*LUT[o.t[i+k]])}return c}
 
+const texel=(o,u,v,k)=>{if(o.x){const [of,sc,r]=o.x,a=u*sc[0],b=v*sc[1];u=Math.cos(r)*a+Math.sin(r)*b+of[0];v=-Math.sin(r)*a+Math.cos(r)*b+of[1]}return o.t[(Math.min(o.h-1,((v%1+1)%1*o.h)|0)*o.w+Math.min(o.w-1,((u%1+1)%1*o.w)|0))*3+k]/255};
 const enc=c=>c.map(v=>Math.sqrt(Math.max(0,Math.min(1,v)))); // 눈에 보이는 밝기에 가깝게
 function surface(g,lo,hi){ // 원본의 보이는 표면에서 색과 방향을 뽑아 격자에 담는다
   const N=200000,nt=g.idx.length/3,p=g.pos,R=Math.hypot(...hi.map((h,k)=>h-lo[k]))/2,cell=R*.035,cum=new Float64Array(nt),nor=new Float32Array(nt*3);let tot=0;
   for(let t=0;t<nt;t++){const [a,b,c]=[g.idx[t*3]*3,g.idx[t*3+1]*3,g.idx[t*3+2]*3],n=cross(p,a,b,c),l=Math.hypot(...n);for(let k=0;k<3;k++)nor[t*3+k]=n[k]/(l||1);tot+=l;cum[t]=tot}
-  const P=new Float32Array(N*3),C=new Float32Array(N*3),T=new Int32Array(N),grid=new Map(),mean=new Map();let seed=1,t=0;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const P=new Float32Array(N*3),C=new Float32Array(N*3),T=new Int32Array(N),MT=new Float32Array(N),grid=new Map(),mean=new Map();let seed=1,t=0;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
   const key=(m,x,y,z)=>((m*512+x)*512+y)*512+z,cl=(v,k)=>Math.floor((v-lo[k])/cell)+8;
   for(let i=0;i<N;i++){const r=(i+rnd())/N*tot;while(t<nt-1&&cum[t]<r)t++;let a=rnd(),b=rnd();if(a+b>1){a=1-a;b=1-b}const w=[1-a-b,a,b];let u=0,v=0;
     for(let k=0;k<3;k++){const V=g.idx[t*3+k]*3;for(let j=0;j<3;j++)P[i*3+j]+=p[V+j]*w[k];u+=g.uv[t*6+k*2]*w[k];v+=g.uv[t*6+k*2+1]*w[k]}
-    const m=g.mat[g.idx[t*3]],c=sample(g.mats[m],u,v);C.set(c,i*3);T[i]=t;const k=key(m,cl(P[i*3],0),cl(P[i*3+1],1),cl(P[i*3+2],2));let q=grid.get(k);q?q.push(i):grid.set(k,[i]);const o=mean.get(m)??mean.set(m,[0,0,0,0]).get(m);for(let j=0;j<3;j++)o[j]+=c[j];o[3]++}
+    const m=g.mat[g.idx[t*3]],c=sample(g.mats[m],u,v);C.set(c,i*3);T[i]=t;MT[i]=g.mats[m].mr?texel(g.mats[m].mr,u,v,2):+(g.mats[m].metal>.5);const k=key(m,cl(P[i*3],0),cl(P[i*3+1],1),cl(P[i*3+2],2));let q=grid.get(k);q?q.push(i):grid.set(k,[i]);const o=mean.get(m)??mean.set(m,[0,0,0,0]).get(m);for(let j=0;j<3;j++)o[j]+=c[j];o[3]++}
   // q 근처(반지름 r)에서 같은 재질, 같은 방향을 본 색의 평균
-  return {cell,has(m,q,n,rr){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++)for(const e of grid.get(key(m,i,j,k))??[])if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2<=rr*rr&&Math.abs(nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2])>.3)return true;return false},at(m,q,n,r=cell){for(const rr of [r,cell*2,cell*5]){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2),s=[0,0,0,0],any=[0,0,0,0];
+  return {cell,
+    metal(m,q,n){for(const rr of [cell,cell*2,cell*5]){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);let a=0,c=0;for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++)for(const e of grid.get(key(m,i,j,k))??[])if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2<=rr*rr&&nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2]>.3){a+=MT[e];c++}if(c>=3)return a/c>.5}return g.mats[m].metal>.5},
+    // 유리 재질 m의 바로 뒤에 어두운 면이 붙어 있는 비율 (화면 유리인지 본다)
+    dark(m){const op=[...new Set(g.mat)].filter(k=>!g.mats[k].glass),L=[];for(let i=0;i<N;i++)if(g.mat[g.idx[T[i]*3]]===m)L.push(i);if(!L.length)return 0;let n=0,d=0;for(let s=0;s<L.length;s+=Math.max(1,L.length>>9)){const i=L[s],x=cl(P[i*3],0),y=cl(P[i*3+1],1),z=cl(P[i*3+2],2);let a=0,c=0;for(const k of op)for(let u=-1;u<=1;u++)for(let v=-1;v<=1;v++)for(let w=-1;w<=1;w++)for(const e of grid.get(key(k,x+u,y+v,z+w))??[]){a+=.3*C[e*3]+.59*C[e*3+1]+.11*C[e*3+2];c++}n++;if(c>=3&&a/c<.12)d++}return d/n},
+    has(m,q,n,rr){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2);for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++)for(const e of grid.get(key(m,i,j,k))??[])if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2<=rr*rr&&Math.abs(nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2])>.3)return true;return false},at(m,q,n,r=cell){for(const rr of [r,cell*2,cell*5]){const h=Math.ceil(rr/cell),x=cl(q[0],0),y=cl(q[1],1),z=cl(q[2],2),s=[0,0,0,0],any=[0,0,0,0];
       for(let i=x-h;i<=x+h;i++)for(let j=y-h;j<=y+h;j++)for(let k=z-h;k<=z+h;k++){const L=grid.get(key(m,i,j,k));if(L)for(const e of L){if((P[e*3]-q[0])**2+(P[e*3+1]-q[1])**2+(P[e*3+2]-q[2])**2>rr*rr)continue;const o=!n||nor[T[e]*3]*n[0]+nor[T[e]*3+1]*n[1]+nor[T[e]*3+2]*n[2]>.3?s:any;o[0]+=C[e*3];o[1]+=C[e*3+1];o[2]+=C[e*3+2];o[3]++}}
       const o=s[3]>=3?s:(rr>cell*4&&any[3]?any:null);if(o)return [o[0]/o[3],o[1]/o[3],o[2]/o[3]]}
     const o=mean.get(m);return o?[o[0]/o[3],o[1]/o[3],o[2]/o[3]]:g.mats[m].f.slice(0,3)}}}
@@ -114,13 +119,13 @@ function paint(g,sim,sf){ // 면의 모서리마다 색을 정하고, 색이 비
     for(const k of cl){const id=mat.length;mat.push(g.mat[v]);pos.push(p[v*3],p[v*3+1],p[v*3+2]);cols.set(id,k.s.map(x=>x/k.l.length));for(const i of k.l)out[i]=id}}
   return {g:{...g,pos:Float32Array.from(pos),mat:Int32Array.from(mat)},sim:out,cols,cfit:1-bad/(area||1)}}
 
-function writeGLB(f,g,sim,cols,lo,hi){ // 좌표 int16, 색 uint8, 번호 uint16, 법선과 텍스처 없음
-  const sc=Math.max(...hi.map((h,k)=>h-lo[k]))/2,ce=hi.map((h,k)=>(h+lo[k])/2);const re=new Map(),order=[];const groups=[[],[],[]],kind=o=>o.glass?2:o.metal>.5?1:0,used=[new Set,new Set,new Set];
-  for(let t=0;t<sim.length;t+=3){const o=g.mats[g.mat[sim[t]]];used[kind(o)].add(o);groups[kind(o)].push(sim[t],sim[t+1],sim[t+2])}
+function writeGLB(f,g,sim,cols,lo,hi,sf){ // 좌표 int16, 색 uint8, 번호 uint16, 법선과 텍스처 없음
+  const sc=Math.max(...hi.map((h,k)=>h-lo[k]))/2,ce=hi.map((h,k)=>(h+lo[k])/2);const re=new Map(),order=[];const groups=[[],[],[]],kind=t=>{const m=g.mat[sim[t]],o=g.mats[m];if(o.glass)return 2;if(!o.mr)return o.metal>.5?1:0;const V=[0,1,2].map(k=>sim[t+k]*3),n=cross(g.pos,...V),l=Math.hypot(...n)||1;return sf.metal(m,[0,1,2].map(k=>(g.pos[V[0]+k]+g.pos[V[1]+k]+g.pos[V[2]+k])/3),n.map(x=>x/l))?1:0},screen=new Map(),used=[new Set,new Set,new Set];
+  for(let t=0;t<sim.length;t+=3){const o=g.mats[g.mat[sim[t]]];const k=kind(t);used[k].add(o);groups[k].push(sim[t],sim[t+1],sim[t+2])}
   for(const G of groups)for(const v of G)if(!re.has(v)){re.set(v,order.length);order.push(v)}
   const nv=order.length,vb=Buffer.alloc(nv*12),mn=[32767,32767,32767],mx=[-32767,-32767,-32767];
-  // 맑은 유리는 옅고 어둡게 두어, 뒤의 검은 화면이 하얗게 뜨지 않게 한다
-  const clear=v=>{const o=g.mats[g.mat[v]],c=cols.get(v);return o.glass?o.trans*(.3*c[0]+.59*c[1]+.11*c[2]):0},dim=v=>1-.65*clear(v);
+  // 검은 화면 앞의 유리만 어둡게 두어 하얗게 뜨지 않게 한다
+  const clear=v=>{const o=g.mats[g.mat[v]],c=cols.get(v);return o.glass?o.trans*(.3*c[0]+.59*c[1]+.11*c[2]):0},dim=v=>{const m=g.mat[v];if(!screen.has(m))screen.set(m,sf.dark(m)>.6);return screen.get(m)?1-.65*clear(v):1};
   // 유리: 흰 배경에서는 원래 색, 어두운 배경에서는 어둡게 보이도록 투명도와 색을 나눈다
   const tint=new Map();for(const v of order)if(g.mats[g.mat[v]].glass){const c=cols.get(v).map(x=>Math.max(0,Math.min(1,x))),a=Math.max(.18,1-g.mats[g.mat[v]].trans*Math.min(...c)),d=dim(v);tint.set(v,{a,c:c.map(x=>Math.max(0,(x-1+a)/a)*d)})}
   order.forEach((v,i)=>{for(let k=0;k<3;k++){const q=Math.round(Math.max(-1,Math.min(1,(g.pos[v*3+k]-ce[k])/sc))*32767);vb.writeInt16LE(q,i*12+k*2);mn[k]=Math.min(mn[k],q);mx[k]=Math.max(mx[k],q);vb[i*12+8+k]=Math.round(Math.max(0,Math.min(1,(tint.get(v)?.c??cols.get(v))[k]))*255)}vb[i*12+11]=Math.round((tint.get(v)?.a??1)*255)});
@@ -156,7 +161,7 @@ for(const f of fs.readdirSync(IN).filter(f=>f.endsWith('.glb')&&(!only||only.has
     // 유리나 거의 겹친 면이 있으면 조금만 줄여도 안쪽 면이 뚫고 나오므로 모양 기준을 높인다
     const layered=rfit<LAYERED||g.mats.some((o,i)=>o.glass&&usedM.has(i));if(!ALL&&tier>=RAW)break;if(!ALL&&(!process.env.BIG||fit>=MINIOU||tier===TIERS.at(-1))&&(!layered||fit>=LAYERFIT||tier>=LAYERTIER)&&(pt.cfit>=MINCOL||tier>=COLTIER))break}
   if(ALL){console.log(f,log.join('  '));continue}
-    const r=writeGLB(path.join(OUT,f),pt.g,pt.sim,pt.cols,lo,hi);
-  const x={name:f.slice(0,-4),srcTris:raw.idx.length/3,visTris:src.idx.length/3,target:tier,tris:sim.length/3,err:+err.toFixed(4),fit:+fit.toFixed(3),cfit:+pt.cfit.toFixed(3),rfit:+rfit.toFixed(3),src:fs.statSync(path.join(IN,f)).size,...r,sec:(Date.now()-t0)/1e3};rep.push(x);console.log(JSON.stringify(x))}catch(e){console.log('FAIL',f,e.message)}}
+    const r=writeGLB(path.join(OUT,f),pt.g,pt.sim,pt.cols,lo,hi,sf);
+  const x={name:f.slice(0,-4),srcTris:raw.idx.length/3,visTris:src.idx.length/3,target:tier,tris:sim.length/3,err:+err.toFixed(4),fit:+fit.toFixed(3),cfit:+pt.cfit.toFixed(3),rfit:+rfit.toFixed(3),src:fs.statSync(path.join(IN,f)).size,...r,sec:(Date.now()-t0)/1e3};rep.push(x);fs.writeFileSync(path.join(OUT,REP),JSON.stringify(rep,null,1));console.log(JSON.stringify(x))}catch(e){console.log('FAIL',f,e.message)}}
 fs.writeFileSync(path.join(OUT,REP),JSON.stringify(rep,null,1));
 const s=k=>rep.reduce((a,b)=>a+b[k],0);console.log('SUM',s('src'),s('bytes'),s('gz'),s('json'));
