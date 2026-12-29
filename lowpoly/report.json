@@ -10512,13 +10512,3631 @@
   "depthMatch": 0.899
  },
  {
+  "name": "airSystem_compressor_a01",
+  "group": "tools",
+  "sourceTriangles": 426727,
+  "triangles": 5568,
+  "sourceBytes": 3697780,
+  "bytes": 73132,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "airSystem_compressor_b01",
+  "group": "tools",
+  "sourceTriangles": 194923,
+  "triangles": 3760,
+  "sourceBytes": 1467744,
+  "bytes": 51716,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "airSystem_compressor_c01",
+  "group": "tools",
+  "sourceTriangles": 201288,
+  "triangles": 2609,
+  "sourceBytes": 1718252,
+  "bytes": 34444,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "airSystem_compressor_d01",
+  "group": "tools",
+  "sourceTriangles": 243092,
+  "triangles": 5650,
+  "sourceBytes": 1762952,
+  "bytes": 71456,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "consumable_absorbent_pad_stack_a01",
+  "group": "tools",
+  "sourceTriangles": 481845,
+  "triangles": 4563,
+  "sourceBytes": 2919924,
+  "bytes": 65592,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "consumable_absorbent_roll_b01",
+  "group": "tools",
+  "sourceTriangles": 114296,
+  "triangles": 4407,
+  "sourceBytes": 1653300,
+  "bytes": 87748,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "consumable_additive_dpf_cleaner_a01",
+  "group": "tools",
+  "sourceTriangles": 55544,
+  "triangles": 1686,
+  "sourceBytes": 406740,
+  "bytes": 22900,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "consumable_additive_egr_cleaner_a01",
+  "group": "tools",
+  "sourceTriangles": 77998,
+  "triangles": 1591,
+  "sourceBytes": 512952,
+  "bytes": 23868,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "consumable_additive_oil_smoke_stop_a01",
+  "group": "tools",
+  "sourceTriangles": 56980,
+  "triangles": 1596,
+  "sourceBytes": 418580,
+  "bytes": 22504,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "consumable_air_filter_cylindrical_a01",
+  "group": "tools",
+  "sourceTriangles": 330202,
+  "triangles": 28913,
+  "sourceBytes": 3483916,
+  "bytes": 348964,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "consumable_air_filter_engine_a01",
+  "group": "tools",
+  "sourceTriangles": 436856,
+  "triangles": 3469,
+  "sourceBytes": 3089680,
+  "bytes": 45964,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "consumable_air_filter_engine_b01",
+  "group": "tools",
+  "sourceTriangles": 212448,
+  "triangles": 2686,
+  "sourceBytes": 1707756,
+  "bytes": 35288,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "consumable_antifreeze_coolant_a01",
+  "group": "tools",
+  "sourceTriangles": 89617,
+  "triangles": 999,
+  "sourceBytes": 525788,
+  "bytes": 14124,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "consumable_antifreeze_diesel_engine_a01",
+  "group": "tools",
+  "sourceTriangles": 34810,
+  "triangles": 1053,
+  "sourceBytes": 310900,
+  "bytes": 17736,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "consumable_bearing_ball_a01",
+  "group": "tools",
+  "sourceTriangles": 14124,
+  "triangles": 2553,
+  "sourceBytes": 215460,
+  "bytes": 36608,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "consumable_bearing_ball_b01",
+  "group": "tools",
+  "sourceTriangles": 14032,
+  "triangles": 2559,
+  "sourceBytes": 214112,
+  "bytes": 36376,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "consumable_bearing_ball_c01",
+  "group": "tools",
+  "sourceTriangles": 13252,
+  "triangles": 3249,
+  "sourceBytes": 212672,
+  "bytes": 45740,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "consumable_bearing_ball_d01",
+  "group": "tools",
+  "sourceTriangles": 7292,
+  "triangles": 1556,
+  "sourceBytes": 175296,
+  "bytes": 21900,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "consumable_belt_serpentine_a01",
+  "group": "tools",
+  "sourceTriangles": 72184,
+  "triangles": 1999,
+  "sourceBytes": 656640,
+  "bytes": 25116,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "consumable_belt_timing_a01",
+  "group": "tools",
+  "sourceTriangles": 65648,
+  "triangles": 2000,
+  "sourceBytes": 397576,
+  "bytes": 25080,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "consumable_belt_timing_packaged_a01",
+  "group": "tools",
+  "sourceTriangles": 38222,
+  "triangles": 871,
+  "sourceBytes": 462460,
+  "bytes": 12160,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "consumable_brake_fluid_a01",
+  "group": "tools",
+  "sourceTriangles": 56968,
+  "triangles": 493,
+  "sourceBytes": 461928,
+  "bytes": 7756,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "consumable_cabin_filter_carbon_a01",
+  "group": "tools",
+  "sourceTriangles": 180014,
+  "triangles": 1880,
+  "sourceBytes": 1367352,
+  "bytes": 24548,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "consumable_cabin_filter_enhanced_a01",
+  "group": "tools",
+  "sourceTriangles": 300640,
+  "triangles": 2750,
+  "sourceBytes": 2124992,
+  "bytes": 35672,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "consumable_cup_paper_a01",
+  "group": "tools",
+  "sourceTriangles": 30844,
+  "triangles": 937,
+  "sourceBytes": 461756,
+  "bytes": 12712,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "consumable_differential_axle_oil_a01",
+  "group": "tools",
+  "sourceTriangles": 19703,
+  "triangles": 2908,
+  "sourceBytes": 263704,
+  "bytes": 37656,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "consumable_fuel_filter_canister_a01",
+  "group": "tools",
+  "sourceTriangles": 86208,
+  "triangles": 1748,
+  "sourceBytes": 543600,
+  "bytes": 27108,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "consumable_fuse_mega_orange_a01",
+  "group": "tools",
+  "sourceTriangles": 19240,
+  "triangles": 991,
+  "sourceBytes": 219788,
+  "bytes": 14888,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "consumable_fuse_micro_green_a01",
+  "group": "tools",
+  "sourceTriangles": 20496,
+  "triangles": 962,
+  "sourceBytes": 224536,
+  "bytes": 13820,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "consumable_fuse_midi_white_a01",
+  "group": "tools",
+  "sourceTriangles": 20296,
+  "triangles": 995,
+  "sourceBytes": 221240,
+  "bytes": 14044,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "consumable_fuse_midi_yellow_a01",
+  "group": "tools",
+  "sourceTriangles": 8490,
+  "triangles": 312,
+  "sourceBytes": 205804,
+  "bytes": 5508,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "consumable_fuse_mini_yellow_a01",
+  "group": "tools",
+  "sourceTriangles": 35848,
+  "triangles": 959,
+  "sourceBytes": 337896,
+  "bytes": 14596,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "consumable_fuse_relay_a01",
+  "group": "tools",
+  "sourceTriangles": 58964,
+  "triangles": 764,
+  "sourceBytes": 601236,
+  "bytes": 12688,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "consumable_grease_a01",
+  "group": "tools",
+  "sourceTriangles": 20118,
+  "triangles": 2954,
+  "sourceBytes": 336328,
+  "bytes": 39536,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "consumable_hose_coolant_a01",
+  "group": "tools",
+  "sourceTriangles": 18174,
+  "triangles": 963,
+  "sourceBytes": 258352,
+  "bytes": 14040,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "consumable_hose_coolant_a02",
+  "group": "tools",
+  "sourceTriangles": 24194,
+  "triangles": 888,
+  "sourceBytes": 286536,
+  "bytes": 13792,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "consumable_hose_fuel_a01",
+  "group": "tools",
+  "sourceTriangles": 30726,
+  "triangles": 1360,
+  "sourceBytes": 325268,
+  "bytes": 20200,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "consumable_hose_fuel_a02",
+  "group": "tools",
+  "sourceTriangles": 4752,
+  "triangles": 390,
+  "sourceBytes": 176936,
+  "bytes": 6192,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "consumable_hose_hydraulic_a01",
+  "group": "tools",
+  "sourceTriangles": 13800,
+  "triangles": 834,
+  "sourceBytes": 231084,
+  "bytes": 13076,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "consumable_hose_hydraulic_a02",
+  "group": "tools",
+  "sourceTriangles": 38270,
+  "triangles": 894,
+  "sourceBytes": 353764,
+  "bytes": 14464,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "consumable_hose_hydraulic_a03",
+  "group": "tools",
+  "sourceTriangles": 14568,
+  "triangles": 940,
+  "sourceBytes": 239892,
+  "bytes": 14020,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "consumable_hose_shaped_a01",
+  "group": "tools",
+  "sourceTriangles": 23764,
+  "triangles": 1381,
+  "sourceBytes": 282384,
+  "bytes": 20832,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "consumable_hose_shaped_a02",
+  "group": "tools",
+  "sourceTriangles": 7056,
+  "triangles": 1754,
+  "sourceBytes": 190892,
+  "bytes": 25308,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "consumable_hydraulic_fluid_a01",
+  "group": "tools",
+  "sourceTriangles": 21628,
+  "triangles": 7854,
+  "sourceBytes": 419920,
+  "bytes": 96656,
+  "depthMatch": 1
+ },
+ {
+  "name": "consumable_lubricant_antiSeize_a01",
+  "group": "tools",
+  "sourceTriangles": 138610,
+  "triangles": 7349,
+  "sourceBytes": 900456,
+  "bytes": 95044,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "consumable_lubricant_grease_red_tacky_a01",
+  "group": "tools",
+  "sourceTriangles": 41962,
+  "triangles": 1713,
+  "sourceBytes": 379916,
+  "bytes": 26772,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "consumable_lubricant_grease_white_lithium_a01",
+  "group": "tools",
+  "sourceTriangles": 22464,
+  "triangles": 1408,
+  "sourceBytes": 279108,
+  "bytes": 22532,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "consumable_lubricant_oil_multi_purpose_a01",
+  "group": "tools",
+  "sourceTriangles": 16527,
+  "triangles": 1862,
+  "sourceBytes": 243672,
+  "bytes": 28268,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "consumable_lubricant_silicone_super_lube_a01",
+  "group": "tools",
+  "sourceTriangles": 99010,
+  "triangles": 1150,
+  "sourceBytes": 694096,
+  "bytes": 17508,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "consumable_lubricant_silicone_wd40_a01",
+  "group": "tools",
+  "sourceTriangles": 19668,
+  "triangles": 975,
+  "sourceBytes": 259936,
+  "bytes": 15680,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "consumable_microfiber_towel_folded_large_a01",
+  "group": "tools",
+  "sourceTriangles": 888832,
+  "triangles": 1323,
+  "sourceBytes": 5877028,
+  "bytes": 17804,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "consumable_microfiber_towel_folded_large_b01",
+  "group": "tools",
+  "sourceTriangles": 888832,
+  "triangles": 1910,
+  "sourceBytes": 6203364,
+  "bytes": 25404,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "consumable_microfiber_towel_folded_small_b01",
+  "group": "tools",
+  "sourceTriangles": 888748,
+  "triangles": 3223,
+  "sourceBytes": 6349364,
+  "bytes": 42428,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "consumable_microfiber_towel_stack_folded_a01",
+  "group": "tools",
+  "sourceTriangles": 1176086,
+  "triangles": 6955,
+  "sourceBytes": 9088456,
+  "bytes": 90740,
+  "depthMatch": 0.926
+ },
+ {
+  "name": "consumable_microfiber_towel_wrinkled_b01",
+  "group": "tools",
+  "sourceTriangles": 888832,
+  "triangles": 2516,
+  "sourceBytes": 6570992,
+  "bytes": 32852,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "consumable_microfiber_towel_wrinkled_c01",
+  "group": "tools",
+  "sourceTriangles": 888832,
+  "triangles": 4318,
+  "sourceBytes": 6603224,
+  "bytes": 56072,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "consumable_microfiber_towel_wrinkled_d01",
+  "group": "tools",
+  "sourceTriangles": 888832,
+  "triangles": 5535,
+  "sourceBytes": 6614568,
+  "bytes": 69448,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "consumable_paperTowel_roll_a01",
+  "group": "tools",
+  "sourceTriangles": 3764,
+  "triangles": 358,
+  "sourceBytes": 240268,
+  "bytes": 6412,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "consumable_resin_metalRepair_a01",
+  "group": "tools",
+  "sourceTriangles": 13522,
+  "triangles": 976,
+  "sourceBytes": 262296,
+  "bytes": 15476,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "consumable_sealant_seamSealer_can_a01",
+  "group": "tools",
+  "sourceTriangles": 9903,
+  "triangles": 1987,
+  "sourceBytes": 236704,
+  "bytes": 29696,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "consumable_sealant_window_a01",
+  "group": "tools",
+  "sourceTriangles": 32018,
+  "triangles": 418,
+  "sourceBytes": 362892,
+  "bytes": 7596,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "consumable_solvent_cleaner_b01",
+  "group": "tools",
+  "sourceTriangles": 98588,
+  "triangles": 1851,
+  "sourceBytes": 628500,
+  "bytes": 28440,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "consumable_spray_solvent_a01",
+  "group": "tools",
+  "sourceTriangles": 27946,
+  "triangles": 798,
+  "sourceBytes": 335452,
+  "bytes": 13944,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "consumable_sugarPacket_a01",
+  "group": "tools",
+  "sourceTriangles": 1364,
+  "triangles": 300,
+  "sourceBytes": 99140,
+  "bytes": 4908,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "consumable_threadlocker_blue_small_a01",
+  "group": "tools",
+  "sourceTriangles": 25644,
+  "triangles": 938,
+  "sourceBytes": 336704,
+  "bytes": 14176,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "consumable_threadlocker_blue_stick_a01",
+  "group": "tools",
+  "sourceTriangles": 12620,
+  "triangles": 1535,
+  "sourceBytes": 255960,
+  "bytes": 23332,
+  "depthMatch": 0.99
+ },
+ {
+  "name": "consumable_transmission_fluid_a01",
+  "group": "tools",
+  "sourceTriangles": 44606,
+  "triangles": 7638,
+  "sourceBytes": 486652,
+  "bytes": 97348,
+  "depthMatch": 0.997
+ },
+ {
+  "name": "equipment_3d_printer_a01",
+  "group": "tools",
+  "sourceTriangles": 598820,
+  "triangles": 1175,
+  "sourceBytes": 5794068,
+  "bytes": 16964,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "equipment_3d_printer_b01",
+  "group": "tools",
+  "sourceTriangles": 389954,
+  "triangles": 1149,
+  "sourceBytes": 3961676,
+  "bytes": 17000,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "equipment_airCompressor_a01",
+  "group": "tools",
+  "sourceTriangles": 529928,
+  "triangles": 18490,
+  "sourceBytes": 4353968,
+  "bytes": 238312,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "equipment_airCompressor_b01",
+  "group": "tools",
+  "sourceTriangles": 1592750,
+  "triangles": 28367,
+  "sourceBytes": 11913052,
+  "bytes": 364160,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "equipment_airDryer_a01",
+  "group": "tools",
+  "sourceTriangles": 816540,
+  "triangles": 5847,
+  "sourceBytes": 5749964,
+  "bytes": 76548,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_airDryer_b01",
+  "group": "tools",
+  "sourceTriangles": 206990,
+  "triangles": 7717,
+  "sourceBytes": 1433636,
+  "bytes": 97568,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "equipment_airDryer_c01",
+  "group": "tools",
+  "sourceTriangles": 1106754,
+  "triangles": 7597,
+  "sourceBytes": 6572960,
+  "bytes": 95784,
+  "depthMatch": 0.951
+ },
+ {
+  "name": "equipment_airHoseReel_retractable_a01",
+  "group": "tools",
+  "sourceTriangles": 384778,
+  "triangles": 6332,
+  "sourceBytes": 2911720,
+  "bytes": 84480,
+  "depthMatch": 0.957
+ },
+ {
+  "name": "equipment_airHoseReel_retractable_b01",
+  "group": "tools",
+  "sourceTriangles": 774559,
+  "triangles": 5363,
+  "sourceBytes": 5337052,
+  "bytes": 75216,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_airHoseReel_retractable_c01",
+  "group": "tools",
+  "sourceTriangles": 157542,
+  "triangles": 1537,
+  "sourceBytes": 1046316,
+  "bytes": 22016,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "equipment_alarm_siren_a01",
+  "group": "tools",
+  "sourceTriangles": 211322,
+  "triangles": 2657,
+  "sourceBytes": 1725480,
+  "bytes": 43704,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "equipment_angle_bin_cart_d01",
+  "group": "tools",
+  "sourceTriangles": 2975623,
+  "triangles": 6441,
+  "sourceBytes": 11614428,
+  "bytes": 85724,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "equipment_bench_vise_a01",
+  "group": "tools",
+  "sourceTriangles": 105692,
+  "triangles": 1613,
+  "sourceBytes": 1045824,
+  "bytes": 23820,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "equipment_bench_vise_heavy_b01",
+  "group": "tools",
+  "sourceTriangles": 189104,
+  "triangles": 2681,
+  "sourceBytes": 1684492,
+  "bytes": 36084,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "equipment_buffer_polisher_a01",
+  "group": "tools",
+  "sourceTriangles": 384936,
+  "triangles": 2583,
+  "sourceBytes": 2182272,
+  "bytes": 34680,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "equipment_buffer_polisher_b01",
+  "group": "tools",
+  "sourceTriangles": 271010,
+  "triangles": 2776,
+  "sourceBytes": 2023264,
+  "bytes": 40924,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "equipment_buffer_polisher_c01",
+  "group": "tools",
+  "sourceTriangles": 91232,
+  "triangles": 2686,
+  "sourceBytes": 840272,
+  "bytes": 34808,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "equipment_cord_reel_electric_a01",
+  "group": "tools",
+  "sourceTriangles": 122944,
+  "triangles": 2744,
+  "sourceBytes": 929528,
+  "bytes": 39984,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "equipment_diagnostic_cart_f01",
+  "group": "tools",
+  "sourceTriangles": 1403822,
+  "triangles": 2975,
+  "sourceBytes": 9077388,
+  "bytes": 35752,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "equipment_extensionCord_12v_b01",
+  "group": "tools",
+  "sourceTriangles": 266474,
+  "triangles": 3691,
+  "sourceBytes": 1465684,
+  "bytes": 46900,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "equipment_extensionCord_EV_type2_a01",
+  "group": "tools",
+  "sourceTriangles": 544100,
+  "triangles": 5317,
+  "sourceBytes": 3166536,
+  "bytes": 68456,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "equipment_extension_12v_a01",
+  "group": "tools",
+  "sourceTriangles": 93054,
+  "triangles": 6528,
+  "sourceBytes": 946168,
+  "bytes": 84008,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_hoseReel_pressureWasher_c01",
+  "group": "tools",
+  "sourceTriangles": 326838,
+  "triangles": 6443,
+  "sourceBytes": 1913336,
+  "bytes": 86100,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "equipment_hoseReel_pressureWasher_d01",
+  "group": "tools",
+  "sourceTriangles": 1254322,
+  "triangles": 4904,
+  "sourceBytes": 5964228,
+  "bytes": 68152,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "equipment_liftTable_scissorMobile_a01",
+  "group": "tools",
+  "sourceTriangles": 442666,
+  "triangles": 4669,
+  "sourceBytes": 3766848,
+  "bytes": 67188,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_machine_vise_c01",
+  "group": "tools",
+  "sourceTriangles": 161786,
+  "triangles": 1688,
+  "sourceBytes": 1199888,
+  "bytes": 24460,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "equipment_mechanic_tool_cart_g01",
+  "group": "tools",
+  "sourceTriangles": 672980,
+  "triangles": 836,
+  "sourceBytes": 4088016,
+  "bytes": 13532,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "equipment_mechanic_work_tray_cart_i01",
+  "group": "tools",
+  "sourceTriangles": 150798,
+  "triangles": 1828,
+  "sourceBytes": 1100116,
+  "bytes": 26264,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "equipment_multi_tier_bin_cart_c01",
+  "group": "tools",
+  "sourceTriangles": 345494,
+  "triangles": 5209,
+  "sourceBytes": 2612272,
+  "bytes": 67792,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_paintPressurePot_mobile_a01",
+  "group": "tools",
+  "sourceTriangles": 402499,
+  "triangles": 6517,
+  "sourceBytes": 3160768,
+  "bytes": 86844,
+  "depthMatch": 0.956
+ },
+ {
+  "name": "equipment_paintPressurePot_tank_a01",
+  "group": "tools",
+  "sourceTriangles": 202594,
+  "triangles": 2603,
+  "sourceBytes": 1714512,
+  "bytes": 35188,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_paintPumpSystem_compactTripod_a01",
+  "group": "tools",
+  "sourceTriangles": 414498,
+  "triangles": 6124,
+  "sourceBytes": 3238888,
+  "bytes": 82904,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "equipment_paintPumpSystem_mobileCart_a01",
+  "group": "tools",
+  "sourceTriangles": 483886,
+  "triangles": 6780,
+  "sourceBytes": 3773552,
+  "bytes": 89836,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "equipment_paintPumpSystem_suctionTube_a01",
+  "group": "tools",
+  "sourceTriangles": 896219,
+  "triangles": 6002,
+  "sourceBytes": 6898056,
+  "bytes": 75932,
+  "depthMatch": 0.922
+ },
+ {
+  "name": "equipment_parts_washer_cabinet_b01",
+  "group": "tools",
+  "sourceTriangles": 180314,
+  "triangles": 1761,
+  "sourceBytes": 1936320,
+  "bytes": 25100,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "equipment_parts_washer_manual_c01",
+  "group": "tools",
+  "sourceTriangles": 177286,
+  "triangles": 775,
+  "sourceBytes": 1401228,
+  "bytes": 11836,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "equipment_parts_washer_rotary_a01",
+  "group": "tools",
+  "sourceTriangles": 472348,
+  "triangles": 1489,
+  "sourceBytes": 3233248,
+  "bytes": 32176,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "equipment_powerOutlet_autoswitch_a01",
+  "group": "tools",
+  "sourceTriangles": 92062,
+  "triangles": 973,
+  "sourceBytes": 800640,
+  "bytes": 13996,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "equipment_powerOutlet_wallMount_b01",
+  "group": "tools",
+  "sourceTriangles": 80890,
+  "triangles": 697,
+  "sourceBytes": 486740,
+  "bytes": 10656,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "equipment_powerStrip_portable_c01",
+  "group": "tools",
+  "sourceTriangles": 60266,
+  "triangles": 1914,
+  "sourceBytes": 622984,
+  "bytes": 27412,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "equipment_robot_charger_a01",
+  "group": "tools",
+  "sourceTriangles": 1173434,
+  "triangles": 5626,
+  "sourceBytes": 6965956,
+  "bytes": 94092,
+  "depthMatch": 0.954
+ },
+ {
+  "name": "equipment_robot_trolley_a01",
+  "group": "tools",
+  "sourceTriangles": 3514924,
+  "triangles": 17559,
+  "sourceBytes": 19540852,
+  "bytes": 325708,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "equipment_robot_trolley_b01",
+  "group": "tools",
+  "sourceTriangles": 3650762,
+  "triangles": 32009,
+  "sourceBytes": 19379420,
+  "bytes": 555048,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "equipment_robot_trolley_c01",
+  "group": "tools",
+  "sourceTriangles": 3450422,
+  "triangles": 9981,
+  "sourceBytes": 19932272,
+  "bytes": 200360,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "equipment_rolling_service_cabinet_e01",
+  "group": "tools",
+  "sourceTriangles": 520414,
+  "triangles": 3142,
+  "sourceBytes": 4146988,
+  "bytes": 42444,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "equipment_rolling_tool_cabinet_a01",
+  "group": "tools",
+  "sourceTriangles": 495006,
+  "triangles": 2497,
+  "sourceBytes": 2975148,
+  "bytes": 35408,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "equipment_rolling_tool_cabinet_heavyDuty_b01",
+  "group": "tools",
+  "sourceTriangles": 445274,
+  "triangles": 1469,
+  "sourceBytes": 2842720,
+  "bytes": 24096,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "equipment_rolling_tool_chest_cabinet_combo_d01",
+  "group": "tools",
+  "sourceTriangles": 562723,
+  "triangles": 1577,
+  "sourceBytes": 3382700,
+  "bytes": 21332,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "equipment_rolling_workstation_cabinet_c01",
+  "group": "tools",
+  "sourceTriangles": 591871,
+  "triangles": 3256,
+  "sourceBytes": 4508952,
+  "bytes": 37824,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "equipment_sprayBooth_painting_a01",
+  "group": "tools",
+  "sourceTriangles": 995054,
+  "triangles": 3883,
+  "sourceBytes": 9939928,
+  "bytes": 55356,
+  "depthMatch": 0.945
+ },
+ {
+  "name": "equipment_sprayGunCleaningStation_dualOpen_a01",
+  "group": "tools",
+  "sourceTriangles": 310810,
+  "triangles": 1742,
+  "sourceBytes": 2943260,
+  "bytes": 28388,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "equipment_sprayGunCleaningStation_dualOpen_b01",
+  "group": "tools",
+  "sourceTriangles": 187996,
+  "triangles": 2516,
+  "sourceBytes": 1766328,
+  "bytes": 31636,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "equipment_storage_bin_cart_b01",
+  "group": "tools",
+  "sourceTriangles": 469674,
+  "triangles": 2808,
+  "sourceBytes": 2638048,
+  "bytes": 37500,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "equipment_surgeProtector_batteryClamp_a01",
+  "group": "tools",
+  "sourceTriangles": 102752,
+  "triangles": 2500,
+  "sourceBytes": 815736,
+  "bytes": 33080,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "equipment_surgeProtector_batteryClamp_b01",
+  "group": "tools",
+  "sourceTriangles": 230565,
+  "triangles": 2722,
+  "sourceBytes": 1423564,
+  "bytes": 35916,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "equipment_tool_organizer_cart_j01",
+  "group": "tools",
+  "sourceTriangles": 5559162,
+  "triangles": 24547,
+  "sourceBytes": 35092344,
+  "bytes": 237288,
+  "depthMatch": 0.944
+ },
+ {
+  "name": "equipment_tools_trolley_a01",
+  "group": "tools",
+  "sourceTriangles": 3183437,
+  "triangles": 10267,
+  "sourceBytes": 23791812,
+  "bytes": 194348,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "equipment_trash_trolley_a01",
+  "group": "tools",
+  "sourceTriangles": 2724153,
+  "triangles": 10401,
+  "sourceBytes": 20089732,
+  "bytes": 179656,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "equipment_utility_cart_e01",
+  "group": "tools",
+  "sourceTriangles": 347750,
+  "triangles": 7791,
+  "sourceBytes": 2827552,
+  "bytes": 114000,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "extrusion_tSlot_aluminum_b06",
+  "group": "tools",
+  "sourceTriangles": 18696,
+  "triangles": 2958,
+  "sourceBytes": 354180,
+  "bytes": 52980,
+  "depthMatch": 0.998
+ },
+ {
+  "name": "extrusion_tSlot_aluminum_b08",
+  "group": "tools",
+  "sourceTriangles": 12008,
+  "triangles": 1941,
+  "sourceBytes": 321888,
+  "bytes": 35424,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "extrusion_tSlot_aluminum_b09",
+  "group": "tools",
+  "sourceTriangles": 12008,
+  "triangles": 1968,
+  "sourceBytes": 320880,
+  "bytes": 35968,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "factory_bolt_m04_loose",
+  "group": "tools",
+  "sourceTriangles": 39612,
+  "triangles": 2000,
+  "sourceBytes": 355148,
+  "bytes": 25108,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "factory_bolt_m04_tight",
+  "group": "tools",
+  "sourceTriangles": 39238,
+  "triangles": 2000,
+  "sourceBytes": 360068,
+  "bytes": 25132,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "factory_bolt_m20_tight",
+  "group": "tools",
+  "sourceTriangles": 38208,
+  "triangles": 2000,
+  "sourceBytes": 317500,
+  "bytes": 25152,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "factory_bolt_m8_loose",
+  "group": "tools",
+  "sourceTriangles": 20886,
+  "triangles": 2000,
+  "sourceBytes": 183196,
+  "bytes": 25128,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "factory_bolt_m8_tight",
+  "group": "tools",
+  "sourceTriangles": 20880,
+  "triangles": 2000,
+  "sourceBytes": 186556,
+  "bytes": 25128,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "factory_nut_m12_loose",
+  "group": "tools",
+  "sourceTriangles": 9234,
+  "triangles": 500,
+  "sourceBytes": 109884,
+  "bytes": 7120,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "factory_nut_m12_tight",
+  "group": "tools",
+  "sourceTriangles": 9092,
+  "triangles": 498,
+  "sourceBytes": 110784,
+  "bytes": 7096,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "factory_nut_m16_loose",
+  "group": "tools",
+  "sourceTriangles": 10664,
+  "triangles": 500,
+  "sourceBytes": 115120,
+  "bytes": 7080,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "factory_nut_m16_tight",
+  "group": "tools",
+  "sourceTriangles": 10465,
+  "triangles": 500,
+  "sourceBytes": 114404,
+  "bytes": 7080,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "factory_nut_m20_loose",
+  "group": "tools",
+  "sourceTriangles": 13010,
+  "triangles": 500,
+  "sourceBytes": 134240,
+  "bytes": 7100,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "factory_nut_m20_tight",
+  "group": "tools",
+  "sourceTriangles": 13976,
+  "triangles": 500,
+  "sourceBytes": 141692,
+  "bytes": 7120,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "factory_nut_m4_loose",
+  "group": "tools",
+  "sourceTriangles": 8032,
+  "triangles": 500,
+  "sourceBytes": 106540,
+  "bytes": 7124,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "factory_nut_m4_tight",
+  "group": "tools",
+  "sourceTriangles": 8104,
+  "triangles": 500,
+  "sourceBytes": 106604,
+  "bytes": 7080,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "factory_nut_m8_loose",
+  "group": "tools",
+  "sourceTriangles": 8496,
+  "triangles": 500,
+  "sourceBytes": 126484,
+  "bytes": 7084,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "factory_nut_m8_tight",
+  "group": "tools",
+  "sourceTriangles": 10089,
+  "triangles": 500,
+  "sourceBytes": 118304,
+  "bytes": 7080,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "furniture_workbench_modular_a01",
+  "group": "tools",
+  "sourceTriangles": 90324,
+  "triangles": 228,
+  "sourceBytes": 716508,
+  "bytes": 4884,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "furniture_workbench_modular_b01",
+  "group": "tools",
+  "sourceTriangles": 34726,
+  "triangles": 249,
+  "sourceBytes": 355680,
+  "bytes": 4200,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "furniture_workbench_standard_d01",
+  "group": "tools",
+  "sourceTriangles": 1259874,
+  "triangles": 2684,
+  "sourceBytes": 9236780,
+  "bytes": 29292,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "furniture_workbench_standard_e01",
+  "group": "tools",
+  "sourceTriangles": 503356,
+  "triangles": 3820,
+  "sourceBytes": 3584596,
+  "bytes": 39296,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "handTool_air_ratchet_a01",
+  "group": "tools",
+  "sourceTriangles": 72596,
+  "triangles": 1732,
+  "sourceBytes": 531516,
+  "bytes": 23460,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "handTool_air_ratchet_b01",
+  "group": "tools",
+  "sourceTriangles": 99584,
+  "triangles": 931,
+  "sourceBytes": 755360,
+  "bytes": 13444,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "handTool_air_ratchet_c01",
+  "group": "tools",
+  "sourceTriangles": 133814,
+  "triangles": 828,
+  "sourceBytes": 788852,
+  "bytes": 13128,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "handTool_breakerBar_long_a01",
+  "group": "tools",
+  "sourceTriangles": 15816,
+  "triangles": 468,
+  "sourceBytes": 200096,
+  "bytes": 7652,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "handTool_extension_bar_a01",
+  "group": "tools",
+  "sourceTriangles": 9342,
+  "triangles": 300,
+  "sourceBytes": 253164,
+  "bytes": 4808,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "handTool_hammer_crossPeen_a01",
+  "group": "tools",
+  "sourceTriangles": 78218,
+  "triangles": 891,
+  "sourceBytes": 514944,
+  "bytes": 12908,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "handTool_hammer_crossPeen_b01",
+  "group": "tools",
+  "sourceTriangles": 345448,
+  "triangles": 930,
+  "sourceBytes": 2392488,
+  "bytes": 13712,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "handTool_hammer_deadBlow_a01",
+  "group": "tools",
+  "sourceTriangles": 92568,
+  "triangles": 931,
+  "sourceBytes": 502000,
+  "bytes": 12868,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "handTool_hammer_rubberMallet_a01",
+  "group": "tools",
+  "sourceTriangles": 60218,
+  "triangles": 917,
+  "sourceBytes": 380092,
+  "bytes": 12872,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "handTool_hammer_rubberMallet_b01",
+  "group": "tools",
+  "sourceTriangles": 318820,
+  "triangles": 972,
+  "sourceBytes": 2223236,
+  "bytes": 13592,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "handTool_hammer_sledge_a01",
+  "group": "tools",
+  "sourceTriangles": 69986,
+  "triangles": 897,
+  "sourceBytes": 470488,
+  "bytes": 12988,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_hammer_sledge_b01",
+  "group": "tools",
+  "sourceTriangles": 329887,
+  "triangles": 916,
+  "sourceBytes": 2312412,
+  "bytes": 13508,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "handTool_hammer_softFace_a01",
+  "group": "tools",
+  "sourceTriangles": 85726,
+  "triangles": 1840,
+  "sourceBytes": 515088,
+  "bytes": 24372,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "handTool_hexDriver_tHandle_a01",
+  "group": "tools",
+  "sourceTriangles": 364366,
+  "triangles": 2539,
+  "sourceBytes": 2075908,
+  "bytes": 36228,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "handTool_hexKey_lShape_assembled_a01",
+  "group": "tools",
+  "sourceTriangles": 59334,
+  "triangles": 1648,
+  "sourceBytes": 523108,
+  "bytes": 26132,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "handTool_knife_foldingUtility_a01",
+  "group": "tools",
+  "sourceTriangles": 51322,
+  "triangles": 822,
+  "sourceBytes": 527368,
+  "bytes": 12200,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "handTool_knife_retractableBlade_a01",
+  "group": "tools",
+  "sourceTriangles": 56178,
+  "triangles": 1677,
+  "sourceBytes": 545440,
+  "bytes": 26232,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "handTool_pliers_circlip_a01",
+  "group": "tools",
+  "sourceTriangles": 18618,
+  "triangles": 945,
+  "sourceBytes": 355872,
+  "bytes": 14192,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "handTool_pliers_combination_a01",
+  "group": "tools",
+  "sourceTriangles": 72764,
+  "triangles": 1942,
+  "sourceBytes": 618220,
+  "bytes": 28888,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "handTool_pliers_combination_b01",
+  "group": "tools",
+  "sourceTriangles": 374158,
+  "triangles": 915,
+  "sourceBytes": 2679108,
+  "bytes": 14980,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "handTool_pliers_diagonal_cutting_a01",
+  "group": "tools",
+  "sourceTriangles": 70336,
+  "triangles": 1989,
+  "sourceBytes": 598672,
+  "bytes": 27224,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "handTool_pliers_groove_joint_10in_b01",
+  "group": "tools",
+  "sourceTriangles": 313218,
+  "triangles": 1778,
+  "sourceBytes": 2431976,
+  "bytes": 24760,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_pliers_groove_joint_12in_b01",
+  "group": "tools",
+  "sourceTriangles": 424900,
+  "triangles": 1770,
+  "sourceBytes": 2973956,
+  "bytes": 24496,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "handTool_pliers_groove_joint_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 315816,
+  "triangles": 1774,
+  "sourceBytes": 2428416,
+  "bytes": 24784,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "handTool_pliers_groove_joint_8in_b01",
+  "group": "tools",
+  "sourceTriangles": 311170,
+  "triangles": 1804,
+  "sourceBytes": 2394988,
+  "bytes": 24856,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "handTool_pliers_groove_joint_a01",
+  "group": "tools",
+  "sourceTriangles": 43718,
+  "triangles": 1910,
+  "sourceBytes": 477060,
+  "bytes": 29016,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "handTool_pliers_hoseClamp_a01",
+  "group": "tools",
+  "sourceTriangles": 122848,
+  "triangles": 2446,
+  "sourceBytes": 874700,
+  "bytes": 33028,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "handTool_pliers_locking_a01",
+  "group": "tools",
+  "sourceTriangles": 76684,
+  "triangles": 1731,
+  "sourceBytes": 658492,
+  "bytes": 23972,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "handTool_pliers_long_nose_a01",
+  "group": "tools",
+  "sourceTriangles": 67368,
+  "triangles": 977,
+  "sourceBytes": 584032,
+  "bytes": 14748,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "handTool_pliers_long_nose_curved_a01",
+  "group": "tools",
+  "sourceTriangles": 67866,
+  "triangles": 1948,
+  "sourceBytes": 587776,
+  "bytes": 26724,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "handTool_pry_bar_11_8in_a01",
+  "group": "tools",
+  "sourceTriangles": 3630,
+  "triangles": 298,
+  "sourceBytes": 69536,
+  "bytes": 5044,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_pry_bar_17_7in_a01",
+  "group": "tools",
+  "sourceTriangles": 3630,
+  "triangles": 298,
+  "sourceBytes": 67920,
+  "bytes": 5056,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "handTool_pry_bar_23_6in_a01",
+  "group": "tools",
+  "sourceTriangles": 3630,
+  "triangles": 298,
+  "sourceBytes": 69360,
+  "bytes": 5068,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "handTool_pry_bar_7_9in_a01",
+  "group": "tools",
+  "sourceTriangles": 3630,
+  "triangles": 297,
+  "sourceBytes": 69260,
+  "bytes": 5056,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "handTool_pry_bar_flat_a01",
+  "group": "tools",
+  "sourceTriangles": 744,
+  "triangles": 300,
+  "sourceBytes": 42400,
+  "bytes": 4736,
+  "depthMatch": 0.995
+ },
+ {
+  "name": "handTool_pry_bar_hook_a01",
+  "group": "tools",
+  "sourceTriangles": 1422,
+  "triangles": 300,
+  "sourceBytes": 46864,
+  "bytes": 4716,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "handTool_pry_bar_metal_fork_a01",
+  "group": "tools",
+  "sourceTriangles": 7180,
+  "triangles": 488,
+  "sourceBytes": 153068,
+  "bytes": 7280,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_pry_bar_wide_a01",
+  "group": "tools",
+  "sourceTriangles": 960,
+  "triangles": 300,
+  "sourceBytes": 43956,
+  "bytes": 4740,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "handTool_ratchet_a01",
+  "group": "tools",
+  "sourceTriangles": 37580,
+  "triangles": 418,
+  "sourceBytes": 324536,
+  "bytes": 6700,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "handTool_ratchet_b01",
+  "group": "tools",
+  "sourceTriangles": 55612,
+  "triangles": 1722,
+  "sourceBytes": 527352,
+  "bytes": 27988,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_ratchet_c01",
+  "group": "tools",
+  "sourceTriangles": 141184,
+  "triangles": 1851,
+  "sourceBytes": 865644,
+  "bytes": 24512,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "handTool_screwdriver_phillips_ph1_a01",
+  "group": "tools",
+  "sourceTriangles": 41392,
+  "triangles": 951,
+  "sourceBytes": 369684,
+  "bytes": 15292,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "handTool_screwdriver_phillips_ph2_a01",
+  "group": "tools",
+  "sourceTriangles": 42176,
+  "triangles": 484,
+  "sourceBytes": 369808,
+  "bytes": 8708,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "handTool_screwdriver_slotted_4mm_a01",
+  "group": "tools",
+  "sourceTriangles": 41658,
+  "triangles": 982,
+  "sourceBytes": 372380,
+  "bytes": 16100,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "handTool_screwdriver_slotted_55mm_a01",
+  "group": "tools",
+  "sourceTriangles": 42544,
+  "triangles": 983,
+  "sourceBytes": 372472,
+  "bytes": 15616,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "handTool_screwdriver_slotted_65mm_a01",
+  "group": "tools",
+  "sourceTriangles": 42850,
+  "triangles": 482,
+  "sourceBytes": 373872,
+  "bytes": 8624,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "handTool_screwdriver_torx_t10_a01",
+  "group": "tools",
+  "sourceTriangles": 45140,
+  "triangles": 953,
+  "sourceBytes": 389444,
+  "bytes": 15412,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "handTool_screwdriver_torx_t20_a01",
+  "group": "tools",
+  "sourceTriangles": 45858,
+  "triangles": 952,
+  "sourceBytes": 389440,
+  "bytes": 14960,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "handTool_screwdriver_torx_t30_a01",
+  "group": "tools",
+  "sourceTriangles": 46390,
+  "triangles": 482,
+  "sourceBytes": 390472,
+  "bytes": 8692,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "handTool_socket_11_32in_b01",
+  "group": "tools",
+  "sourceTriangles": 10980,
+  "triangles": 982,
+  "sourceBytes": 274752,
+  "bytes": 13068,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_socket_13_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 4528,
+  "triangles": 500,
+  "sourceBytes": 48504,
+  "bytes": 7100,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "handTool_socket_15_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 4528,
+  "triangles": 500,
+  "sourceBytes": 49212,
+  "bytes": 7076,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "handTool_socket_15_32in_b01",
+  "group": "tools",
+  "sourceTriangles": 11814,
+  "triangles": 995,
+  "sourceBytes": 275400,
+  "bytes": 13076,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "handTool_socket_19_32in_b01",
+  "group": "tools",
+  "sourceTriangles": 12212,
+  "triangles": 999,
+  "sourceBytes": 275856,
+  "bytes": 13192,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_socket_1_1_4in_a01",
+  "group": "tools",
+  "sourceTriangles": 4536,
+  "triangles": 500,
+  "sourceBytes": 49156,
+  "bytes": 7096,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "handTool_socket_1_1_8in_a01",
+  "group": "tools",
+  "sourceTriangles": 4536,
+  "triangles": 500,
+  "sourceBytes": 49120,
+  "bytes": 7100,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "handTool_socket_1_2in_a01",
+  "group": "tools",
+  "sourceTriangles": 5280,
+  "triangles": 499,
+  "sourceBytes": 52080,
+  "bytes": 7068,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "handTool_socket_1_2in_b01",
+  "group": "tools",
+  "sourceTriangles": 11988,
+  "triangles": 991,
+  "sourceBytes": 277896,
+  "bytes": 13076,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_socket_1_3_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 4536,
+  "triangles": 500,
+  "sourceBytes": 48848,
+  "bytes": 7100,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "handTool_socket_1_5_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 4536,
+  "triangles": 500,
+  "sourceBytes": 48668,
+  "bytes": 7120,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "handTool_socket_1_7_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 4536,
+  "triangles": 500,
+  "sourceBytes": 48888,
+  "bytes": 7104,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "handTool_socket_21_32in_b01",
+  "group": "tools",
+  "sourceTriangles": 12852,
+  "triangles": 1000,
+  "sourceBytes": 273868,
+  "bytes": 13160,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "handTool_socket_3_4in_a01",
+  "group": "tools",
+  "sourceTriangles": 4528,
+  "triangles": 500,
+  "sourceBytes": 47856,
+  "bytes": 7096,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "handTool_socket_3_8in_a01",
+  "group": "tools",
+  "sourceTriangles": 5168,
+  "triangles": 498,
+  "sourceBytes": 52968,
+  "bytes": 7068,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "handTool_socket_3_8in_b01",
+  "group": "tools",
+  "sourceTriangles": 11086,
+  "triangles": 991,
+  "sourceBytes": 274868,
+  "bytes": 13160,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_socket_5_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 5304,
+  "triangles": 500,
+  "sourceBytes": 49020,
+  "bytes": 7080,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "handTool_socket_5_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 10662,
+  "triangles": 978,
+  "sourceBytes": 273064,
+  "bytes": 13092,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_socket_5_8in_a01",
+  "group": "tools",
+  "sourceTriangles": 4912,
+  "triangles": 496,
+  "sourceBytes": 49804,
+  "bytes": 7072,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "handTool_socket_5_8in_b01",
+  "group": "tools",
+  "sourceTriangles": 12370,
+  "triangles": 999,
+  "sourceBytes": 269736,
+  "bytes": 13136,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_socket_7_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 11482,
+  "triangles": 999,
+  "sourceBytes": 272316,
+  "bytes": 13292,
+  "depthMatch": 0.987
+ },
+ {
+  "name": "handTool_socket_7_8in_a01",
+  "group": "tools",
+  "sourceTriangles": 4528,
+  "triangles": 500,
+  "sourceBytes": 48356,
+  "bytes": 7096,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "handTool_socket_9_16in_a01",
+  "group": "tools",
+  "sourceTriangles": 5296,
+  "triangles": 487,
+  "sourceBytes": 52212,
+  "bytes": 7020,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "handTool_socket_9_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 12600,
+  "triangles": 995,
+  "sourceBytes": 276828,
+  "bytes": 13112,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_torque_wrench_a01",
+  "group": "tools",
+  "sourceTriangles": 90933,
+  "triangles": 921,
+  "sourceBytes": 861604,
+  "bytes": 13760,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "handTool_torque_wrench_b01",
+  "group": "tools",
+  "sourceTriangles": 28798,
+  "triangles": 976,
+  "sourceBytes": 506816,
+  "bytes": 16916,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "handTool_wrench_13_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 11226,
+  "triangles": 934,
+  "sourceBytes": 171708,
+  "bytes": 12884,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "handTool_wrench_15_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 11212,
+  "triangles": 943,
+  "sourceBytes": 171676,
+  "bytes": 12988,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "handTool_wrench_1_2in_b01",
+  "group": "tools",
+  "sourceTriangles": 11222,
+  "triangles": 924,
+  "sourceBytes": 170664,
+  "bytes": 12820,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "handTool_wrench_3_4in_b01",
+  "group": "tools",
+  "sourceTriangles": 11226,
+  "triangles": 476,
+  "sourceBytes": 171180,
+  "bytes": 7232,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "handTool_wrench_3_8in_b01",
+  "group": "tools",
+  "sourceTriangles": 11044,
+  "triangles": 469,
+  "sourceBytes": 163168,
+  "bytes": 7188,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "handTool_wrench_5_8in_b01",
+  "group": "tools",
+  "sourceTriangles": 11222,
+  "triangles": 923,
+  "sourceBytes": 170880,
+  "bytes": 12828,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "handTool_wrench_7_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 11212,
+  "triangles": 467,
+  "sourceBytes": 170348,
+  "bytes": 7128,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "handTool_wrench_7_8in_b01",
+  "group": "tools",
+  "sourceTriangles": 11226,
+  "triangles": 475,
+  "sourceBytes": 171564,
+  "bytes": 7196,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "handTool_wrench_9_16in_b01",
+  "group": "tools",
+  "sourceTriangles": 11218,
+  "triangles": 472,
+  "sourceBytes": 170780,
+  "bytes": 7200,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "handTool_wrench_adjustable_a01",
+  "group": "tools",
+  "sourceTriangles": 82278,
+  "triangles": 950,
+  "sourceBytes": 705244,
+  "bytes": 13192,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "handTool_wrench_armorers_a01",
+  "group": "tools",
+  "sourceTriangles": 9954,
+  "triangles": 963,
+  "sourceBytes": 173748,
+  "bytes": 12844,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "handTool_wrench_basin_a01",
+  "group": "tools",
+  "sourceTriangles": 223862,
+  "triangles": 1767,
+  "sourceBytes": 1331504,
+  "bytes": 23636,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "handTool_wrench_chain_a01",
+  "group": "tools",
+  "sourceTriangles": 647916,
+  "triangles": 6853,
+  "sourceBytes": 3571364,
+  "bytes": 89564,
+  "depthMatch": 0.955
+ },
+ {
+  "name": "handTool_wrench_combination_a01",
+  "group": "tools",
+  "sourceTriangles": 64486,
+  "triangles": 951,
+  "sourceBytes": 498340,
+  "bytes": 13684,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "handTool_wrench_dogBone_a01",
+  "group": "tools",
+  "sourceTriangles": 68404,
+  "triangles": 2760,
+  "sourceBytes": 900156,
+  "bytes": 37460,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_wrench_monkey_a01",
+  "group": "tools",
+  "sourceTriangles": 116482,
+  "triangles": 1780,
+  "sourceBytes": 793060,
+  "bytes": 24252,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_wrench_pedal_a01",
+  "group": "tools",
+  "sourceTriangles": 13763,
+  "triangles": 794,
+  "sourceBytes": 199992,
+  "bytes": 13512,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "handTool_wrench_pipe_a01",
+  "group": "tools",
+  "sourceTriangles": 25058,
+  "triangles": 886,
+  "sourceBytes": 514056,
+  "bytes": 12520,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "handTool_wrench_pliers_a01",
+  "group": "tools",
+  "sourceTriangles": 72640,
+  "triangles": 1777,
+  "sourceBytes": 565100,
+  "bytes": 24236,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "handTool_wrench_spud_a01",
+  "group": "tools",
+  "sourceTriangles": 65755,
+  "triangles": 904,
+  "sourceBytes": 637956,
+  "bytes": 13296,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "handTool_wrench_tap_a01",
+  "group": "tools",
+  "sourceTriangles": 401665,
+  "triangles": 776,
+  "sourceBytes": 2093280,
+  "bytes": 11384,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "handTool_wrench_torque_a01",
+  "group": "tools",
+  "sourceTriangles": 58584,
+  "triangles": 860,
+  "sourceBytes": 546128,
+  "bytes": 12536,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "hardware_bracket_largeCorner_a01",
+  "group": "tools",
+  "sourceTriangles": 1728,
+  "triangles": 300,
+  "sourceBytes": 45696,
+  "bytes": 4616,
+  "depthMatch": 0.992
+ },
+ {
+  "name": "hardware_bracket_smallCorner_a01",
+  "group": "tools",
+  "sourceTriangles": 69086,
+  "triangles": 1970,
+  "sourceBytes": 814520,
+  "bytes": 24972,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "hardware_screw_99_physics_a01",
+  "group": "tools",
+  "sourceTriangles": 33642,
+  "triangles": 2000,
+  "sourceBytes": 388500,
+  "bytes": 25148,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "measurement_clock_alarm_a01",
+  "group": "tools",
+  "sourceTriangles": 88140,
+  "triangles": 2791,
+  "sourceBytes": 693028,
+  "bytes": 39348,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "measurement_ruler_speedsquare_a02",
+  "group": "tools",
+  "sourceTriangles": 1614,
+  "triangles": 259,
+  "sourceBytes": 179076,
+  "bytes": 5336,
+  "depthMatch": 0.994
+ },
+ {
+  "name": "powerTool_cutting_tool_a01",
+  "group": "tools",
+  "sourceTriangles": 38438,
+  "triangles": 1779,
+  "sourceBytes": 346372,
+  "bytes": 27984,
+  "depthMatch": 0.986
+ },
+ {
+  "name": "powerTool_cutting_tool_b01",
+  "group": "tools",
+  "sourceTriangles": 231725,
+  "triangles": 2425,
+  "sourceBytes": 1509280,
+  "bytes": 32516,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "powerTool_cutting_tool_c01",
+  "group": "tools",
+  "sourceTriangles": 95778,
+  "triangles": 1705,
+  "sourceBytes": 1007396,
+  "bytes": 23372,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "powerTool_cutting_tool_d01",
+  "group": "tools",
+  "sourceTriangles": 238532,
+  "triangles": 4632,
+  "sourceBytes": 1696784,
+  "bytes": 66796,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "powerTool_cutting_tool_e01",
+  "group": "tools",
+  "sourceTriangles": 95376,
+  "triangles": 1709,
+  "sourceBytes": 690348,
+  "bytes": 23008,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "powerTool_cutting_tool_f01",
+  "group": "tools",
+  "sourceTriangles": 92023,
+  "triangles": 1695,
+  "sourceBytes": 755376,
+  "bytes": 22880,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "powerTool_drill_a01",
+  "group": "tools",
+  "sourceTriangles": 225812,
+  "triangles": 2881,
+  "sourceBytes": 1747356,
+  "bytes": 41268,
+  "depthMatch": 0.969
+ },
+ {
   "name": "powerTool_drill_b01",
   "group": "tools",
   "sourceTriangles": 151101,
-  "triangles": 1684,
+  "triangles": 1655,
   "sourceBytes": 1202716,
-  "bytes": 22548,
+  "bytes": 26960,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "powerTool_grinder_a01",
+  "group": "tools",
+  "sourceTriangles": 218470,
+  "triangles": 3420,
+  "sourceBytes": 2109656,
+  "bytes": 47512,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "powerTool_grinder_b01",
+  "group": "tools",
+  "sourceTriangles": 139901,
+  "triangles": 3643,
+  "sourceBytes": 3099616,
+  "bytes": 47564,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "powerTool_heatGun_cordless_a01",
+  "group": "tools",
+  "sourceTriangles": 305654,
+  "triangles": 2574,
+  "sourceBytes": 1822188,
+  "bytes": 36224,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "powerTool_heatGun_electric_a01",
+  "group": "tools",
+  "sourceTriangles": 63319,
+  "triangles": 2665,
+  "sourceBytes": 782464,
+  "bytes": 34092,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "powerTool_impact_wrench_a01",
+  "group": "tools",
+  "sourceTriangles": 263465,
+  "triangles": 2458,
+  "sourceBytes": 1925960,
+  "bytes": 38036,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "powerTool_impact_wrench_b01",
+  "group": "tools",
+  "sourceTriangles": 338332,
+  "triangles": 2714,
+  "sourceBytes": 2062528,
+  "bytes": 37636,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "powerTool_saw_bodyAir_a01",
+  "group": "tools",
+  "sourceTriangles": 49678,
+  "triangles": 2590,
+  "sourceBytes": 1063276,
+  "bytes": 36048,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "powerTool_saw_reciprocating_a01",
+  "group": "tools",
+  "sourceTriangles": 79852,
+  "triangles": 1504,
+  "sourceBytes": 649904,
+  "bytes": 20940,
   "depthMatch": 0.965
+ },
+ {
+  "name": "powerTool_welding_station_a01",
+  "group": "tools",
+  "sourceTriangles": 286586,
+  "triangles": 3589,
+  "sourceBytes": 2486600,
+  "bytes": 45992,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "powerTool_welding_station_b01",
+  "group": "tools",
+  "sourceTriangles": 340092,
+  "triangles": 6576,
+  "sourceBytes": 2411096,
+  "bytes": 87960,
+  "depthMatch": 0.958
+ },
+ {
+  "name": "powerTool_welding_station_c01",
+  "group": "tools",
+  "sourceTriangles": 626403,
+  "triangles": 2500,
+  "sourceBytes": 3382200,
+  "bytes": 33644,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "powerTool_welding_station_d01",
+  "group": "tools",
+  "sourceTriangles": 785677,
+  "triangles": 6311,
+  "sourceBytes": 6315808,
+  "bytes": 82512,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "robotics_small_bot_a01",
+  "group": "tools",
+  "sourceTriangles": 559248,
+  "triangles": 4955,
+  "sourceBytes": 4616852,
+  "bytes": 83184,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "screw_high_res",
+  "group": "tools",
+  "sourceTriangles": 34690,
+  "triangles": 2000,
+  "sourceBytes": 338552,
+  "bytes": 25152,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "serviceTool_ac_recharge_recovery_machine_a01",
+  "group": "tools",
+  "sourceTriangles": 428656,
+  "triangles": 5268,
+  "sourceBytes": 3203876,
+  "bytes": 63820,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "serviceTool_ac_recharge_recovery_machine_b01",
+  "group": "tools",
+  "sourceTriangles": 648168,
+  "triangles": 5882,
+  "sourceBytes": 5093640,
+  "bytes": 82204,
+  "depthMatch": 0.957
+ },
+ {
+  "name": "serviceTool_ac_recharge_recovery_machine_c01",
+  "group": "tools",
+  "sourceTriangles": 628822,
+  "triangles": 6168,
+  "sourceBytes": 5326692,
+  "bytes": 88768,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "serviceTool_brakeCaliper_pistonWindBackKit_a01",
+  "group": "tools",
+  "sourceTriangles": 190342,
+  "triangles": 685,
+  "sourceBytes": 1332792,
+  "bytes": 9260,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "serviceTool_brake_lathe_a01",
+  "group": "tools",
+  "sourceTriangles": 449576,
+  "triangles": 2948,
+  "sourceBytes": 3208872,
+  "bytes": 61548,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "serviceTool_brake_lathe_b01",
+  "group": "tools",
+  "sourceTriangles": 777602,
+  "triangles": 3306,
+  "sourceBytes": 6642628,
+  "bytes": 45216,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "serviceTool_camera_inspectionKit_a01",
+  "group": "tools",
+  "sourceTriangles": 403607,
+  "triangles": 7365,
+  "sourceBytes": 2946436,
+  "bytes": 99440,
+  "depthMatch": 0.939
+ },
+ {
+  "name": "serviceTool_camera_inspection_a01",
+  "group": "tools",
+  "sourceTriangles": 108517,
+  "triangles": 4486,
+  "sourceBytes": 1532560,
+  "bytes": 61488,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "serviceTool_compressor_valveSpring_a01",
+  "group": "tools",
+  "sourceTriangles": 56896,
+  "triangles": 2548,
+  "sourceBytes": 505472,
+  "bytes": 34884,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "serviceTool_dispensing_system_a01",
+  "group": "tools",
+  "sourceTriangles": 310292,
+  "triangles": 2654,
+  "sourceBytes": 2021944,
+  "bytes": 38256,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "serviceTool_dispensing_system_c01",
+  "group": "tools",
+  "sourceTriangles": 584242,
+  "triangles": 5141,
+  "sourceBytes": 5038840,
+  "bytes": 66524,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "serviceTool_drainCart_oilPump_a01",
+  "group": "tools",
+  "sourceTriangles": 480274,
+  "triangles": 4825,
+  "sourceBytes": 3488264,
+  "bytes": 62876,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "serviceTool_drainPan_oilRolling_a01",
+  "group": "tools",
+  "sourceTriangles": 536325,
+  "triangles": 33047,
+  "sourceBytes": 4340236,
+  "bytes": 373984,
+  "depthMatch": 0.996
+ },
+ {
+  "name": "serviceTool_engine_crane_a01",
+  "group": "tools",
+  "sourceTriangles": 942324,
+  "triangles": 2155,
+  "sourceBytes": 6436920,
+  "bytes": 30624,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "serviceTool_engine_hoist_a01",
+  "group": "tools",
+  "sourceTriangles": 1851102,
+  "triangles": 2247,
+  "sourceBytes": 11430212,
+  "bytes": 31992,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "serviceTool_engine_stand_a01",
+  "group": "tools",
+  "sourceTriangles": 384276,
+  "triangles": 2826,
+  "sourceBytes": 2802388,
+  "bytes": 38628,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "serviceTool_engine_stand_b01",
+  "group": "tools",
+  "sourceTriangles": 207760,
+  "triangles": 1873,
+  "sourceBytes": 1303540,
+  "bytes": 34604,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "serviceTool_extractor_a01",
+  "group": "tools",
+  "sourceTriangles": 460627,
+  "triangles": 7525,
+  "sourceBytes": 3271888,
+  "bytes": 96088,
+  "depthMatch": 0.954
+ },
+ {
+  "name": "serviceTool_extractor_b01",
+  "group": "tools",
+  "sourceTriangles": 606698,
+  "triangles": 5689,
+  "sourceBytes": 3134016,
+  "bytes": 78236,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "serviceTool_extractor_fluidManual_a01",
+  "group": "tools",
+  "sourceTriangles": 51509,
+  "triangles": 778,
+  "sourceBytes": 410016,
+  "bytes": 11704,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "serviceTool_extractor_fluidPneumatic_a01",
+  "group": "tools",
+  "sourceTriangles": 179692,
+  "triangles": 2852,
+  "sourceBytes": 1856736,
+  "bytes": 36580,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "serviceTool_fluid_pump_a01",
+  "group": "tools",
+  "sourceTriangles": 675776,
+  "triangles": 5454,
+  "sourceBytes": 3815840,
+  "bytes": 71004,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "serviceTool_fluid_pump_b01",
+  "group": "tools",
+  "sourceTriangles": 244644,
+  "triangles": 4699,
+  "sourceBytes": 1721604,
+  "bytes": 60308,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "serviceTool_fluid_pump_c01",
+  "group": "tools",
+  "sourceTriangles": 551744,
+  "triangles": 1915,
+  "sourceBytes": 2822156,
+  "bytes": 26096,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "serviceTool_funnel_flexibleSpout_a01",
+  "group": "tools",
+  "sourceTriangles": 66070,
+  "triangles": 1879,
+  "sourceBytes": 443960,
+  "bytes": 24604,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "serviceTool_gauge_pressureDigitalRemote_a01",
+  "group": "tools",
+  "sourceTriangles": 42432,
+  "triangles": 1833,
+  "sourceBytes": 465308,
+  "bytes": 27068,
+  "depthMatch": 0.973
+ },
+ {
+  "name": "serviceTool_gauge_tirePressureDial_a01",
+  "group": "tools",
+  "sourceTriangles": 103339,
+  "triangles": 2613,
+  "sourceBytes": 666000,
+  "bytes": 34704,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "serviceTool_greaseGun_lever_a01",
+  "group": "tools",
+  "sourceTriangles": 283534,
+  "triangles": 2171,
+  "sourceBytes": 1701076,
+  "bytes": 29652,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "serviceTool_inflator_a01",
+  "group": "tools",
+  "sourceTriangles": 150203,
+  "triangles": 3521,
+  "sourceBytes": 1492092,
+  "bytes": 45560,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "serviceTool_inflator_b01",
+  "group": "tools",
+  "sourceTriangles": 265575,
+  "triangles": 6967,
+  "sourceBytes": 2082632,
+  "bytes": 91416,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "serviceTool_inflator_c01",
+  "group": "tools",
+  "sourceTriangles": 402957,
+  "triangles": 3391,
+  "sourceBytes": 2816996,
+  "bytes": 46372,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "serviceTool_line_disconnectKit_a01",
+  "group": "tools",
+  "sourceTriangles": 243582,
+  "triangles": 980,
+  "sourceBytes": 2167924,
+  "bytes": 13404,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "serviceTool_oil_pan_a01",
+  "group": "tools",
+  "sourceTriangles": 36030,
+  "triangles": 999,
+  "sourceBytes": 235600,
+  "bytes": 13136,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "serviceTool_oil_pan_b01",
+  "group": "tools",
+  "sourceTriangles": 61504,
+  "triangles": 1949,
+  "sourceBytes": 403312,
+  "bytes": 24728,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "serviceTool_oil_pan_c01",
+  "group": "tools",
+  "sourceTriangles": 78574,
+  "triangles": 1850,
+  "sourceBytes": 583176,
+  "bytes": 25816,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "serviceTool_pliers_oilFilter_a01",
+  "group": "tools",
+  "sourceTriangles": 15274,
+  "triangles": 882,
+  "sourceBytes": 196368,
+  "bytes": 12440,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "serviceTool_puller_bearingSeparator_a01",
+  "group": "tools",
+  "sourceTriangles": 154990,
+  "triangles": 2463,
+  "sourceBytes": 892132,
+  "bytes": 32144,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "serviceTool_pump_fluidTransferManual_a01",
+  "group": "tools",
+  "sourceTriangles": 52030,
+  "triangles": 1805,
+  "sourceBytes": 441308,
+  "bytes": 24284,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "serviceTool_refrigerant_leak_detector_a01",
+  "group": "tools",
+  "sourceTriangles": 62012,
+  "triangles": 1958,
+  "sourceBytes": 497300,
+  "bytes": 29164,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "serviceTool_refrigerant_leak_detector_b01",
+  "group": "tools",
+  "sourceTriangles": 89929,
+  "triangles": 1894,
+  "sourceBytes": 571856,
+  "bytes": 27292,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "serviceTool_scanner_diagnosticTablet_a01",
+  "group": "tools",
+  "sourceTriangles": 111013,
+  "triangles": 1492,
+  "sourceBytes": 848176,
+  "bytes": 21116,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "serviceTool_separator_ballJointClamp_a01",
+  "group": "tools",
+  "sourceTriangles": 50344,
+  "triangles": 1558,
+  "sourceBytes": 366000,
+  "bytes": 20508,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "serviceTool_sprayGunHolder_wallRack_a01",
+  "group": "tools",
+  "sourceTriangles": 35286,
+  "triangles": 871,
+  "sourceBytes": 326712,
+  "bytes": 12664,
+  "depthMatch": 0.98
+ },
+ {
+  "name": "serviceTool_sprayGunStand_benchMount_a01",
+  "group": "tools",
+  "sourceTriangles": 20938,
+  "triangles": 856,
+  "sourceBytes": 223516,
+  "bytes": 12264,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "serviceTool_sprayGunStand_floorRack_a01",
+  "group": "tools",
+  "sourceTriangles": 32027,
+  "triangles": 1912,
+  "sourceBytes": 318832,
+  "bytes": 25708,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "serviceTool_sprayGun_gravityFeed_a01",
+  "group": "tools",
+  "sourceTriangles": 74191,
+  "triangles": 1904,
+  "sourceBytes": 609996,
+  "bytes": 26452,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "serviceTool_sprayGun_siphonFeed_a01",
+  "group": "tools",
+  "sourceTriangles": 185236,
+  "triangles": 1910,
+  "sourceBytes": 1111004,
+  "bytes": 28712,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "serviceTool_tester_fuelPressureKit_a01",
+  "group": "tools",
+  "sourceTriangles": 553235,
+  "triangles": 3250,
+  "sourceBytes": 3715712,
+  "bytes": 56780,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "serviceTool_tester_pressureDualGauge_a01",
+  "group": "tools",
+  "sourceTriangles": 104904,
+  "triangles": 3638,
+  "sourceBytes": 937220,
+  "bytes": 54396,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "serviceTool_used_filter_crusher_a01",
+  "group": "tools",
+  "sourceTriangles": 280528,
+  "triangles": 1534,
+  "sourceBytes": 2203564,
+  "bytes": 23168,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "serviceTool_used_filter_crusher_b01",
+  "group": "tools",
+  "sourceTriangles": 1934869,
+  "triangles": 4219,
+  "sourceBytes": 12091924,
+  "bytes": 56852,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "serviceTool_vacuum_cleaner_a01",
+  "group": "tools",
+  "sourceTriangles": 648421,
+  "triangles": 6760,
+  "sourceBytes": 4389908,
+  "bytes": 86920,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "serviceTool_vacuum_cleaner_b01",
+  "group": "tools",
+  "sourceTriangles": 425172,
+  "triangles": 5741,
+  "sourceBytes": 3410644,
+  "bytes": 72800,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "serviceTool_waste_oil_tank_a01",
+  "group": "tools",
+  "sourceTriangles": 172300,
+  "triangles": 1250,
+  "sourceBytes": 1186036,
+  "bytes": 17184,
+  "depthMatch": 0.982
+ },
+ {
+  "name": "serviceTool_waste_oil_tank_b01",
+  "group": "tools",
+  "sourceTriangles": 17212,
+  "triangles": 499,
+  "sourceBytes": 223996,
+  "bytes": 7468,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "serviceTool_waste_oil_tank_c01",
+  "group": "tools",
+  "sourceTriangles": 457012,
+  "triangles": 2531,
+  "sourceBytes": 2936032,
+  "bytes": 41496,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "serviceTool_wrench_hoseFitting_a01",
+  "group": "tools",
+  "sourceTriangles": 38108,
+  "triangles": 1870,
+  "sourceBytes": 454100,
+  "bytes": 30192,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "socket_a01",
+  "group": "tools",
+  "sourceTriangles": 20942,
+  "triangles": 953,
+  "sourceBytes": 193560,
+  "bytes": 12124,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "socket_a02",
+  "group": "tools",
+  "sourceTriangles": 21215,
+  "triangles": 906,
+  "sourceBytes": 185108,
+  "bytes": 11704,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "socket_a03",
+  "group": "tools",
+  "sourceTriangles": 20062,
+  "triangles": 968,
+  "sourceBytes": 178868,
+  "bytes": 12084,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "socket_a04",
+  "group": "tools",
+  "sourceTriangles": 6428,
+  "triangles": 291,
+  "sourceBytes": 93324,
+  "bytes": 5080,
+  "depthMatch": 0.993
+ },
+ {
+  "name": "socket_b01",
+  "group": "tools",
+  "sourceTriangles": 2963,
+  "triangles": 283,
+  "sourceBytes": 93980,
+  "bytes": 5548,
+  "depthMatch": 0.985
+ },
+ {
+  "name": "socket_b02",
+  "group": "tools",
+  "sourceTriangles": 3106,
+  "triangles": 266,
+  "sourceBytes": 74656,
+  "bytes": 5220,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "socket_b03",
+  "group": "tools",
+  "sourceTriangles": 2621,
+  "triangles": 264,
+  "sourceBytes": 56228,
+  "bytes": 5660,
+  "depthMatch": 0.979
+ },
+ {
+  "name": "socket_b04",
+  "group": "tools",
+  "sourceTriangles": 2532,
+  "triangles": 297,
+  "sourceBytes": 69644,
+  "bytes": 5492,
+  "depthMatch": 0.984
+ },
+ {
+  "name": "testingTool_advanced_code_reader_a01",
+  "group": "tools",
+  "sourceTriangles": 741532,
+  "triangles": 1589,
+  "sourceBytes": 4446296,
+  "bytes": 20772,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "testingTool_advanced_code_reader_b01",
+  "group": "tools",
+  "sourceTriangles": 115162,
+  "triangles": 480,
+  "sourceBytes": 849360,
+  "bytes": 7516,
+  "depthMatch": 0.963
+ },
+ {
+  "name": "testingTool_alignment_machine_a01",
+  "group": "tools",
+  "sourceTriangles": 2194609,
+  "triangles": 6094,
+  "sourceBytes": 15422504,
+  "bytes": 87132,
+  "depthMatch": 0.962
+ },
+ {
+  "name": "testingTool_battery_analyzer_a01",
+  "group": "tools",
+  "sourceTriangles": 472362,
+  "triangles": 5671,
+  "sourceBytes": 2576172,
+  "bytes": 74736,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "testingTool_battery_analyzer_b01",
+  "group": "tools",
+  "sourceTriangles": 205967,
+  "triangles": 5751,
+  "sourceBytes": 2900056,
+  "bytes": 72912,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "testingTool_battery_analyzer_c01",
+  "group": "tools",
+  "sourceTriangles": 152268,
+  "triangles": 3445,
+  "sourceBytes": 1582972,
+  "bytes": 49244,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "testingTool_brake_dynamometer_a01",
+  "group": "tools",
+  "sourceTriangles": 291957,
+  "triangles": 3362,
+  "sourceBytes": 2110188,
+  "bytes": 48748,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "testingTool_brake_test_benches_a01",
+  "group": "tools",
+  "sourceTriangles": 2222950,
+  "triangles": 2846,
+  "sourceBytes": 15076556,
+  "bytes": 35076,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "testingTool_brake_testing_station_a01",
+  "group": "tools",
+  "sourceTriangles": 718036,
+  "triangles": 1318,
+  "sourceBytes": 6518308,
+  "bytes": 19652,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "testingTool_brake_testing_station_b01",
+  "group": "tools",
+  "sourceTriangles": 560298,
+  "triangles": 3252,
+  "sourceBytes": 5338072,
+  "bytes": 46092,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "testingTool_emission_tester_a01",
+  "group": "tools",
+  "sourceTriangles": 77708,
+  "triangles": 1332,
+  "sourceBytes": 807132,
+  "bytes": 19768,
+  "depthMatch": 0.965
+ },
+ {
+  "name": "testingTool_emission_tester_b01",
+  "group": "tools",
+  "sourceTriangles": 324522,
+  "triangles": 2608,
+  "sourceBytes": 2063312,
+  "bytes": 37908,
+  "depthMatch": 0.969
+ },
+ {
+  "name": "testingTool_emission_tester_c01",
+  "group": "tools",
+  "sourceTriangles": 69610,
+  "triangles": 1530,
+  "sourceBytes": 604488,
+  "bytes": 26424,
+  "depthMatch": 0.983
+ },
+ {
+  "name": "testingTool_multimeter_a01",
+  "group": "tools",
+  "sourceTriangles": 55372,
+  "triangles": 5504,
+  "sourceBytes": 454556,
+  "bytes": 76468,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "testingTool_multimeter_c01",
+  "group": "tools",
+  "sourceTriangles": 151612,
+  "triangles": 954,
+  "sourceBytes": 1199424,
+  "bytes": 16692,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "testingTool_multimeter_clamp_b01",
+  "group": "tools",
+  "sourceTriangles": 72177,
+  "triangles": 2643,
+  "sourceBytes": 682736,
+  "bytes": 41016,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "testingTool_multimeter_digital_b01",
+  "group": "tools",
+  "sourceTriangles": 165889,
+  "triangles": 5419,
+  "sourceBytes": 1242356,
+  "bytes": 75264,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "testingTool_obdII_scanner_a01",
+  "group": "tools",
+  "sourceTriangles": 331632,
+  "triangles": 3248,
+  "sourceBytes": 2456660,
+  "bytes": 45816,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "testingTool_obdII_scanner_b01",
+  "group": "tools",
+  "sourceTriangles": 111929,
+  "triangles": 2699,
+  "sourceBytes": 852716,
+  "bytes": 37428,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "testingTool_obdII_scanner_c01",
+  "group": "tools",
+  "sourceTriangles": 107626,
+  "triangles": 2804,
+  "sourceBytes": 857996,
+  "bytes": 39000,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "testingTool_oscilloscope_a01",
+  "group": "tools",
+  "sourceTriangles": 267827,
+  "triangles": 5409,
+  "sourceBytes": 2318012,
+  "bytes": 74884,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "testingTool_oscilloscope_b01",
+  "group": "tools",
+  "sourceTriangles": 174506,
+  "triangles": 3317,
+  "sourceBytes": 1433492,
+  "bytes": 47056,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "testingTool_wheel_alignment_lift_main_b01",
+  "group": "tools",
+  "sourceTriangles": 710975,
+  "triangles": 4975,
+  "sourceBytes": 5962976,
+  "bytes": 67796,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "testingTool_wheel_balancing_machine_a01",
+  "group": "tools",
+  "sourceTriangles": 465002,
+  "triangles": 1651,
+  "sourceBytes": 2965548,
+  "bytes": 22724,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "testingTool_wheel_balancing_machine_b01",
+  "group": "tools",
+  "sourceTriangles": 389466,
+  "triangles": 1776,
+  "sourceBytes": 3164308,
+  "bytes": 23888,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "tireTool_bead_breaker_a01",
+  "group": "tools",
+  "sourceTriangles": 423882,
+  "triangles": 2488,
+  "sourceBytes": 2887480,
+  "bytes": 36768,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "tireTool_bead_breaker_b01",
+  "group": "tools",
+  "sourceTriangles": 55738,
+  "triangles": 852,
+  "sourceBytes": 396596,
+  "bytes": 13932,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "tireTool_bead_breaker_c01",
+  "group": "tools",
+  "sourceTriangles": 450474,
+  "triangles": 1405,
+  "sourceBytes": 3378700,
+  "bytes": 21180,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "tireTool_tire_changer_a01",
+  "group": "tools",
+  "sourceTriangles": 1679032,
+  "triangles": 6661,
+  "sourceBytes": 13143384,
+  "bytes": 93164,
+  "depthMatch": 0.949
+ },
+ {
+  "name": "tireTool_tire_changer_b01",
+  "group": "tools",
+  "sourceTriangles": 2168632,
+  "triangles": 6472,
+  "sourceBytes": 14859012,
+  "bytes": 88296,
+  "depthMatch": 0.955
+ },
+ {
+  "name": "tireTool_tire_changer_c01",
+  "group": "tools",
+  "sourceTriangles": 433488,
+  "triangles": 2801,
+  "sourceBytes": 3233844,
+  "bytes": 37700,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "tool_clamp_c01",
+  "group": "tools",
+  "sourceTriangles": 350266,
+  "triangles": 2699,
+  "sourceBytes": 2205036,
+  "bytes": 34516,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "tool_cutting_hobbyknife_a01",
+  "group": "tools",
+  "sourceTriangles": 51680,
+  "triangles": 359,
+  "sourceBytes": 491920,
+  "bytes": 6016,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "tool_hammer_a01",
+  "group": "tools",
+  "sourceTriangles": 50664,
+  "triangles": 482,
+  "sourceBytes": 653728,
+  "bytes": 7768,
+  "depthMatch": 0.978
+ },
+ {
+  "name": "tool_hammer_a02",
+  "group": "tools",
+  "sourceTriangles": 50664,
+  "triangles": 475,
+  "sourceBytes": 647536,
+  "bytes": 7524,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "tool_hammer_a03",
+  "group": "tools",
+  "sourceTriangles": 50664,
+  "triangles": 485,
+  "sourceBytes": 647624,
+  "bytes": 8064,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "tool_pen_surgical_marking_a01",
+  "group": "tools",
+  "sourceTriangles": 53460,
+  "triangles": 612,
+  "sourceBytes": 436780,
+  "bytes": 9072,
+  "depthMatch": 0.977
+ },
+ {
+  "name": "tool_pliers_a01",
+  "group": "tools",
+  "sourceTriangles": 60770,
+  "triangles": 493,
+  "sourceBytes": 589200,
+  "bytes": 7588,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "tool_power_surgical_b01",
+  "group": "tools",
+  "sourceTriangles": 108722,
+  "triangles": 1900,
+  "sourceBytes": 1164952,
+  "bytes": 29440,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "tool_power_surgical_c01",
+  "group": "tools",
+  "sourceTriangles": 89890,
+  "triangles": 1836,
+  "sourceBytes": 1055420,
+  "bytes": 26640,
+  "depthMatch": 0.972
+ },
+ {
+  "name": "tool_tape_duct_a02",
+  "group": "tools",
+  "sourceTriangles": 368594,
+  "triangles": 1800,
+  "sourceBytes": 2138300,
+  "bytes": 26012,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "tool_tape_duct_a03",
+  "group": "tools",
+  "sourceTriangles": 854246,
+  "triangles": 721,
+  "sourceBytes": 6030620,
+  "bytes": 10452,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "vehicleSupport_axle_differential_stand_a01",
+  "group": "tools",
+  "sourceTriangles": 246786,
+  "triangles": 1851,
+  "sourceBytes": 1420832,
+  "bytes": 34992,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "vehicleSupport_axle_differential_stand_b01",
+  "group": "tools",
+  "sourceTriangles": 862854,
+  "triangles": 2471,
+  "sourceBytes": 4615080,
+  "bytes": 36272,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "vehicleSupport_axle_differential_stand_c01",
+  "group": "tools",
+  "sourceTriangles": 117536,
+  "triangles": 1491,
+  "sourceBytes": 738436,
+  "bytes": 21680,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "vehicleSupport_axle_differential_stand_d01",
+  "group": "tools",
+  "sourceTriangles": 498454,
+  "triangles": 5268,
+  "sourceBytes": 3543768,
+  "bytes": 69524,
+  "depthMatch": 0.967
+ },
+ {
+  "name": "vehicleSupport_floor_jack_a01",
+  "group": "tools",
+  "sourceTriangles": 423472,
+  "triangles": 4837,
+  "sourceBytes": 3005552,
+  "bytes": 65504,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "vehicleSupport_floor_jack_b01",
+  "group": "tools",
+  "sourceTriangles": 480636,
+  "triangles": 7077,
+  "sourceBytes": 3806212,
+  "bytes": 93328,
+  "depthMatch": 0.944
+ },
+ {
+  "name": "vehicleSupport_frame_straightening_crane_a01",
+  "group": "tools",
+  "sourceTriangles": 190730,
+  "triangles": 2860,
+  "sourceBytes": 1348812,
+  "bytes": 35088,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "vehicleSupport_frame_straightening_machine_b01",
+  "group": "tools",
+  "sourceTriangles": 2141039,
+  "triangles": 6830,
+  "sourceBytes": 13356504,
+  "bytes": 99528,
+  "depthMatch": 0.945
+ },
+ {
+  "name": "vehicleSupport_hydraulic_rolling_platform_a01",
+  "group": "tools",
+  "sourceTriangles": 458936,
+  "triangles": 3473,
+  "sourceBytes": 3849572,
+  "bytes": 49536,
+  "depthMatch": 0.96
+ },
+ {
+  "name": "vehicleSupport_hydraulic_rolling_platform_b01",
+  "group": "tools",
+  "sourceTriangles": 660748,
+  "triangles": 6788,
+  "sourceBytes": 5250848,
+  "bytes": 99424,
+  "depthMatch": 0.968
+ },
+ {
+  "name": "vehicleSupport_jack_bottleHydraulic_a01",
+  "group": "tools",
+  "sourceTriangles": 79764,
+  "triangles": 2110,
+  "sourceBytes": 617776,
+  "bytes": 30448,
+  "depthMatch": 0.988
+ },
+ {
+  "name": "vehicleSupport_jack_stand_b01",
+  "group": "tools",
+  "sourceTriangles": 31458,
+  "triangles": 1425,
+  "sourceBytes": 293756,
+  "bytes": 22032,
+  "depthMatch": 0.975
+ },
+ {
+  "name": "vehicleSupport_portable_lift_a01",
+  "group": "tools",
+  "sourceTriangles": 761366,
+  "triangles": 2783,
+  "sourceBytes": 5128984,
+  "bytes": 37788,
+  "depthMatch": 0.964
+ },
+ {
+  "name": "vehicleSupport_rolling_dolly_a01",
+  "group": "tools",
+  "sourceTriangles": 791490,
+  "triangles": 5190,
+  "sourceBytes": 3930452,
+  "bytes": 70248,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "vehicleSupport_rolling_dolly_b01",
+  "group": "tools",
+  "sourceTriangles": 1064138,
+  "triangles": 4970,
+  "sourceBytes": 5678396,
+  "bytes": 65596,
+  "depthMatch": 0.971
+ },
+ {
+  "name": "vehicleSupport_rolling_dolly_c01",
+  "group": "tools",
+  "sourceTriangles": 157082,
+  "triangles": 2657,
+  "sourceBytes": 945780,
+  "bytes": 44588,
+  "depthMatch": 0.974
+ },
+ {
+  "name": "vehicleSupport_rolling_dolly_d01",
+  "group": "tools",
+  "sourceTriangles": 106082,
+  "triangles": 2686,
+  "sourceBytes": 1267000,
+  "bytes": 36204,
+  "depthMatch": 0.961
+ },
+ {
+  "name": "vehicleSupport_scissor_lift_c01",
+  "group": "tools",
+  "sourceTriangles": 1306626,
+  "triangles": 3921,
+  "sourceBytes": 11439340,
+  "bytes": 60988,
+  "depthMatch": 0.966
+ },
+ {
+  "name": "vehicleSupport_transmission_jack_a01",
+  "group": "tools",
+  "sourceTriangles": 413802,
+  "triangles": 5286,
+  "sourceBytes": 2678876,
+  "bytes": 72588,
+  "depthMatch": 0.976
+ },
+ {
+  "name": "vehicleSupport_transmission_jack_b01",
+  "group": "tools",
+  "sourceTriangles": 811946,
+  "triangles": 7606,
+  "sourceBytes": 4414112,
+  "bytes": 97240,
+  "depthMatch": 0.938
+ },
+ {
+  "name": "vehicleSupport_wheel_chock_a01",
+  "group": "tools",
+  "sourceTriangles": 14246,
+  "triangles": 867,
+  "sourceBytes": 193532,
+  "bytes": 12784,
+  "depthMatch": 0.981
+ },
+ {
+  "name": "vehicleSupport_wheel_chock_b01",
+  "group": "tools",
+  "sourceTriangles": 3376,
+  "triangles": 300,
+  "sourceBytes": 73352,
+  "bytes": 4652,
+  "depthMatch": 0.991
+ },
+ {
+  "name": "workshopSystem_scheduleBoard_service_a01",
+  "group": "tools",
+  "sourceTriangles": 87204,
+  "triangles": 293,
+  "sourceBytes": 1443684,
+  "bytes": 6660,
+  "depthMatch": 0.97
+ },
+ {
+  "name": "workstation_factory_a01",
+  "group": "tools",
+  "sourceTriangles": 2789511,
+  "triangles": 28111,
+  "sourceBytes": 22073080,
+  "bytes": 389668,
+  "depthMatch": 0.97
  },
  {
   "name": "airSystem_air_filter_a01",
