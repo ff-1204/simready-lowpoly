@@ -1,9 +1,9 @@
 name: names
-# 물건(GLB)이나 이름 사전이 바뀌면 names/items.csv를 다시 만든다
+# 물건(GLB)이나 이름 사전이 바뀌면 이름 목록(names)과 레조나이트용 파일(resonite)을 다시 만든다
 on:
   push:
     branches: [main, test/prop-shelf]
-    paths: ['lowpoly/**', 'names/words.csv', 'names.mjs', 'classify.mjs', '.github/workflows/names.yml']
+    paths: ['lowpoly/**', 'names/words.csv', 'names.mjs', 'classify.mjs', 'meshx.py', '.github/workflows/names.yml']
 permissions:
   contents: write
 concurrency:
@@ -13,13 +13,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node names.mjs
+      - run: python3 meshx.py
       - run: |
-          git add names
-          git diff --cached --quiet && exit 0
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git commit -m "chore: 물건 이름 목록 갱신"
+          git add names resonite
+          git diff --cached --quiet || git commit -m "chore: 이름 목록과 레조나이트용 파일 갱신"
+          C=$(cat resonite/commit.txt 2>/dev/null || true)
+          if [ -z "$C" ] || ! git merge-base --is-ancestor "$C" HEAD || ! git diff --quiet "$C" HEAD -- resonite/mesh; then
+            git rev-parse HEAD > resonite/commit.txt
+            python3 meshx.py
+            git add resonite
+            git commit -m "chore: 레조나이트용 파일 위치 갱신"
+          fi
           git push

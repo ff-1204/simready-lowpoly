@@ -531,7 +531,7 @@ food_produce_tomato_g01,food,토마토,tomato,トマト,2000,25640,1,food produc
 food_produce_tomato_h01,food,토마토,tomato,トマト,974,13636,1,food produce 음식 食べ物
 food_produce_zucchini_a01,food,주키니,zucchini,ズッキーニ,498,7316,1,food produce 음식 食べ物
 appliance_dishwasher_a01,kitchen,식기세척기,dishwasher,食洗機,1702,23068,1,appliance
-appliance_extractor_a01,kitchen,추출기,extractor,抽出器,275,5312,3,appliance
+appliance_extractor_a01,kitchen,레인지 후드,appliance extractor,レンジフード,275,5312,3,추출기 抽出器
 appliance_refrigerator_a01,kitchen,냉장고,refrigerator,冷蔵庫,1560,25496,3,appliance
 appliance_toaster_a01,kitchen,토스터,toaster,トースター,2409,37680,2,appliance
 dishware_bowl_a01,kitchen,그릇,bowl,ボウル,1000,13204,1,dishware
