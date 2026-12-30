@@ -1,0 +1,3 @@
+sofa_soft_b02|furniture|소파|sofa|ソファ|2
+chair_office_fabric_manager_a01|furniture|사무용 의자|office chair|オフィスチェア|2
+food_produce_tangerine_f01|food|귤|tangerine|みかん|1
