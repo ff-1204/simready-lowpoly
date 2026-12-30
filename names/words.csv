@@ -1,0 +1,1524 @@
+type,en,ko,ja
+drop,accessory,,
+drop,air system,,
+drop,appliance,,
+drop,body part,,
+drop,catheter system,,
+drop,cleaning tool,,
+drop,climate,,
+drop,construction,,
+drop,consumable,,
+drop,consumable additive,,
+drop,cooling system,,
+drop,ct,,
+drop,decor,,
+drop,device,,
+drop,device system,,
+drop,digital system,,
+drop,dishware,,
+drop,dishware plastic,,
+drop,drivetrain,,
+drop,electrical,,
+drop,electrical system,,
+drop,engine,,
+drop,engine component,,
+drop,environment,,
+drop,equipment,,
+drop,exhaust system,,
+drop,facility,,
+drop,facility equipment,,
+drop,facility furniture,,
+drop,facility system,,
+drop,factory,,
+drop,fire protection,,
+drop,fixture,,
+drop,food,,
+drop,food beverage,,
+drop,food box,,
+drop,food dairy,,
+drop,food egg,,
+drop,food fish,,
+drop,food packaged,,
+drop,food prepared,,
+drop,food processed,,
+drop,food produce,,
+drop,fuel system,,
+drop,furniture,,
+drop,hand,,
+drop,hand tool,,
+drop,hardware,,
+drop,hvac,,
+drop,instrument,,
+drop,interior part,,
+drop,kitchenware,,
+drop,lighting,,
+drop,measurement,,
+drop,misc,,
+drop,misc toy,,
+drop,modular,,
+drop,pack,,
+drop,paint container,,
+drop,paint supplies,,
+drop,power,,
+drop,power tool,,
+drop,ppe,,
+drop,ppe eye protection,,
+drop,ppe face protection,,
+drop,ppe hearing protection,,
+drop,prop,,
+drop,robotic,,
+drop,robotics,,
+drop,safety,,
+drop,sanitary,,
+drop,service tool,,
+drop,service tool line,,
+drop,stationary,,
+drop,stationery,,
+drop,steering,,
+drop,steering system,,
+drop,storage,,
+drop,storage system,,
+drop,structure,,
+drop,suspension,,
+drop,testing tool,,
+drop,tire tool,,
+drop,tool,,
+drop,tool cutting,,
+drop,tool power,,
+drop,tools,,
+drop,utensil,,
+drop,utensils,,
+drop,vehicle,,
+drop,vehicle support,,
+drop,ventilation,,
+drop,warehouse,,
+drop,waste management,,
+drop,workshop,,
+drop,xray machine,,
+head,barrier,차단벽,バリア
+head,belt,벨트,ベルト
+head,bread,빵,パン
+head,can,캔,缶
+head,cart,카트,カート
+head,container,용기,容器
+head,detector,감지기,検知器
+head,drum,드럼,ドラム
+head,extinguisher,소화기,消火器
+head,hammer,망치,ハンマー
+head,hose,호스,ホース
+head,ladder,사다리,はしご
+head,lamp,램프,ランプ
+head,lubricant,윤활제,潤滑剤
+head,mask,마스크,マスク
+head,pastel,파스텔,パステル
+head,pump,펌프,ポンプ
+head,sign,표지판,標識
+head,system,장치,システム
+head,trolley,손수레,台車
+head,wrench,렌치,レンチ
+mod,12v,12V,12V
+mod,19,19,19
+mod,2in,2인치,2インチ
+mod,3d,3D,3D
+mod,8oz,8온스,8オンス
+mod,99,99,99
+mod,abc,ABC,ABC
+mod,abrasive,연마용,研磨
+mod,absorbent,흡수,吸収
+mod,ac,에어컨,エアコン
+mod,adams,애덤스,アダムス
+mod,additive,첨가,添加
+mod,adjustable,조절식,調節式
+mod,advanced,고급,高機能
+mod,aid,구급,救急
+mod,air,공기,エア
+mod,alcohol,알코올,アルコール
+mod,aluminium,알루미늄,アルミ
+mod,aluminum,알루미늄,アルミ
+mod,amber,호박색,アンバー
+mod,amf,AMF,AMF
+mod,angle,앵글,アングル
+mod,angled,각진,角度付き
+mod,anti seize,고착 방지,焼付き防止
+mod,armorers,총기용,アーマラー
+mod,artery,동맥,動脈
+mod,articulated,관절식,関節式
+mod,artificial,인공,人工
+mod,assembled,조립된,組立済み
+mod,auto,자동,自動
+mod,automatic,자동,自動
+mod,autoswitch,자동 전환,自動切替
+mod,axial,축류,軸流
+mod,axle,차축,アクスル
+mod,azure,하늘색,アズール
+mod,baby,아기,ベビー
+mod,baking,베이킹,製菓
+mod,ball joint,볼 조인트,ボールジョイント
+mod,barcode,바코드,バーコード
+mod,basic,기본,ベーシック
+mod,bathroom,욕실,浴室
+mod,bed,침대,ベッド
+mod,beige,베이지,ベージュ
+mod,big,큰,大
+mod,bipolar,양극,バイポーラ
+mod,black,검정,黒
+mod,blue,파란,青
+mod,body,차체,ボディ
+mod,bone,뼈,骨
+mod,boxed,상자,箱入り
+mod,braided,편조,編組
+mod,brake,브레이크,ブレーキ
+mod,brake system,브레이크,ブレーキ
+mod,brown,갈색,茶
+mod,bulk,대량,バルク
+mod,burgundy,버건디,バーガンディ
+mod,burnt sienna,번트시에나,バーントシェンナ
+mod,c5w,C5W,C5W
+mod,cake,케이크,ケーキ
+mod,cam,캠,カム
+mod,camper,캠버,キャンバー
+mod,canned,통조림,缶詰
+mod,carbon,활성탄,活性炭
+mod,cardboard,골판지,段ボール
+mod,catering,급식,ケータリング
+mod,catheter,카테터,カテーテル
+mod,ceiling,천장,天井
+mod,ceiling arm,천장 팔형,天井アーム式
+mod,ceiling frame,천장 틀형,天井フレーム式
+mod,ceiling mobile,천장 이동식,天井移動式
+mod,center,가운데,中央
+mod,chemical,화학용,耐薬品
+mod,chicken,닭,鶏
+mod,chrome orange,크롬 오렌지,クロムオレンジ
+mod,circlip,스냅링,サークリップ
+mod,cleaning,청소,清掃
+mod,clear,투명,透明
+mod,close,닫힌,閉じた
+mod,closed,닫힌,閉じた
+mod,closed head,밀폐형,クローズド
+mod,cloth,천,布
+mod,cloth soft,천,布
+mod,clothes,옷,衣類
+mod,co2,이산화탄소,CO2
+mod,coffee,커피,コーヒー
+mod,combination,복합,コンビネーション
+mod,combo,겸용,コンボ
+mod,compact,소형,コンパクト
+mod,composition,모음,まとめ
+mod,contained,일체형,一体型
+mod,control,조작,制御
+mod,convertible,변형,コンバーチブル
+mod,coolant,냉각수,冷却水
+mod,corded,유선,コード式
+mod,cordless,무선,コードレス
+mod,cork,코르크,コルク
+mod,corked,코르크 마개,コルク栓
+mod,corn,옥수수,とうもろこし
+mod,corner,모서리,コーナー
+mod,corner in,안쪽 모서리,内コーナー
+mod,corner out,바깥 모서리,外コーナー
+mod,corrugated,골판지,段ボール
+mod,crank,크랭크,クランク
+mod,curved,굽은,曲がり
+mod,cutting,절단용,切断
+mod,cylindrical,원통형,円筒
+mod,dairy,유제품,乳製品
+mod,dark,진한,濃い
+mod,deep,깊은,深い
+mod,deluxe,고급,デラックス
+mod,depth,깊이,深さ
+mod,diagnostic,진단,診断
+mod,diagonal,대각,斜め
+mod,dial,바늘식,ダイヤル
+mod,diesel,디젤,ディーゼル
+mod,digital,디지털,デジタル
+mod,disposable,일회용,使い捨て
+mod,dissecting,해부,解剖
+mod,dog bone,개뼈다귀형,ドッグボーン
+mod,domed,둥근 뚜껑,ドーム型
+mod,double,2단,ダブル
+mod,dpf,DPF,DPF
+mod,drain,배출,排出
+mod,dual,이중,デュアル
+mod,egr,EGR,EGR
+mod,electric,전기,電動
+mod,electronic,전자,電子
+mod,emergency,응급,救急
+mod,empty,빈,空の
+mod,engine,엔진,エンジン
+mod,enhanced,강화,強化
+mod,enter,들어가기,進入
+mod,ev,전기차,EV
+mod,exterior,외부,外装
+mod,fabric,천,布
+mod,face,얼굴,顔
+mod,factory,공장용,工場用
+mod,fiber,섬유,ファイバー
+mod,fiberglass,유리섬유,グラスファイバー
+mod,fire,화재,火災
+mod,fire resistant,방염,耐火
+mod,fire safe,방화,防火
+mod,first,첫,第一
+mod,first aid,구급,救急
+mod,fixed,고정식,固定式
+mod,flammable,인화성,可燃物
+mod,flat,납작,平型
+mod,flexible,휘는,フレキシブル
+mod,flood,투광,投光
+mod,floor,바닥,床
+mod,foldable,접이식,折りたたみ
+mod,folded,접은,たたんだ
+mod,folding,접이식,折りたたみ
+mod,foldout,펼침식,展開式
+mod,fresh,신선한,新鮮な
+mod,front,앞,フロント
+mod,fuel,연료,燃料
+mod,galvanized,아연도금,亜鉛めっき
+mod,glass,유리,ガラス
+mod,glossy,광택,光沢
+mod,gold,금색,金
+mod,grass green,풀색,草色
+mod,gravity feed,중력식,重力式
+mod,gray,회색,灰
+mod,grease,그리스,グリース
+mod,green,초록,緑
+mod,grit,그릿,グリット
+mod,groove,홈,溝
+mod,groove joint,워터펌프,ウォーターポンプ
+mod,h1,H1,H1
+mod,h10m,높이 10m,高さ10m
+mod,h11,H11,H11
+mod,h3m,높이 3m,高さ3m
+mod,h7,H7,H7
+mod,hard,단단한,ハード
+mod,head,헤드,ヘッド
+mod,heavy,무거운,ヘビー
+mod,heavy duty,튼튼한,ヘビーデューティー
+mod,heavyduty,튼튼한,ヘビーデューティー
+mod,hex,육각,六角
+mod,high,높은,高
+mod,high res,고해상도,高解像度
+mod,hobbyknife,공예,ホビー
+mod,home,집,家
+mod,hospital,병원,病院
+mod,hot,뜨거운,熱い
+mod,hvls,대형,大型
+mod,hydraulic,유압,油圧
+mod,hygiene,위생,衛生
+mod,ii,2,II
+mod,impact,충격,インパクト
+mod,industrial,산업용,産業用
+mod,infusion,수액,輸液
+mod,inner,안쪽,内側
+mod,inspection,점검,点検
+mod,insulin,인슐린,インスリン
+mod,inter,중간,中間
+mod,interior,실내,内装
+mod,irish,아일랜드식,アイルランド風
+mod,iron,철제,鉄
+mod,l shape,L자형,L型
+mod,laboratory,실험실,実験室
+mod,large,큰,大
+mod,laser,레이저,レーザー
+mod,leather,가죽,革
+mod,left,왼쪽,左
+mod,lemon yellow,레몬노랑,レモンイエロー
+mod,light,연한,薄い
+mod,light duty,경작업,軽作業
+mod,linear,일자,直線
+mod,lithium,리튬,リチウム
+mod,locking,잠금,ロッキング
+mod,long,긴,ロング
+mod,loose,풀린,緩んだ
+mod,low,낮은,ロー
+mod,low profile,저상형,低床
+mod,lower,아래,ロア
+mod,lush green,싱그러운 초록,ラッシュグリーン
+mod,m04,M4,M4
+mod,m12,M12,M12
+mod,m16,M16,M16
+mod,m20,M20,M20
+mod,m4,M4,M4
+mod,m8,M8,M8
+mod,machine,기계,機械
+mod,main,주,メイン
+mod,manager,중역용,役員用
+mod,manual,수동,手動
+mod,mechanic,정비사,整備士
+mod,medical,의료용,医療用
+mod,mega,메가,メガ
+mod,metal,금속,金属
+mod,micro,마이크로,マイクロ
+mod,microfiber,극세사,マイクロファイバー
+mod,midi,중형,ミディ
+mod,mini,미니,ミニ
+mod,mint,민트,ミント
+mod,mixed,섞인,混合
+mod,mobile,이동식,移動式
+mod,modular,조립식,モジュール式
+mod,mount,설치,マウント
+mod,movable,이동식,可動式
+mod,multi,여러,マルチ
+mod,multi door,여러 칸,多扉
+mod,multi purpose,다용도,多目的
+mod,multi stream,분리형,分別
+mod,multi tier,여러 단,多段
+mod,nasal,코,鼻
+mod,natural,자연색,ナチュラル
+mod,nesting,겹침형,入れ子
+mod,not,금지,禁止
+mod,office,사무용,オフィス
+mod,oil,오일,オイル
+mod,oily,기름,油
+mod,open,열린,開いた
+mod,orange,주황,オレンジ
+mod,outer,바깥,外側
+mod,overhead,천장,天井
+mod,p21w,P21W,P21W
+mod,packing,포장,梱包
+mod,padded,푹신한,クッション
+mod,paint,페인트,塗料
+mod,painted,칠한,塗装
+mod,painting,도장,塗装
+mod,paper,종이,紙
+mod,pasta,파스타,パスタ
+mod,patient,환자,患者
+mod,pedestal,스탠드형,スタンド
+mod,ph1,PH1,PH1
+mod,ph2,PH2,PH2
+mod,phillips,십자,プラス
+mod,physics,물리,物理
+mod,pink,분홍,ピンク
+mod,plastic,플라스틱,プラスチック
+mod,plum,자두색,プラム
+mod,plywood,합판,合板
+mod,pneumatic,공압,空気圧
+mod,portable,휴대용,携帯用
+mod,power,전원,電源
+mod,pressure,압력,圧力
+mod,printer,프린터,プリンター
+mod,protection,보호,保護
+mod,prussian blue,프러시안블루,プルシアンブルー
+mod,pulse,맥박,パルス
+mod,purpose,용도,用途
+mod,py21w,PY21W,PY21W
+mod,rackable,랙용,ラック用
+mod,rear,뒤,リア
+mod,rearward,뒤쪽,後方
+mod,reciprocating,왕복,レシプロ
+mod,rectangle,직사각,長方形
+mod,rectangular,직사각,長方形
+mod,recycled,재활용,再生
+mod,red,빨간,赤
+mod,remote,원격,リモート
+mod,retractable,되감기,巻取式
+mod,right,오른쪽,右
+mod,rigid,고정형,リジッド
+mod,rocker,로커,ロッカー
+mod,rolling,바퀴 달린,キャスター付き
+mod,rotary,회전식,回転式
+mod,rough,거친,粗い
+mod,round,둥근,丸型
+mod,rubber,고무,ゴム
+mod,rum,럼,ラム
+mod,safety,안전,安全
+mod,scale,저울,秤
+mod,scissor,가위식,シザー
+mod,scored,칼집 낸,切れ目入り
+mod,screw top,돌림마개,ネジ蓋
+mod,security,보안,警備
+mod,self,자체,セルフ
+mod,selfretaining,자동 고정,自在
+mod,serpentine,구동,サーペンタイン
+mod,service,서비스,サービス
+mod,shape,모양,形
+mod,shaped,성형,成形
+mod,side,옆,サイド
+mod,silicone,실리콘,シリコン
+mod,silver,은색,銀
+mod,single,단일,シングル
+mod,siphon feed,흡상식,吸上式
+mod,skingrafting,피부 이식,植皮
+mod,slot,홈,スロット
+mod,slotted,일자,マイナス
+mod,small,작은,小
+mod,soft,부드러운,ソフト
+mod,soft face,연질,ソフトフェイス
+mod,soft peach,연한 복숭아색,ソフトピーチ
+mod,solid,튼튼한,ソリッド
+mod,spare,예비,予備
+mod,square,네모,四角
+mod,stack,묶음,束
+mod,stacked,쌓은,積み重ね
+mod,stainless,스테인리스,ステンレス
+mod,stand,스탠드,スタンド
+mod,standard,기본,標準
+mod,standing,스탠드형,スタンド型
+mod,steel,철제,スチール
+mod,steel stainless,스테인리스,ステンレス
+mod,stick,스틱,スティック
+mod,storage,보관,収納
+mod,straight,곧은,ストレート
+mod,striped,줄무늬,ストライプ
+mod,super,슈퍼,スーパー
+mod,supply,공급,供給
+mod,surgery,수술,手術
+mod,surgical,수술용,手術用
+mod,suspended,매다는,吊り下げ
+mod,t slot,T홈,Tスロット
+mod,t10,T10,T10
+mod,t20,T20,T20
+mod,t30,T30,T30
+mod,tacky,끈끈한,粘着性
+mod,tactical,전술,タクティカル
+mod,tail,뒤,テール
+mod,task,작업,作業
+mod,tea,차,茶
+mod,thermal,열감지,熱感知
+mod,thin,얇은,細い
+mod,thin peach,얇은 복숭아색,細いピーチ
+mod,tight,조인,締めた
+mod,tire,타이어,タイヤ
+mod,tool,공구,工具
+mod,top,윗면,天面
+mod,torpedo,어뢰형,魚雷型
+mod,torx,별,トルクス
+mod,transparent,투명,透明
+mod,transport,운반,運搬
+mod,trash,쓰레기,ゴミ
+mod,true blue,트루블루,トゥルーブルー
+mod,type2,타입2,タイプ2
+mod,ultramarine,군청,ウルトラマリン
+mod,upper,위,アッパー
+mod,used,폐,使用済み
+mod,utility,다용도,多用途
+mod,uvc,UV-C,UV-C
+mod,v12,V12,V12
+mod,v6,V6,V6
+mod,v8,V8,V8
+mod,vending,자판,自販
+mod,vermilion,주홍,バーミリオン
+mod,vertical,세로,縦型
+mod,video,영상,映像
+mod,vinyl,비닐,ビニール
+mod,violet,보라,紫
+mod,visitor,방문객,来客
+mod,w5w,W5W,W5W
+mod,wall,벽,壁
+mod,wall mount,벽걸이,壁掛け
+mod,wall mounted,벽걸이,壁掛け
+mod,warm,따뜻한,暖
+mod,waste,폐기물,廃棄物
+mod,water,물,水
+mod,watercolor,수채,水彩
+mod,wd40,WD-40,WD-40
+mod,wet,젖은,濡れた
+mod,wheel,바퀴,ホイール
+mod,wheeled,바퀴 달린,車輪付き
+mod,white,흰,白
+mod,wide,넓은,幅広
+mod,wind back,되감기,巻戻し
+mod,wing,날개,ウィング
+mod,wood,나무,木製
+mod,wooden,나무,木製
+mod,work,작업,作業
+mod,wrinkled,구겨진,しわ
+mod,yellow,노란,黄
+mod,yellow green,연두,黄緑
+noun,3d printer,3D 프린터,3Dプリンター
+noun,abs,ABS,ABS
+noun,absorbent pad stack,흡수 패드 묶음,吸収パッドの束
+noun,absorber,완충기,アブソーバー
+noun,ac recharge recovery machine,에어컨 냉매 충전기,エアコンガス充填機
+noun,additive oil smoke stop,오일 연기 방지제,オイル煙止め剤
+noun,advanced code reader,고급 코드 리더기,高機能コードリーダー
+noun,air compressor,공기 압축기,エアコンプレッサー
+noun,air dryer,공기 건조기,エアドライヤー
+noun,air filter,공기 필터,エアフィルター
+noun,air filter box,공기 필터 상자,エアフィルターボックス
+noun,air hose reel,공기 호스 릴,エアホースリール
+noun,air mover,송풍기,送風機
+noun,air ratchet,에어 라쳇,エアラチェット
+noun,alarm,경보기,警報器
+noun,alarm siren,경보 사이렌,警報サイレン
+noun,alignment,정렬,アライメント
+noun,alignment machine,휠 정렬기,アライメントテスター
+noun,alternator,발전기,オルタネーター
+noun,analyzer,분석기,アナライザー
+noun,anesthesia,마취,麻酔
+noun,anesthesia machine,마취기,麻酔器
+noun,anesthesia mask,마취 마스크,麻酔マスク
+noun,antifreeze,부동액,不凍液
+noun,antifreeze coolant,냉각수 부동액,冷却水不凍液
+noun,apple,사과,りんご
+noun,apple granny smith,초록 사과,グラニースミスりんご
+noun,apple red delicous,빨간 사과,レッドデリシャスりんご
+noun,area,구역,エリア
+noun,arm,팔,アーム
+noun,arm articulated support,관절식 지지 팔,関節式サポートアーム
+noun,armrest,팔걸이,アームレスト
+noun,assembly,조립품,アセンブリ
+noun,assembly electric engine,전기 모터,電気モーター
+noun,avocado,아보카도,アボカド
+noun,axle shaft,차축,アクスルシャフト
+noun,bag,가방,バッグ
+noun,bagel,베이글,ベーグル
+noun,baguette,바게트,バゲット
+noun,balancing machine,균형 측정기,バランサー
+noun,ball,공,ボール
+noun,ball bearing,볼 베어링,ボールベアリング
+noun,banana,바나나,バナナ
+noun,banana bunch,바나나 송이,バナナの房
+noun,bandage,붕대,包帯
+noun,bar,바,バー
+noun,bar soap,비누,固形石鹸
+noun,barrel,통,樽
+noun,barricade,바리케이드,バリケード
+noun,base,받침,ベース
+noun,basin,대야,洗面器
+noun,basket,바구니,かご
+noun,basket fruit hanger,과일 걸이 바구니,フルーツハンガーバスケット
+noun,bass,농어,バス
+noun,bat,라켓,ラケット
+noun,batard,바타르,バタール
+noun,battery,배터리,バッテリー
+noun,battery 9v,9V 건전지,9V電池
+noun,battery 9v case,9V 건전지 케이스,9V電池ケース
+noun,bead breaker,비드 브레이커,ビードブレーカー
+noun,beam,기둥,ビーム
+noun,beam mount,기둥 받침,ビームマウント
+noun,beans,콩,豆
+noun,bearing,베어링,ベアリング
+noun,bearing ball,볼 베어링,ボールベアリング
+noun,bed hospital,병원 침대,病院用ベッド
+noun,bedding,이불,寝具
+noun,bedside,침대 옆,ベッドサイド
+noun,beer bottle,맥주병,ビール瓶
+noun,bell pepper,피망,ピーマン
+noun,belt serpentine,구동 벨트,サーペンタインベルト
+noun,belt timing,타이밍 벨트,タイミングベルト
+noun,bench,작업대,作業台
+noun,benches,작업대,作業台
+noun,beverage,음료,飲料
+noun,beverage fridge display,음료 냉장고,飲料用冷蔵庫
+noun,beverage station break area,음료 코너,ドリンクコーナー
+noun,bin,통,ビン
+noun,bin waste,폐기물 통,ゴミ箱
+noun,binder,바인더,バインダー
+noun,bitter melon,여주,ゴーヤ
+noun,blade,날,ブレード
+noun,blades,날,ブレード
+noun,blinds,블라인드,ブラインド
+noun,blinds window,창문 블라인드,窓用ブラインド
+noun,block,블록,ブロック
+noun,blood,혈액,血液
+noun,blood bag,혈액 팩,血液バッグ
+noun,blood glucosemeter,혈당계,血糖計
+noun,blood line,혈액관,血液ライン
+noun,blood pressure monitor,혈압계,血圧計
+noun,blow,망치,ハンマー
+noun,board,판,ボード
+noun,boards,판자,板
+noun,boards wooden,나무판자,木の板
+noun,boc choy,청경채,チンゲンサイ
+noun,body part hood,보닛,ボンネット
+noun,body part interior roof panel,실내 천장 패널,ルーフ内装パネル
+noun,bolt,볼트,ボルト
+noun,bone rongeurs,뼈 절단 겸자,骨鉗子
+noun,book,책,本
+noun,boot,고무 덮개,ブーツ
+noun,boot lid,트렁크 뚜껑,トランクリッド
+noun,booth,부스,ブース
+noun,bot,로봇,ロボット
+noun,bottle,병,瓶
+noun,bottle corked,코르크 마개 병,コルク栓ボトル
+noun,bottle mustard,머스터드,マスタード
+noun,bottled drink,병 음료,ボトル飲料
+noun,bottled water,생수,ペットボトルの水
+noun,bowl,그릇,ボウル
+noun,box,상자,箱
+noun,box cracker,크래커 상자,クラッカーの箱
+noun,box gelatin,젤라틴 상자,ゼラチンの箱
+noun,box glove,장갑 상자,手袋の箱
+noun,box sugar,설탕 상자,砂糖の箱
+noun,boxed drink,팩 음료,紙パック飲料
+noun,boxed food,상자 식품,箱入り食品
+noun,bracket,브래킷,ブラケット
+noun,brake booster,브레이크 부스터,ブレーキブースター
+noun,brake caliper piston wind back kit,캘리퍼 피스톤 되감기 세트,キャリパーピストン戻しツール
+noun,brake fluid,브레이크액,ブレーキフルード
+noun,brake master cylinder,브레이크 마스터 실린더,ブレーキマスターシリンダー
+noun,brake rotor,브레이크 디스크,ブレーキローター
+noun,brakes,브레이크,ブレーキ
+noun,bread cinnamon raisin swirl,시나몬 건포도 빵,シナモンレーズンパン
+noun,bread dark rye,진한 호밀빵,黒ライ麦パン
+noun,bread farmer sourdough,농부 사워도우 빵,田舎風サワードウ
+noun,bread heart sweet roll,하트 롤빵,ハート型ロールパン
+noun,bread loaf,식빵,食パン
+noun,bread raisin roll,건포도 롤빵,レーズンロールパン
+noun,bread roll,롤빵,ロールパン
+noun,bread rolls,롤빵,ロールパン
+noun,bread scored spiral,나선 칼집 빵,らせん切れ目パン
+noun,bread sesame bread roll,참깨 롤빵,ごまロールパン
+noun,bread sourdough deep score,깊은 칼집 사워도우 빵,深い切れ目のサワードウ
+noun,break area,휴게 공간,休憩エリア
+noun,breaker bar,브레이커 바,ブレーカーバー
+noun,brioche,브리오슈,ブリオッシュ
+noun,broccoli,브로콜리,ブロッコリー
+noun,brownie,브라우니,ブラウニー
+noun,brush,붓,ブラシ
+noun,bucket,양동이,バケツ
+noun,bucket mop,대걸레 양동이,モップバケツ
+noun,bucket seat,버킷 시트,バケットシート
+noun,bucky,버키,ブッキー
+noun,bucky stand,엑스레이 촬영대,ブッキースタンド
+noun,bucky table,엑스레이 테이블,ブッキーテーブル
+noun,buffer,버퍼,バッファー
+noun,buffer polisher,광택기,ポリッシャー
+noun,bulb,전구,電球
+noun,bumper,범퍼,バンパー
+noun,bunch,송이,房
+noun,cabin filter,실내 필터,キャビンフィルター
+noun,cabinet,수납장,キャビネット
+noun,cabinet drum flammable,인화물 드럼 보관함,可燃物ドラム保管庫
+noun,cabinet file,서류 수납장,書類キャビネット
+noun,cabinet for drugs,약품 수납장,薬品キャビネット
+noun,cable,케이블,ケーブル
+noun,caddy,정리함,キャディ
+noun,caliper,캘리퍼,キャリパー
+noun,camera,카메라,カメラ
+noun,camera inspection kit,점검 카메라 세트,点検カメラセット
+noun,camper plate,캠버 플레이트,キャンバープレート
+noun,camshaft,캠축,カムシャフト
+noun,can tin,깡통,ブリキ缶
+noun,can tomato soup,토마토 수프 캔,トマトスープ缶
+noun,candle,양초,キャンドル
+noun,candles,양초,キャンドル
+noun,candles tea,티라이트 양초,ティーキャンドル
+noun,canister,통,キャニスター
+noun,canned food,통조림,缶詰
+noun,cannulae,캐뉼라,カニューレ
+noun,car,자동차,車
+noun,car frame,차체 골격,車体フレーム
+noun,car mirror,자동차 거울,車のミラー
+noun,car side mirror,사이드 미러,サイドミラー
+noun,car view mirror,룸미러,ルームミラー
+noun,carburetor,카뷰레터,キャブレター
+noun,carrot,당근,にんじん
+noun,carry,운반,運搬
+noun,cart equipment diagnostic,진단 장비 카트,診断機器カート
+noun,cart luggage platform,짐수레,荷物カート
+noun,case,케이스,ケース
+noun,catalytic converter,촉매 변환기,触媒コンバーター
+noun,catheter positioning system,카테터 위치 조정 장치,カテーテル位置決め装置
+noun,ceiling extractor,천장 환풍기,天井換気扇
+noun,ceiling fan,천장 선풍기,シーリングファン
+noun,ceiling lamp,천장등,シーリングライト
+noun,cereal,시리얼,シリアル
+noun,chain,체인,チェーン
+noun,chair,의자,椅子
+noun,chalk stick,분필,チョーク
+noun,champagne bottle,샴페인병,シャンパンボトル
+noun,changer,교환기,チェンジャー
+noun,charger,충전기,充電器
+noun,cheese,치즈,チーズ
+noun,chest,서랍장,チェスト
+noun,chips,감자칩,ポテトチップス
+noun,chock,고임목,輪止め
+noun,chocolate,초콜릿,チョコレート
+noun,cinnamon,시나몬,シナモン
+noun,clamp,클램프,クランプ
+noun,clay,점토,粘土
+noun,cleaner,세정제,クリーナー
+noun,cleaning brush,청소 솔,掃除ブラシ
+noun,clip,클립,クリップ
+noun,clock,시계,時計
+noun,clock alarm,자명종,目覚まし時計
+noun,clogs,슬리퍼,サンダル
+noun,clutch plate,클러치판,クラッチ板
+noun,code reader,코드 리더기,コードリーダー
+noun,coffee cup,커피 컵,コーヒーカップ
+noun,coffee station,커피 코너,コーヒーコーナー
+noun,coilover,코일오버,車高調
+noun,coilover front remote reservoir,앞 코일오버,フロント車高調
+noun,collar,틀,カラー
+noun,column,기둥,柱
+noun,component,부품,部品
+noun,composition open,열린 상자 모음,開いた箱のまとめ
+noun,compressor,압축기,コンプレッサー
+noun,compressor valve spring,밸브 스프링 압축기,バルブスプリングコンプレッサー
+noun,computer,컴퓨터,パソコン
+noun,computer desktop tower,데스크톱 본체,デスクトップ本体
+noun,condiment,소스,調味料
+noun,console,콘솔,コンソール
+noun,container system sterilising,멸균 용기,滅菌容器
+noun,control arm,컨트롤 암,コントロールアーム
+noun,control arm link,컨트롤 암 링크,コントロールアームリンク
+noun,conveyor,컨베이어,コンベア
+noun,conveyor belt,컨베이어 벨트,ベルトコンベア
+noun,cooler,냉수기,クーラー
+noun,cord,전선,コード
+noun,cord reel,전선 릴,コードリール
+noun,corn cob,옥수수,とうもろこし
+noun,counter,카운터,カウンター
+noun,cracker,크래커,クラッカー
+noun,crane,크레인,クレーン
+noun,crankshaft,크랭크축,クランクシャフト
+noun,crate,운반 상자,クレート
+noun,croissant,크루아상,クロワッサン
+noun,cross peen,크로스핀,クロスピーン
+noun,crusher,압착기,クラッシャー
+noun,cube,큐브,キューブ
+noun,cucumber,오이,きゅうり
+noun,cup,컵,カップ
+noun,cup paper,종이컵,紙コップ
+noun,cup paper stacked,쌓은 종이컵,積み重ね紙コップ
+noun,cup tea,찻잔,ティーカップ
+noun,cupcake,컵케이크,カップケーキ
+noun,cutters,절단기,カッター
+noun,cutting board,도마,まな板
+noun,cylinder,실린더,シリンダー
+noun,cylinder fixed,고정식 실린더,固定式シリンダー
+noun,cylinder head,실린더 헤드,シリンダーヘッド
+noun,cylinder piston,실린더 피스톤,シリンダーピストン
+noun,danish,데니시 빵,デニッシュ
+noun,dashboard,계기판,ダッシュボード
+noun,defibrillator,제세동기,除細動器
+noun,desk,책상,机
+noun,desktop tower,데스크톱 본체,デスクトップ本体
+noun,detector smoke fire,연기 감지기,煙検知器
+noun,detector thermal fire,열 감지기,熱検知器
+noun,device,기기,機器
+noun,differential,차동 장치,デファレンシャル
+noun,differential axle oil,차동 장치 오일,デフオイル
+noun,dilator,확장기,拡張器
+noun,disconnect kit,분리 공구 세트,分離工具セット
+noun,dish soap,주방 세제,食器用洗剤
+noun,dishwasher,식기세척기,食洗機
+noun,disinfectant,소독제,消毒液
+noun,dispenser,디스펜서,ディスペンサー
+noun,dispensing,주입기,注入器
+noun,display,화면,ディスプレイ
+noun,disposal,수거함,回収箱
+noun,do,하기,する
+noun,dock,하역장,ドック
+noun,dolly,돌리,ドーリー
+noun,donut,도넛,ドーナツ
+noun,door,문,ドア
+noun,door assembled,조립된 문,組立済みドア
+noun,dragon fruit,용과,ドラゴンフルーツ
+noun,drain cart oil pump,오일 배출 카트,オイルドレンカート
+noun,drain pan,받이통,ドレンパン
+noun,drain pan oil,오일 받이통,オイルドレンパン
+noun,drainage,배액관,ドレナージ
+noun,drape,수술포,ドレープ
+noun,drill,드릴,ドリル
+noun,drink,음료,飲み物
+noun,drinks,음료,飲み物
+noun,drive shaft,구동축,ドライブシャフト
+noun,driver,드라이버,ドライバー
+noun,drugs,약품,薬品
+noun,drum oil,오일 드럼,オイルドラム
+noun,dryer,건조기,ドライヤー
+noun,dumpling,덤핑,ダンプ
+noun,dynamometer,동력계,ダイナモメーター
+noun,ear muffs,귀덮개,イヤーマフ
+noun,ear plugs,귀마개,耳栓
+noun,egg,달걀,卵
+noun,egg chicken,달걀,卵
+noun,eggplant,가지,なす
+noun,electric engine,전기 모터,電気モーター
+noun,electrosurgical,전기 수술,電気手術
+noun,emission tester,배기가스 측정기,排ガステスター
+noun,end link,엔드 링크,エンドリンク
+noun,endoscope,내시경,内視鏡
+noun,endoscopy,내시경,内視鏡
+noun,engine control module,엔진 제어 장치,エンジン制御ユニット
+noun,engine mount,엔진 마운트,エンジンマウント
+noun,engine oil,엔진 오일,エンジンオイル
+noun,engine oil pan,엔진 오일 팬,エンジンオイルパン
+noun,entrance,입구,入口
+noun,equipment,장비,機器
+noun,exhaust,배기,排気
+noun,exhaust extractor hose reel,배기 호스 릴,排気ホースリール
+noun,exhaust manifold,배기 매니폴드,エキゾーストマニホールド
+noun,extension,연장선,延長コード
+noun,extension bar,연장대,エクステンションバー
+noun,extension cord,연장선,延長コード
+noun,extention,연장,伸縮
+noun,extinguisher stand,소화기 스탠드,消火器スタンド
+noun,extractor,추출기,抽出器
+noun,extractor ceiling,천장 환풍기,天井換気扇
+noun,extractor fluid,오일 추출기,オイル抽出器
+noun,extrusion,프로파일,フレーム材
+noun,eye glasses,안경,メガネ
+noun,eyeglasses,안경,メガネ
+noun,eyewash station,눈 세척대,洗眼台
+noun,eyewash station combo shower,샤워 겸용 눈 세척대,シャワー付き洗眼台
+noun,eyewash station stand self contained,자립형 눈 세척대,自立式洗眼台
+noun,face shield,안면 보호대,フェイスシールド
+noun,facemask,마스크,マスク
+noun,fan,선풍기,扇風機
+noun,fan shroud,팬 덮개,ファンシュラウド
+noun,farmer,농부,農夫
+noun,faucet,수도꼭지,蛇口
+noun,faucet single lever,수도꼭지,シングルレバー蛇口
+noun,fauset,수도꼭지,蛇口
+noun,fence,울타리,フェンス
+noun,fender,펜더,フェンダー
+noun,fever,체온,体温
+noun,filter,필터,フィルター
+noun,finder,탐지기,ファインダー
+noun,fire alarm wall switch,화재 경보 스위치,火災報知スイッチ
+noun,fire extinguisher,소화기,消火器
+noun,fire extinguisher powder,분말 소화기,粉末消火器
+noun,fire safety point trolley,소방 용품 수레,消防用品カート
+noun,first aid cabinet,구급함,救急キャビネット
+noun,first aid kit,구급상자,救急箱
+noun,first aid kit box,구급상자,救急箱
+noun,first aid kit case,구급상자 케이스,救急箱ケース
+noun,first aid point trolley,구급 용품 수레,救急用品カート
+noun,fish,생선,魚
+noun,fitting,이음쇠,継手
+noun,fixture,설비,設備
+noun,fluid,액체,液体
+noun,fluid pump,액체 펌프,液体ポンプ
+noun,flywheel,플라이휠,フライホイール
+noun,food,음식,食べ物
+noun,food condiment ketchup,케첩,ケチャップ
+noun,food egg chicken,달걀,卵
+noun,food produce orange,오렌지,オレンジ
+noun,for,용,用
+noun,forceps,겸자,鉗子
+noun,fork,포크,フォーク
+noun,forklift,지게차,フォークリフト
+noun,frame,틀,フレーム
+noun,frame straightening crane,차체 교정 크레인,車体矯正クレーン
+noun,frame straightening machine,차체 교정기,車体矯正機
+noun,fridge,냉장고,冷蔵庫
+noun,fruit,과일,果物
+noun,fruit hanger,과일 걸이,フルーツハンガー
+noun,fuel filter,연료 필터,燃料フィルター
+noun,fuel injector,연료 분사기,燃料インジェクター
+noun,funnel,깔때기,漏斗
+noun,funnel flexible spout,휘는 깔때기,フレキシブル漏斗
+noun,fuse,퓨즈,ヒューズ
+noun,garlic,마늘,にんにく
+noun,garlic bulb,통마늘,にんにく玉
+noun,gasket,개스킷,ガスケット
+noun,gasket head,헤드 개스킷,ヘッドガスケット
+noun,gasket intake manifold,흡기 매니폴드 개스킷,インテークマニホールドガスケット
+noun,gate,문,ゲート
+noun,gate safety,안전문,安全ゲート
+noun,gauge,게이지,ゲージ
+noun,gearbox,기어 박스,ギアボックス
+noun,gelatin,젤라틴,ゼラチン
+noun,gin bottle,진 병,ジンボトル
+noun,glass 8oz,8온스 유리컵,8オンスグラス
+noun,glass tumbler,유리컵,タンブラー
+noun,glass vase,유리 꽃병,ガラスの花瓶
+noun,glass wine,와인 잔,ワイングラス
+noun,glass wine flute,샴페인 잔,シャンパングラス
+noun,glasses,안경,メガネ
+noun,glove,장갑,手袋
+noun,gloves,장갑,手袋
+noun,glucosemeter,혈당계,血糖計
+noun,goggles,고글,ゴーグル
+noun,golf ball,골프공,ゴルフボール
+noun,grape,포도,ぶどう
+noun,grease gun,그리스 건,グリースガン
+noun,grease gun lever,그리스 건,グリースガン
+noun,grid,격자,グリッド
+noun,grid ceiling,천장 격자,天井グリッド
+noun,grille,그릴,グリル
+noun,grinder,그라인더,グラインダー
+noun,guard,보호대,ガード
+noun,guard rail,가드레일,ガードレール
+noun,guide,가이드,ガイド
+noun,half mask,반면형 마스크,半面マスク
+noun,hammer dead blow,무반동 망치,無反動ハンマー
+noun,hammer rubber mallet,고무망치,ゴムハンマー
+noun,hammer sledge,대형 망치,大ハンマー
+noun,hand drill,손 드릴,ハンドドリル
+noun,hand dryer,손 건조기,ハンドドライヤー
+noun,hand truck,손수레,台車
+noun,handle,손잡이,ハンドル
+noun,handsaw,톱,のこぎり
+noun,hard case,하드 케이스,ハードケース
+noun,hard hat,안전모,ヘルメット
+noun,hard hat face shield,안면 보호 안전모,フェイスシールド付きヘルメット
+noun,harvest,수확,収穫
+noun,head hard hat,안전모,ヘルメット
+noun,head light,전조등,ヘッドライト
+noun,headlight,전조등,ヘッドライト
+noun,heart,하트,ハート
+noun,heat gun,열풍기,ヒートガン
+noun,heater,난로,ヒーター
+noun,heater electric box,전기 난로,電気ヒーター
+noun,helmet,헬멧,ヘルメット
+noun,helmet hard hat,안전모,ヘルメット
+noun,hemodialysis,혈액 투석기,血液透析装置
+noun,hemodialysis machine,혈액 투석기,血液透析装置
+noun,hex driver,육각 드라이버,六角ドライバー
+noun,hex driver t handle,T자형 육각 드라이버,T型六角ドライバー
+noun,hex key,육각 렌치,六角レンチ
+noun,hex key l shape assembled,L자형 육각 렌치 세트,L型六角レンチセット
+noun,hoist,호이스트,ホイスト
+noun,holder,거치대,ホルダー
+noun,hood,후드,フード
+noun,hook,고리,フック
+noun,hopper,호퍼,ホッパー
+noun,hopper dumpling,덤핑 호퍼,ダンプホッパー
+noun,hose clamp,호스 클램프,ホースクランプ
+noun,hose hydraulic,유압 호스,油圧ホース
+noun,hose reel,호스 릴,ホースリール
+noun,hospital bed standard,병원 침대,病院用ベッド
+noun,hospital do not enter,병원 출입 금지,病院立入禁止
+noun,hospital sidewall,병원 옆면,病院側面
+noun,hot dog,핫도그,ホットドッグ
+noun,hse,안전보건,安全衛生
+noun,humidifier,가습기,加湿器
+noun,hvgenerator,고전압 발생기,高電圧発生器
+noun,hydraulic fluid,유압유,作動油
+noun,ibc,IBC,IBC
+noun,idler pulley,아이들러 풀리,アイドラープーリー
+noun,impact wrench,임팩트 렌치,インパクトレンチ
+noun,inflator,공기 주입기,空気入れ
+noun,info kiosk,안내 키오스크,案内キオスク
+noun,information,정보,情報
+noun,inhaler,흡입기,吸入器
+noun,injection,주입,注入
+noun,instrument,기구,器具
+noun,insulin lancing,인슐린 채혈기,インスリン採血器
+noun,intake manifold,흡기 매니폴드,インテークマニホールド
+noun,island,아일랜드 조리대,アイランドカウンター
+noun,iv,수액,点滴
+noun,iv pole,수액 걸이,点滴スタンド
+noun,jack,잭,ジャッキ
+noun,jack bottle,병형 잭,ボトルジャッキ
+noun,jack stand,잭 스탠드,ジャッキスタンド
+noun,jam,잼,ジャム
+noun,jar,단지,瓶
+noun,joint,이음,ジョイント
+noun,jug,주전자,ジャグ
+noun,ketchup,케첩,ケチャップ
+noun,kettle,주전자,やかん
+noun,keyboard,키보드,キーボード
+noun,kit,세트,キット
+noun,kitchenette,간이 주방,ミニキッチン
+noun,kiwi,키위,キウイ
+noun,knife,칼,ナイフ
+noun,knife retractable blade,커터칼,カッターナイフ
+noun,ladder step,발판 사다리,脚立
+noun,ladle,국자,おたま
+noun,lamp ceiling,천장등,シーリングライト
+noun,lamp table bedside,침대 옆 램프,ベッドサイドランプ
+noun,lancing,채혈기,採血器
+noun,lathe,선반,旋盤
+noun,leak detector,누출 감지기,漏れ検知器
+noun,led,LED,LED
+noun,led hex grid,육각 LED 조명,六角LED照明
+noun,led light panel,LED 패널 조명,LEDパネル照明
+noun,led rectangular frame,사각 틀 LED 조명,角型フレームLED照明
+noun,lemon,레몬,レモン
+noun,lever,레버,レバー
+noun,lid,뚜껑,ふた
+noun,lift,리프트,リフト
+noun,lift table,리프트 테이블,リフトテーブル
+noun,ligature,결찰,結紮
+noun,light bulb,전구,電球
+noun,light ceiling,천장 조명,天井照明
+noun,light head,조명,照明
+noun,light head bed,침대 머리맡 조명,ベッドヘッドライト
+noun,light panel,조명 패널,パネル照明
+noun,light surgical,수술 조명,手術灯
+noun,lighting,조명,照明
+noun,lime,라임,ライム
+noun,line,줄,ライン
+noun,line disconnect kit,배관 분리 공구 세트,ライン分離工具セット
+noun,link,링크,リンク
+noun,loaf,덩어리,一斤
+noun,locker,사물함,ロッカー
+noun,locker double bench,벤치 달린 2단 사물함,ベンチ付き2段ロッカー
+noun,locker unit,사물함,ロッカー
+noun,lube,윤활제,潤滑剤
+noun,luggage,짐,荷物
+noun,lung,폐,肺
+noun,lung ventilation artificial,인공호흡기,人工呼吸器
+noun,machine coffee vending,커피 자판기,コーヒー自販機
+noun,machine guard,기계 보호망,機械ガード
+noun,machine vending snacks drinks,간식·음료 자판기,スナック・飲料自販機
+noun,magazines,잡지,雑誌
+noun,magazines stack,잡지 묶음,雑誌の束
+noun,main light,주 조명,メイン照明
+noun,main light mount,주 조명 받침,メイン照明マウント
+noun,main mount,주 조명 받침,メイン照明マウント
+noun,main terminal,주 단자,メイン端子
+noun,mallet,나무망치,木槌
+noun,mango,망고,マンゴー
+noun,marble,구슬,ビー玉
+noun,marker,마커,マーカー
+noun,marker alcohol,알코올 마커,アルコールマーカー
+noun,marking,표시,マーキング
+noun,medical sample bag,의료용 샘플 봉투,医療用サンプルバッグ
+noun,medicine,약,薬
+noun,metal fork,금속 포크,金属フォーク
+noun,milk,우유,牛乳
+noun,mirror,거울,鏡
+noun,mix,가루,ミックス
+noun,module,모듈,モジュール
+noun,monitor,모니터,モニター
+noun,monkey,멍키,モンキー
+noun,mop,대걸레,モップ
+noun,mouse,마우스,マウス
+noun,msds,안전자료,安全データ
+noun,muffler,머플러,マフラー
+noun,mug,머그컵,マグカップ
+noun,multigrain,잡곡,雑穀
+noun,multimeter,멀티미터,テスター
+noun,mushroom,버섯,きのこ
+noun,mustard,머스터드,マスタード
+noun,nan,난,ナン
+noun,napkin,냅킨,ナプキン
+noun,napkin disposal,위생용품 수거함,サニタリーボックス
+noun,nebulization,분무,ネブライザー
+noun,needle,바늘,針
+noun,nose,노즈,ノーズ
+noun,notebook,공책,ノート
+noun,nut,너트,ナット
+noun,oat,귀리,オーツ麦
+noun,obd,OBD,OBD
+noun,oil filter,오일 필터,オイルフィルター
+noun,oil pan,오일 팬,オイルパン
+noun,oil pump,오일 펌프,オイルポンプ
+noun,oil seal,오일 실,オイルシール
+noun,oil tank,오일 탱크,オイルタンク
+noun,onion,양파,玉ねぎ
+noun,organizer,정리함,オーガナイザー
+noun,oscilloscope,오실로스코프,オシロスコープ
+noun,otoscope,검이경,耳鏡
+noun,outlet,콘센트,コンセント
+noun,oximeter,산소 측정기,オキシメーター
+noun,pack paper,종이 묶음,コピー用紙
+noun,packaged,포장된,包装
+noun,packaged box,포장 상자,包装箱
+noun,packaged mix brownie,브라우니 가루,ブラウニーミックス
+noun,packaged mix cake,케이크 가루,ケーキミックス
+noun,packet,봉지,小袋
+noun,pad,패드,パッド
+noun,pad vital,생체 신호 패드,バイタルパッド
+noun,paddle,라켓,ラケット
+noun,pail,들통,ペール缶
+noun,paint pressure pot tank,페인트 압력 탱크,塗装圧力タンク
+noun,paint pump system,페인트 펌프,塗装ポンプ
+noun,pallet,팔레트,パレット
+noun,pallet collar wood,나무 팔레트 틀,木製パレットカラー
+noun,pallet drum wood recycled,재활용 나무 드럼 팔레트,再生木製ドラムパレット
+noun,pallet jack,팔레트 트럭,ハンドパレット
+noun,pallet jack scale,저울 팔레트 트럭,はかり付きハンドパレット
+noun,palletknife,팔레트 나이프,パレットナイフ
+noun,pan,프라이팬,フライパン
+noun,pan di casa,판 디 카사,パン・ディ・カーサ
+noun,panel,패널,パネル
+noun,panel control surgery room,수술실 조작 패널,手術室操作パネル
+noun,paper roll,종이 롤,ロール紙
+noun,paper stack,종이 더미,紙の束
+noun,paper towel roll,키친타월,キッチンペーパー
+noun,paperbag,종이봉투,紙袋
+noun,part,부품,部品
+noun,parts,부품,部品
+noun,parts washer,부품 세척기,部品洗浄機
+noun,pasta spaghetti,스파게티,スパゲッティ
+noun,peach,복숭아,桃
+noun,pear,배,洋梨
+noun,pedal,페달,ペダル
+noun,pen,펜,ペン
+noun,pen surgical marking,수술용 표시 펜,手術用マーキングペン
+noun,pencil,연필,鉛筆
+noun,pencil watercolor,수채 색연필,水彩色鉛筆
+noun,pendant,펜던트,ペンダント
+noun,pepper,고추,唐辛子
+noun,phantom,팬텀,ファントム
+noun,phone,전화기,電話
+noun,phone reception,안내 데스크 전화기,受付電話
+noun,pipe,파이프,パイプ
+noun,piston,피스톤,ピストン
+noun,plate,접시,皿
+noun,platform,받침대,プラットフォーム
+noun,pliers,플라이어,プライヤー
+noun,pliers hose clamp,호스 클램프 플라이어,ホースクランププライヤー
+noun,pliers long nose,롱노즈 플라이어,ラジオペンチ
+noun,pliers oil filter,오일 필터 플라이어,オイルフィルタープライヤー
+noun,plug,플러그,プラグ
+noun,plugs,마개,栓
+noun,point,지점,ポイント
+noun,point trolley,비품 수레,用品カート
+noun,pole,봉,ポール
+noun,polisher,광택기,ポリッシャー
+noun,pong,탁구,卓球
+noun,pong paddle,탁구채,卓球ラケット
+noun,pong paddle ball,탁구공,ピンポン玉
+noun,pong paddle bat,탁구채,卓球ラケット
+noun,pos,POS,POS
+noun,positioning,위치 조정,位置決め
+noun,pot,냄비,鍋
+noun,potato,감자,じゃがいも
+noun,pouch,주머니,ポーチ
+noun,powder,가루,粉末
+noun,power outlet,콘센트,コンセント
+noun,power steering pump,파워 스티어링 펌프,パワステポンプ
+noun,power strip,멀티탭,電源タップ
+noun,power terminal,전원 단자,電源端子
+noun,ppe helmet hard hat face shield,안면 보호 안전모,フェイスシールド付きヘルメット
+noun,prepared bar,간식 바,スナックバー
+noun,pressure pot,압력 탱크,圧力タンク
+noun,pressure washer,고압 세척기,高圧洗浄機
+noun,printer barcode,바코드 프린터,バーコードプリンター
+noun,printer office,사무용 프린터,オフィスプリンター
+noun,printer paper,프린터 용지,プリンター用紙
+noun,produce orange,오렌지,オレンジ
+noun,pry bar,쇠지렛대,バール
+noun,pry bar hook,고리형 쇠지렛대,フック型バール
+noun,pry bar metal fork,갈래 쇠지렛대,フォーク型バール
+noun,puller,풀러,プーラー
+noun,puller bearing separator,베어링 분리기,ベアリングセパレーター
+noun,pulley,풀리,プーリー
+noun,pump fluid transfer,액체 이송 펌프,液体移送ポンプ
+noun,pump suction surgical,수술용 흡인기,手術用吸引器
+noun,punche,펀치,パンチ
+noun,purifier,청정기,清浄機
+noun,rack,선반,ラック
+noun,radiator,라디에이터,ラジエーター
+noun,rail,난간,手すり
+noun,rail guard,가드레일,ガードレール
+noun,rainbow trout,무지개송어,ニジマス
+noun,raisin,건포도,レーズン
+noun,raisin roll,건포도 롤빵,レーズンロール
+noun,ramp,경사로,スロープ
+noun,raspatory,골막 박리기,骨膜剥離子
+noun,ratchet,라쳇,ラチェット
+noun,reader,리더기,リーダー
+noun,reception,안내 데스크,受付
+noun,recharge,충전,充填
+noun,recovery,회수,回収
+noun,recycle,재활용,リサイクル
+noun,recycling,재활용,リサイクル
+noun,recycling bin,분리수거함,分別ゴミ箱
+noun,redonspike,리돈 스파이크,レドンスパイク
+noun,reel,릴,リール
+noun,refill,리필,詰め替え
+noun,refrigerant,냉매,冷媒
+noun,refrigerator,냉장고,冷蔵庫
+noun,relay,릴레이,リレー
+noun,repair,수리,補修
+noun,reservoir,저장통,リザーバー
+noun,reservoir tank,저장 탱크,リザーバータンク
+noun,resin,수지,樹脂
+noun,resin metal repair,금속 보수제,金属補修剤
+noun,resonator,공명기,レゾネーター
+noun,respirator,호흡 보호구,防毒マスク
+noun,respirator half mask,반면형 방독 마스크,半面防毒マスク
+noun,retractor,견인기,開創器
+noun,rim,림,リム
+noun,robot,로봇,ロボット
+noun,rocker arm,로커 암,ロッカーアーム
+noun,rod,막대,ロッド
+noun,roll,롤,ロール
+noun,rolling pin,밀대,麺棒
+noun,rolls,롤빵,ロールパン
+noun,rongeurs,뼈 절단 겸자,骨鉗子
+noun,roof,지붕,屋根
+noun,roof panel,지붕 패널,ルーフパネル
+noun,room,방,部屋
+noun,rotor,디스크,ローター
+noun,rubber mallet,고무망치,ゴムハンマー
+noun,ruler,자,定規
+noun,ruler speedsquare,직각자,スピードスクエア
+noun,rum bottle,럼 병,ラムボトル
+noun,rye,호밀,ライ麦
+noun,safety board hse information,안전보건 정보판,安全衛生情報板
+noun,safety gate,안전문,安全ゲート
+noun,safety glasses,보안경,保護メガネ
+noun,salmon,연어,サーモン
+noun,sample,샘플,サンプル
+noun,sardine,정어리,イワシ
+noun,saw,톱,のこぎり
+noun,saw body air,에어 톱,エアソー
+noun,scaffold,비계,足場
+noun,scalpel,메스,メス
+noun,scan,스캔,スキャン
+noun,scanner,스캐너,スキャナー
+noun,scanner diagnostic tablet,진단 태블릿,診断タブレット
+noun,schedule,일정,予定
+noun,schedule board service,정비 일정판,整備予定ボード
+noun,scissors,가위,はさみ
+noun,score,칼집,切れ目
+noun,screen,가림막,スクリーン
+noun,screw,나사,ネジ
+noun,screwdriver,드라이버,ドライバー
+noun,seal,실,シール
+noun,sealant,실란트,シーラント
+noun,sealant seam sealer can,이음매 밀봉제 캔,シームシーラー缶
+noun,sealant window,창문 실란트,窓用シーラント
+noun,sealer,밀봉제,シーラー
+noun,seam,이음매,継ぎ目
+noun,seat,좌석,シート
+noun,self contained,자립형,自立式
+noun,separator,분리기,セパレーター
+noun,separator ball joint clamp,볼 조인트 분리기,ボールジョイントセパレーター
+noun,sesame,참깨,ごま
+noun,shaft,축,シャフト
+noun,shaker,셰이커,シェイカー
+noun,shelf,선반,棚
+noun,shelve,선반,棚
+noun,shield,보호막,シールド
+noun,shock absorber,쇼크 업소버,ショックアブソーバー
+noun,shop,작업장,作業場
+noun,shop fan,작업장 선풍기,工場扇
+noun,shop fan air mover,송풍기,送風機
+noun,shower,샤워기,シャワー
+noun,shroud,덮개,カバー
+noun,shutoff,차단기,遮断器
+noun,side skirt,사이드 스커트,サイドスカート
+noun,sidewall,옆벽,側壁
+noun,sign hospital board,병원 안내판,病院案内板
+noun,sink,싱크대,シンク
+noun,sink basin,싱크대,シンク
+noun,siren,사이렌,サイレン
+noun,smoke,연기,煙
+noun,smoke fire,연기·화재,煙・火災
+noun,smoke stop,연기 방지,煙止め
+noun,snacks,간식,スナック
+noun,soap,비누,石鹸
+noun,soap dispenser,비누 디스펜서,ソープディスペンサー
+noun,socket,소켓,ソケット
+noun,soda,소다,ソーダ
+noun,sofa,소파,ソファ
+noun,solvent,용제,溶剤
+noun,soup,수프,スープ
+noun,sourdough,사워도우,サワードウ
+noun,spaghetti,스파게티,スパゲッティ
+noun,spark plug,점화 플러그,点火プラグ
+noun,spatula,뒤집개,ヘラ
+noun,spill kit,유출 처리 세트,流出対応キット
+noun,spiral,나선,らせん
+noun,spoiler,스포일러,スポイラー
+noun,sponge,스펀지,スポンジ
+noun,spoon,숟가락,スプーン
+noun,spoon slotted,구멍 숟가락,穴あきスプーン
+noun,spotted,점박이,斑点
+noun,spout,주둥이,注ぎ口
+noun,spray,스프레이,スプレー
+noun,spray gun,스프레이 건,スプレーガン
+noun,spray gun cleaning station,스프레이 건 세척대,スプレーガン洗浄台
+noun,spray gun holder wall rack,스프레이 건 벽걸이,スプレーガン壁掛けラック
+noun,spray gun stand bench mount,스프레이 건 작업대 거치대,スプレーガン卓上スタンド
+noun,spray gun stand floor rack,스프레이 건 바닥 거치대,スプレーガン床置きスタンド
+noun,spraycan,스프레이 캔,スプレー缶
+noun,spraygun,스프레이 건,スプレーガン
+noun,spring,스프링,スプリング
+noun,sprocket,스프로킷,スプロケット
+noun,spud,스퍼드,スパッド
+noun,squash,호박,かぼちゃ
+noun,squeegee,유리닦이,スクイージー
+noun,stabilizer link,스태빌라이저 링크,スタビライザーリンク
+noun,stapler,봉합기,ステープラー
+noun,stapler surgical,수술용 봉합기,手術用ステープラー
+noun,starter,시동 모터,スターター
+noun,station,작업대,ステーション
+noun,steak,스테이크,ステーキ
+noun,steelhead,스틸헤드,スチールヘッド
+noun,steering gearbox,스티어링 기어 박스,ステアリングギアボックス
+noun,steering pump,스티어링 펌프,ステアリングポンプ
+noun,steering rack,스티어링 랙,ステアリングラック
+noun,steering wheel,핸들,ハンドル
+noun,step ladder,발판 사다리,脚立
+noun,sterilising,멸균,滅菌
+noun,sterilization,멸균,滅菌
+noun,stethoscope,청진기,聴診器
+noun,stool,스툴,スツール
+noun,storage basket,바구니,かご
+noun,storage bin cart,보관함 카트,収納ビンカート
+noun,straightening,교정,矯正
+noun,straightening crane,차체 교정 크레인,車体矯正クレーン
+noun,straightening machine,차체 교정기,車体矯正機
+noun,strawberry,딸기,いちご
+noun,strip,띠,帯
+noun,stripper,스트리퍼,ストリッパー
+noun,strut,스트럿,ストラット
+noun,suction,흡인기,吸引器
+noun,suction tube,흡입관,吸引チューブ
+noun,sugar,설탕,砂糖
+noun,sun visor,햇빛 가리개,サンバイザー
+noun,supercharger,슈퍼차저,スーパーチャージャー
+noun,supplies,용품,用品
+noun,supply beam system,공급 장치 빔,供給ビーム
+noun,support,지지대,支持台
+noun,support axle differential stand,차축 스탠드,アクスルスタンド
+noun,suppression,소화,消火
+noun,suppression cylinder,소화 실린더,消火シリンダー
+noun,surge protector,서지 보호기,サージ保護器
+noun,surge protector battery clamp,서지 보호 배터리 클램프,サージ保護バッテリークランプ
+noun,surgical light,수술 조명,手術灯
+noun,sweet potato,고구마,さつまいも
+noun,sweet roll,스위트 롤빵,スイートロール
+noun,swirl,소용돌이,渦巻き
+noun,switch,스위치,スイッチ
+noun,syringe,주사기,注射器
+noun,system display panel wall,벽 화면,壁面ディスプレイ
+noun,t handle,T자형,T型
+noun,table,탁자,テーブル
+noun,table bedside,침대 옆 탁자,ベッドサイドテーブル
+noun,table coffee,커피 테이블,コーヒーテーブル
+noun,tablet,태블릿,タブレット
+noun,tacks,압정,画鋲
+noun,tail light,후미등,テールランプ
+noun,tamper,다짐기,打ち込み器
+noun,tandyr,탄디르,タンディール
+noun,tangerine,귤,みかん
+noun,tank,탱크,タンク
+noun,tank heater,탱크 히터,タンクヒーター
+noun,tank ibc,IBC 탱크,IBCタンク
+noun,tank steel stainless,스테인리스 탱크,ステンレスタンク
+noun,tap,탭,タップ
+noun,tape,테이프,テープ
+noun,tape dispenser,테이프 커터,テープカッター
+noun,tape duct,덕트 테이프,ダクトテープ
+noun,tape refill,리필 테이프,詰め替えテープ
+noun,tape transport rack,운반용 테이프 랙,テープ運搬ラック
+noun,task light,작업등,作業灯
+noun,task light adjustable arm bench,조절식 작업대 조명,調節式作業台ライト
+noun,task light linear strip bench,일자 작업대 조명,直線型作業台ライト
+noun,task light portable work,휴대용 작업등,携帯用作業灯
+noun,task light suspended linear bench,매다는 작업대 조명,吊り下げ作業台ライト
+noun,task light tripod flood,삼각대 투광등,三脚投光器
+noun,tensioner,텐셔너,テンショナー
+noun,tequila bottle,테킬라 병,テキーラボトル
+noun,terminal,단말기,端末
+noun,terminal pos,계산 단말기,POS端末
+noun,test,시험,試験
+noun,tester,측정기,テスター
+noun,tester fuel pressure kit,연료 압력 측정기 세트,燃料圧力テスターキット
+noun,tester pressure dual gauge,이중 압력 게이지,デュアル圧力ゲージ
+noun,testing,시험,試験
+noun,thermometer,체온계,体温計
+noun,thermometer fever,체온계,体温計
+noun,thermos,보온병,魔法瓶
+noun,thermostat,온도 조절기,サーモスタット
+noun,thin peach marker,복숭아색 마커,ピーチマーカー
+noun,thinner,희석제,シンナー
+noun,threadlocker,나사 고정제,ネジ緩み止め剤
+noun,tie,연결,タイ
+noun,tie rod,타이로드,タイロッド
+noun,tilapia,틸라피아,ティラピア
+noun,tilt truck,덤프 카트,チルトトラック
+noun,timing,타이밍,タイミング
+noun,timing belt,타이밍 벨트,タイミングベルト
+noun,timing chain,타이밍 체인,タイミングチェーン
+noun,tin,깡통,缶
+noun,tire changer,타이어 교환기,タイヤチェンジャー
+noun,toaster,토스터,トースター
+noun,toilet,변기,トイレ
+noun,toilet paper,화장지,トイレットペーパー
+noun,tomato,토마토,トマト
+noun,tomato soup,토마토 수프,トマトスープ
+noun,tool power surgical,수술용 전동 공구,手術用電動工具
+noun,toolbox,공구함,工具箱
+noun,tools,공구,工具
+noun,top mount camper plate,캠버 플레이트,キャンバープレート
+noun,torque,토크,トルク
+noun,torque wrench,토크 렌치,トルクレンチ
+noun,touch,터치,タッチ
+noun,touch terminal,터치 단말기,タッチ端末
+noun,towel,수건,タオル
+noun,tower,본체,タワー
+noun,toy,장난감,おもちゃ
+noun,toy phantom mask,장난감 가면,おもちゃのマスク
+noun,transfer,이송,移送
+noun,transfer case,트랜스퍼 케이스,トランスファーケース
+noun,transmission,변속기,トランスミッション
+noun,transmission fluid,변속기 오일,ミッションオイル
+noun,trash bin,쓰레기통,ゴミ箱
+noun,trash bin lid,뚜껑 달린 쓰레기통,ふた付きゴミ箱
+noun,trash bin with dispenser,디스펜서 달린 쓰레기통,ディスペンサー付きゴミ箱
+noun,trash can,쓰레기통,ゴミ箱
+noun,tray,쟁반,トレー
+noun,tray sterilization instrument,멸균 기구 쟁반,滅菌器具トレー
+noun,tripod,삼각대,三脚
+noun,trolley wheel base,바퀴 달린 받침,キャスター台
+noun,trout,송어,マス
+noun,truck,손수레,台車
+noun,trunk,트렁크,トランク
+noun,trunk lid,트렁크 뚜껑,トランクリッド
+noun,tube,튜브,チューブ
+noun,turbocompressor,터보차저,ターボチャージャー
+noun,tv,텔레비전,テレビ
+noun,ultrasound,초음파 기기,超音波装置
+noun,unit,장치,ユニット
+noun,unit electrosurgical,전기 수술기,電気メス装置
+noun,unit head bed,침대 머리맡 장치,ベッドヘッドユニット
+noun,urinal,소변기,小便器
+noun,used filter crusher,폐필터 압착기,使用済みフィルター圧縮機
+noun,vacuum,진공,真空
+noun,vacuum cleaner,진공청소기,掃除機
+noun,valve,밸브,バルブ
+noun,valve lifter,밸브 리프터,バルブリフター
+noun,vase,꽃병,花瓶
+noun,vein,정맥,静脈
+noun,vein finder,정맥 탐지기,静脈可視化装置
+noun,vending machine,자판기,自動販売機
+noun,vent,환기구,通気口
+noun,vent system,환기 덕트,換気ダクト
+noun,ventilation exhaust extractor,배기 장치,排気装置
+noun,vial,약병,バイアル
+noun,video system,영상 장치,映像装置
+noun,view,보기,ビュー
+noun,vise,바이스,万力
+noun,visor,가리개,バイザー
+noun,vital,생체,バイタル
+noun,vital pad,생체 신호 패드,バイタルパッド
+noun,vodka bottle,보드카 병,ウォッカボトル
+noun,waffle,와플,ワッフル
+noun,wall corner,벽 모서리,壁コーナー
+noun,wall straight,곧은 벽,直線の壁
+noun,warehouse h10m,높이 10m 창고 벽,高さ10m倉庫壁
+noun,warehouse h10m straight 90,높이 10m 꺾인 창고 벽,高さ10m直角倉庫壁
+noun,warmer,보온기,加温器
+noun,warning,경고,警告
+noun,wash,세척,洗浄
+noun,wash basin,세면대,洗面台
+noun,washer,세척기,洗浄機
+noun,waste can,폐기물 통,廃棄物缶
+noun,water cooler,정수기,ウォーターサーバー
+noun,water pump,물 펌프,ウォーターポンプ
+noun,welding station,용접대,溶接ステーション
+noun,wheel alignment lift,휠 정렬 리프트,ホイールアライメントリフト
+noun,wheel assembly,바퀴,ホイール
+noun,wheel chair,휠체어,車椅子
+noun,wheel hub,휠 허브,ホイールハブ
+noun,wheelbarrow,외바퀴 손수레,一輪車
+noun,whisky bottle,위스키병,ウイスキーボトル
+noun,wind,바람,風
+noun,window,창문,窓
+noun,window spray,유리 세정제,ガラスクリーナー
+noun,windscreen,앞유리,フロントガラス
+noun,windshield,앞유리,フロントガラス
+noun,windshield washer reservoir,워셔액 통,ウォッシャータンク
+noun,wine,와인,ワイン
+noun,wiper,와이퍼,ワイパー
+noun,wiper blades,와이퍼,ワイパー
+noun,wipes,물티슈,ウェットティッシュ
+noun,wire,철망,ワイヤー
+noun,wire cutters,철사 절단기,ワイヤーカッター
+noun,wire machine guard,기계 보호망,機械ガード
+noun,wire security room,보안 철망,セキュリティ金網
+noun,with,포함,付き
+noun,workbench,작업대,作業台
+noun,workstation,작업대,作業台
+noun,wrench basin,세면대 렌치,立水栓レンチ
+noun,wrench hose fitting,호스 이음쇠 렌치,ホース継手レンチ
+noun,wrench torque,토크 렌치,トルクレンチ
+noun,xray,엑스레이,X線
+noun,xray arm rack,엑스레이 팔 거치대,X線アームラック
+noun,yogurt,요구르트,ヨーグルト
+noun,zucchini,주키니,ズッキーニ

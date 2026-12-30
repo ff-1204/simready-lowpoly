@@ -1,0 +1,25 @@
+name: names
+# 물건(GLB)이나 이름 사전이 바뀌면 names/items.csv를 다시 만든다
+on:
+  push:
+    branches: [main, test/prop-shelf]
+    paths: ['lowpoly/**', 'names/words.csv', 'names.mjs', 'classify.mjs', '.github/workflows/names.yml']
+permissions:
+  contents: write
+concurrency:
+  group: names-${{ github.ref }}
+jobs:
+  names:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node names.mjs
+      - run: |
+          git add names
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "chore: 물건 이름 목록 갱신"
+          git push
