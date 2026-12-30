@@ -94,6 +94,19 @@ main{padding:14px 8px 26px}
 .dock{padding:0 4px;margin-top:12px}.pull{padding:0 0 56px}.card{grid-template-columns:120px 1fr;gap:14px;padding:10px}.card h2{font-size:20px;margin-bottom:4px}.card dl{font-size:16px}
 #big h2{left:18px;top:16px}#big dl{left:18px;bottom:16px;font-size:16px}#bget{right:14px;min-width:150px;height:64px;font-size:19px;padding:0 16px 0 20px}
 #get{top:auto;bottom:0;right:16px;margin:0;width:190px;height:76px;padding:20px 20px 0 24px;font-size:20px;border-radius:0 0 22px 22px;transform:translateY(-6px)}.back>div{padding-inline:22px}}
+/* 넓은 화면: 고른 물건은 책을 가리지 않게 오른쪽 옆에 둔다 */
+@media(min-width:900px){
+main:has(.pull:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) 264px;column-gap:18px;max-width:1402px}
+main:has(.pull:not([hidden])) .tabs{grid-column:1/-1}
+.cover{grid-area:2/1}.dock{grid-area:2/2}
+.dock{position:sticky;top:16px;bottom:auto;align-self:start;margin:3px 3px 0 0;padding:0;display:block}
+.pull{width:100%;padding:0 0 62px;animation-name:side}
+.card{grid-template-columns:1fr;gap:12px;padding:12px 12px 16px}.card h2{font-size:24px;margin-bottom:6px;padding:0}.card>div:nth-child(2){padding:0 6px}
+#shut{top:12px;right:12px;background:var(--blue);color:#fff;border-radius:0 8px 0 10px}
+#get{top:auto;bottom:0;right:18px;left:18px;width:auto;height:84px;margin:0;padding:22px 20px 0 24px;border-radius:0 0 20px 20px;transform:translateY(-6px)}
+}
+@media(min-width:1240px){main:has(.pull:not([hidden])) .tabs{grid-column:1}}
+@keyframes side{from{transform:translateX(-50px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
