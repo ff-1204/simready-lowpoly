@@ -1,6 +1,6 @@
 # 사용: python meshx.py  : names/items.csv의 물건(GLB)을 레조나이트 모양 파일(.meshx)로 바꾸고 resonite/list.txt를 만든다
 # 바뀐 물건만 다시 바꾸고, 지워진 물건의 파일은 지운다. 표준 라이브러리만 쓴다.
-import csv, hashlib, json, lzma, os, struct, sys
+import csv, hashlib, json, lzma, os, re, struct, sys
 from concurrent.futures import ProcessPoolExecutor
 OUT, VER = 'resonite/mesh', '3'
 FMT = {5121: ('B', 255), 5122: ('h', 32767), 5123: ('H', 65535), 5125: ('I', 1), 5126: ('f', 1)}
@@ -58,7 +58,7 @@ if __name__ == '__main__':
     size = {a: s for a, _, s, _ in res}; box = {a: h[1:] for a, h, *_ in res}; out = []
     for r in rows:
         kw = ' '.join([r['asset'], r['ko'], r['en'], r['ja'], r['keywords']]).lower().replace('|', ' ')
-        kb = size[r['asset']]; out.append('|'.join([r['asset'], r['group'], r['ko'], r['en'], r['ja'], f"{int(r['triangles']):,}", f"{max(1, round(kb / 1024)):,} KB" if kb < 1048576 else f"{kb / 1048576:.1f} MB", *box[r['asset']], kw]))
+        kb = size[r['asset']]; v = re.search(r'_([a-z]?\d+)$', r['asset']); out.append('|'.join([kw, r['asset'], r['group'], r['ko'], r['en'], r['ja'], f"{int(r['triangles']):,}", f"{max(1, round(kb / 1024)):,} KB" if kb < 1048576 else f"{kb / 1048576:.1f} MB", *box[r['asset']], v[1] if v else '']))
     # 첫 줄은 모양 파일이 올라간 커밋. 게임에서 꺼낸 물건은 이 커밋의 파일을 써서, 나중에 저장소에서 지워져도 그대로 남는다
     c = open('resonite/commit.txt').read().strip() if os.path.exists('resonite/commit.txt') else ''
     open('resonite/list.txt', 'w', encoding='utf8', newline='\n').write(c + '\n' + '\n'.join(out) + '\n')
