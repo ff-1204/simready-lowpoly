@@ -1,4 +1,4 @@
-
+7d95a0f481c1a33fba7d19b824e689109a7c4fdd
 food_beverage_beerBottle_a01|food|맥주병|beer bottle|ビール瓶|300|5 KB|1|food_beverage_beerbottle_a01 맥주병 beer bottle ビール瓶 food beverage 음식 食べ物 음료 飲料
 food_beverage_beerBottle_b01|food|맥주병|beer bottle|ビール瓶|1,907|29 KB|2|food_beverage_beerbottle_b01 맥주병 beer bottle ビール瓶 food beverage 음식 食べ物 음료 飲料
 food_beverage_beerBottle_c01|food|맥주병|beer bottle|ビール瓶|1,998|28 KB|2|food_beverage_beerbottle_c01 맥주병 beer bottle ビール瓶 food beverage 음식 食べ物 음료 飲料
