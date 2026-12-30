@@ -3,7 +3,7 @@ name: names
 on:
   push:
     branches: [main, test/prop-shelf]
-    paths: ['lowpoly/**', 'names/words.csv', 'names.mjs', 'classify.mjs', 'meshx.py', '.github/workflows/names.yml']
+    paths: ['lowpoly/**', 'names/words.csv', 'names/synonyms.csv', 'names.mjs', 'classify.mjs', 'meshx.py', '.github/workflows/names.yml']
 permissions:
   contents: write
 concurrency:

@@ -4,6 +4,11 @@ import fs from 'fs';
 import {GROUPS} from './classify.mjs';
 const D=new Map,DROP=new Set;let L=1;
 for(const l of fs.readFileSync('names/words.csv','utf8').replace(/\r/g,'').trim().split('\n').slice(1)){const [t,en,ko,ja]=l.split(',');if(t==='drop')DROP.add(en);else D.set(en,{t,en,ko,ja});L=Math.max(L,en.split(' ').length)}
+// 비슷한 말(names/synonyms.csv): 물건 이름에 name이 낱말째로 들어 있으면 words로도 찾을 수 있다
+const SYN=fs.readFileSync('names/synonyms.csv','utf8').replace(/\r/g,'').trim().split('\n').slice(1).map(l=>l.split(','));
+const plural=w=>/[^a-z]|s$/.test(w)?w:/(x|z|ch|sh)$/.test(w)?w+'es':/[^aeiou]y$/.test(w)?w.slice(0,-1)+'ies':/(shel|kni|loa|lea)fe?$/.test(w)?w.replace(/fe?$/,'ves'):/(tomat|potat)o$/.test(w)?w+'es':w+'s';
+const kata=s=>/^[ぁ-んー]{2,}$/.test(s)?s.replace(/[ぁ-ん]/g,c=>String.fromCharCode(c.charCodeAt(0)+96)):'';
+const near=(o,ko,en)=>[...o.filter(x=>x.t!=='mod').map(x=>plural(x.en.toLowerCase().split(' ').pop())),...o.map(x=>kata(x.ja)),...SYN.filter(([n])=>[ko,en].some(s=>` ${s.toLowerCase()} `.includes(` ${n} `))).flatMap(([,w])=>w.split(' '))].filter(Boolean);
 const split=n=>n.replace(/_[a-z]?\d+$/,'').replace(/([a-z])([A-Z])/g,'$1_$2').toLowerCase().split('_').filter(Boolean);
 const same=(t,en,ko,ja)=>({t,en,ko:ko??en,ja:ja??ko??en});
 // 치수: 15_16in → 15/16인치, 11_8in(쇠지렛대) → 11.8인치, 10m10cm → 10m 10cm
@@ -18,7 +23,8 @@ const pre=w=>{for(let n=Math.min(L,w.length-1);n;n--){if(D.get(w.slice(0,n+1).jo
 const uniq=(a,j)=>{const r=[];for(const x of a.join(' ').split(' '))if(!r.includes(x))r.push(x);return r.join(j)};
 export const nameOf=(asset,miss=new Set)=>{const w=split(asset),p=parse(w.slice(pre(w)),miss),o=['mod','noun','head'].flatMap(t=>p.filter(x=>x.t===t));
  const words=w.map(x=>D.get(x)).filter(Boolean);
- return {ko:uniq(o.map(x=>x.ko),' '),en:uniq(o.map(x=>x.en),' '),ja:uniq(o.map(x=>x.ja),''),words:[...w,...words.flatMap(x=>[x.ko,x.ja])]}};
+ const ko=uniq(o.map(x=>x.ko),' '),en=uniq(o.map(x=>x.en),' ');
+ return {ko,en,ja:uniq(o.map(x=>x.ja),''),words:[...w,...words.flatMap(x=>[x.ko,x.ja]),...near(o,ko,en)]}};
 export const build=(root='lowpoly')=>{const miss=new Set,rep=new Map(JSON.parse(fs.readFileSync(root+'/report.json','utf8')).map(x=>[x.name,x])),rows=[];
  for(const g of Object.keys(GROUPS)){if(!fs.existsSync(`${root}/${g}`))continue;for(const f of fs.readdirSync(`${root}/${g}`).filter(f=>f.endsWith('.glb')).sort()){
   const a=f.slice(0,-4),b=fs.readFileSync(`${root}/${g}/${f}`),J=JSON.parse(b.toString('utf8',20,20+b.readUInt32LE(12))),ps=J.meshes.flatMap(m=>m.primitives),n=nameOf(a,miss);
