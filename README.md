@@ -2,6 +2,8 @@
 
 English | [한국어](README.ko.md) | [日本語](README.ja.md)
 
+**[Open the explorer](https://ff-1204.github.io/simready-lowpoly/?lang=en)**: search the models, view them in 3D and download GLB files in your browser.
+
 Low-poly versions of 2,594 NVIDIA SimReady 3D models, 3.14 GB reduced to 78.1 MB. The files are plain GLB with vertex colors and no textures, so three.js and other glTF 2.0 viewers that support `KHR_mesh_quantization` open them directly.
 
 ![Original on the left, low-poly on the right](compare.png)

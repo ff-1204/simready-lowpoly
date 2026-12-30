@@ -2,6 +2,8 @@
 
 [English](README.md) | 한국어 | [日本語](README.ja.md)
 
+**[탐색기 열기](https://ff-1204.github.io/simready-lowpoly/?lang=ko)**: 브라우저에서 물건을 찾아 3D로 보고 GLB 파일로 받을 수 있습니다.
+
 NVIDIA SimReady 3D 모델 2,594개를 로우폴리로 줄인 파일입니다. 3.14 GB를 78.1 MB로 줄였습니다. 텍스처 없이 꼭짓점 색만 담은 GLB라서 three.js 등 `KHR_mesh_quantization`을 지원하는 glTF 2.0 뷰어에서 바로 열립니다.
 
 ![왼쪽이 원본, 오른쪽이 로우폴리](compare.png)
