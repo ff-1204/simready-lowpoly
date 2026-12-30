@@ -56,7 +56,20 @@ small{font-weight:400;font-size:.72em;white-space:nowrap}
 .pull{position:relative;width:min(700px,100%);padding-right:178px;pointer-events:auto;animation:up .3s cubic-bezier(.3,1.3,.5,1)}
 @keyframes up{from{transform:translateY(60px)}}
 .card{position:relative;z-index:1;background:var(--paper);border-radius:10px;border-bottom:7px solid #e6e2d2;padding:14px 22px 14px 14px;display:grid;grid-template-columns:176px 1fr;gap:20px;align-items:center;box-shadow:0 0 0 3px var(--blue)}
-#view{width:100%;aspect-ratio:1;display:block;background:var(--pick);border-radius:8px;cursor:grab;touch-action:pan-y}
+.box{position:relative;aspect-ratio:1;background:var(--pick);border-radius:8px;overflow:hidden}
+#view{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
+#wide{position:absolute;right:0;bottom:0;width:44px;height:44px;display:grid;place-items:center;background:var(--blue);color:#fff;border-radius:10px 0 0 0}
+#wide svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#big{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;margin:0;background:var(--pick);color:var(--deep);overflow:hidden}
+html:has(#big[open]){overflow:hidden}
+#big::backdrop{background:var(--pick)}
+#bbox{position:absolute;inset:0}
+#big h2{position:absolute;left:28px;top:20px;right:90px;font-size:clamp(24px,3.4vw,38px);line-height:1.25;word-break:keep-all;pointer-events:none}
+#big dl{position:absolute;left:28px;bottom:24px;display:grid;grid-template-columns:auto 1fr;gap:2px 18px;pointer-events:none}
+#big dt{font-weight:400}
+#less{position:absolute;right:14px;top:14px;width:56px;height:56px;border-radius:12px;background:var(--blue);color:#fff;font-size:28px}
+#bget{position:absolute;right:28px;bottom:0;min-width:200px;height:76px;padding:0 22px 0 26px;background:var(--red);color:#fff;font-size:22px;text-decoration:none;border-radius:18px 18px 0 0;display:flex;justify-content:space-between;gap:16px;align-items:center}
+#bget::after{content:"";width:22px;height:22px;border-radius:50%;background:var(--sun);box-shadow:inset 0 4px 0 #a82a1a}
 #view:active{cursor:grabbing}
 .card h2{font-size:26px;line-height:1.25;margin-bottom:10px;padding-right:26px}
 .card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 18px}
@@ -79,6 +92,7 @@ main{padding:14px 8px 26px}
 .top{flex-wrap:wrap;gap:8px}.find{flex:1 0 100%}.find input{height:48px}.lang{flex:1}.lang button{flex:1;height:46px;padding:0 6px}
 .grid{grid-template-columns:1fr 1fr;gap:4px 8px;min-height:400px}.grid::before{display:none}.item{font-size:17px}
 .dock{padding:0 4px;margin-top:12px}.pull{padding:0 0 56px}.card{grid-template-columns:120px 1fr;gap:14px;padding:10px}.card h2{font-size:20px;margin-bottom:4px}.card dl{font-size:16px}
+#big h2{left:18px;top:16px}#big dl{left:18px;bottom:16px;font-size:16px}#bget{right:14px;min-width:150px;height:64px;font-size:19px;padding:0 16px 0 20px}
 #get{top:auto;bottom:0;right:16px;margin:0;width:190px;height:76px;padding:20px 20px 0 24px;font-size:20px;border-radius:0 0 22px 22px;transform:translateY(-6px)}.back>div{padding-inline:22px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -98,10 +112,11 @@ main{padding:14px 8px 26px}
     <button class="turn" id="next" hidden><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
   </div></div>
   <div class="dock"><div class="pull" id="pull" hidden>
-    <div class="card"><canvas id="view"></canvas><div><h2 id="name"></h2><dl><dt id="lt"></dt><dd id="tri"></dd><dt id="ls"></dt><dd id="size"></dd></dl></div><button id="shut">×</button></div>
+    <div class="card"><div class="box" id="sbox"><canvas id="view"></canvas><button id="wide"><svg viewBox="0 0 24 24"><path d="M14 3h7v7M10 21H3v-7M21 3l-7 7M3 21l7-7"/></svg></button></div><div><h2 id="name"></h2><dl><dt id="lt"></dt><dd id="tri"></dd><dt id="ls"></dt><dd id="size"></dd></dl></div><button id="shut">×</button></div>
     <a id="get" download></a>
   </div></div>
 </main>
+<dialog id="big"><div id="bbox"></div><h2 id="bname"></h2><dl><dt id="blt"></dt><dd id="btri"></dd><dt id="bls"></dt><dd id="bsize"></dd></dl><button id="less">×</button><a id="bget" download></a></dialog>
 <footer class="back"><div>
   <h1><a href="https://github.com/ff-1204/simready-lowpoly">simready-lowpoly</a> <span id="ttl"></span></h1>
   <p class="about" id="about"></p>
@@ -120,7 +135,7 @@ const RAW = 'https://raw.githubusercontent.com/ff-1204/simready-lowpoly/main/';
 const LANGS = [['ko', '한국어'], ['ja', '日本語'], ['en', 'English']];
 const CATS = { '': ['전체', 'すべて', 'All'], food: ['음식', '食べ物', 'Food'], kitchen: ['주방', 'キッチン', 'Kitchen'], furniture: ['가구', '家具', 'Furniture'], hobby: ['취미', '趣味', 'Hobby'], cleaning: ['청소', '掃除', 'Cleaning'], safety: ['안전', '安全', 'Safety'], packaging: ['포장', '包装', 'Packing'], logistics: ['물류', '物流', 'Logistics'], tools: ['공구', '工具', 'Tools'], automotive: ['자동차', '自動車', 'Car'], medical: ['의료', '医療', 'Medical'], facility: ['설비', '設備', 'Facility'] };
 const T = {
-  ttl: ['탐색기', 'エクスプローラー', 'Explorer'], find: ['검색', '検索', 'Search'], clear: ['지우기', '消す', 'Clear'], prev: ['이전', '前へ', 'Previous'], next: ['다음', '次へ', 'Next'], shut: ['닫기', '閉じる', 'Close'],
+  ttl: ['탐색기', 'エクスプローラー', 'Explorer'], find: ['검색', '検索', 'Search'], clear: ['지우기', '消す', 'Clear'], prev: ['이전', '前へ', 'Previous'], next: ['다음', '次へ', 'Next'], wide: ['크게 보기', '拡大', 'Enlarge'], shut: ['닫기', '閉じる', 'Close'],
   tri: ['폴리곤', 'ポリゴン', 'Polygons'], size: ['용량', '容量', 'Size'], get: ['내려받기', 'ダウンロード', 'Download'], again: ['다시 받기', 'もう一度', 'Try again'],
   load: ['가져오는 중', '読み込み中', 'Loading'], none: ['찾는 물건이 없어요', '見つかりませんでした', 'Nothing found'], fail: ['목록을 가져오지 못했어요', '読み込めませんでした', "Couldn't load the list"],
   copy: ['출처 복사', 'クレジットをコピー', 'Copy credit'], copied: ['복사했어요', 'コピーしました', 'Copied'],
@@ -141,7 +156,8 @@ const search = (list, q) => {
 
 const scene = () => { const s = new THREE.Scene(), a = new THREE.DirectionalLight(0xffffff, 1.7); a.position.set(3, 4, 1); s.add(new THREE.HemisphereLight(0xffffff, 0xaab4d0, .95), a); s.environmentIntensity = .45; return s; };
 const env = (r, s) => { s.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; };
-const frame = (cam, box, dir) => { const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2 || 1, d = r / Math.sin(cam.fov * Math.PI / 360); cam.near = d / 50; cam.far = d * 10; cam.position.copy(c).addScaledVector(dir, d); cam.lookAt(c); cam.updateProjectionMatrix(); return c; };
+const far = (cam, r) => r / Math.sin(Math.atan(Math.tan(cam.fov * Math.PI / 360) * Math.min(1, cam.aspect)));
+const frame = (cam, box, dir) => { const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2 || 1, d = far(cam, r); cam.userData.r = r; cam.near = d / 50; cam.far = d * 10; cam.position.copy(c).addScaledVector(dir, d); cam.lookAt(c); cam.updateProjectionMatrix(); return c; };
 const DIR = new THREE.Vector3(.62, .42, .66).normalize(), loader = new GLTFLoader(), models = new Map();
 const file = x => `lowpoly/${x.group}/${x.asset}.glb`;
 const model = x => { if (!models.has(x.asset)) { const p = loader.loadAsync(file(x)).catch(() => loader.loadAsync(RAW + file(x))).then(g => g.scene); p.catch(() => models.delete(x.asset)); models.set(x.asset, p); if (models.size > 120) models.delete(models.keys().next().value); } return models.get(x.asset); };
@@ -155,20 +171,28 @@ const thumb = async (x, cv) => {
 };
 
 let vr, vs, vc, ctl, shown, turn = 0;
-const spin = () => { if ($('pull').hidden) { turn = 0; return; } const w = $('view').clientWidth, d = Math.min(devicePixelRatio, 2); if (w && $('view').width !== Math.round(w * d)) { vr.setPixelRatio(d); vr.setSize(w, w, false); } ctl.update(); vr.render(vs, vc); turn = requestAnimationFrame(spin); };
+const spin = () => {
+  if ($('pull').hidden) { turn = 0; return; }
+  const b = $('view').parentNode, w = b.clientWidth, h = b.clientHeight, d = Math.min(devicePixelRatio, 2);
+  if (w && h && ($('view').width !== Math.floor(w * d) || $('view').height !== Math.floor(h * d))) { vr.setPixelRatio(d); vr.setSize(w, h, false); vc.aspect = w / h; fit(); }
+  ctl.update(); vr.render(vs, vc); turn = requestAnimationFrame(spin);
+};
+// 보던 방향은 그대로 두고 칸 크기에 맞게 거리만 다시 잡는다
+const fit = () => { const r = vc.userData.r ?? 1, d = far(vc, r); vc.position.sub(ctl.target).setLength(d).add(ctl.target); vc.near = d / 100; vc.far = d * 10; ctl.minDistance = d * .25; ctl.maxDistance = d * 1.8; vc.updateProjectionMatrix(); };
+const mode = big => { (big ? $('bbox') : $('sbox')).prepend($('view')); if (ctl) { ctl.enableZoom = big; $('view').style.touchAction = big ? 'none' : 'pan-y'; fit(); } };
 const view = async x => {
-  if (!vr) { vr = new THREE.WebGLRenderer({ canvas: $('view'), antialias: true, alpha: true }); vs = scene(); env(vr, vs); vc = new THREE.PerspectiveCamera(28, 1); ctl = new OrbitControls(vc, $('view')); ctl.enablePan = false; ctl.enableZoom = false; ctl.enableDamping = true; ctl.addEventListener('start', () => { ctl.autoRotate = false; }); }
+  if (!vr) { vr = new THREE.WebGLRenderer({ canvas: $('view'), antialias: true, alpha: true }); vs = scene(); env(vr, vs); vc = new THREE.PerspectiveCamera(28, 1); ctl = new OrbitControls(vc, $('view')); ctl.enablePan = false; ctl.enableZoom = false; ctl.rotateSpeed = .9; $('view').style.touchAction = 'pan-y'; ctl.enableDamping = true; ctl.addEventListener('start', () => { ctl.autoRotate = false; }); }
   if (shown) { vs.remove(shown); shown = null; }
   if (!turn) turn = requestAnimationFrame(spin);
   const m = await model(x); if (picked !== x) return; if (shown) vs.remove(shown);
-  shown = m.clone(); vs.add(shown); ctl.target.copy(frame(vc, new THREE.Box3().setFromObject(shown), DIR)); ctl.autoRotate = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+  shown = m.clone(); vs.add(shown); ctl.target.copy(frame(vc, new THREE.Box3().setFromObject(shown), DIR)); fit(); ctl.autoRotate = !matchMedia('(prefers-reduced-motion:reduce)').matches;
 };
 
 const label = (el, x) => { const s = document.createElement('small'); s.textContent = x.v; el.replaceChildren(x.name[L] + ' ', s); };
 const save = () => { const u = new URL(location.href), set = (k, v) => v ? u.searchParams.set(k, v) : u.searchParams.delete(k); set('q', $('q').value.trim()); set('c', cat); u.hash = picked ? picked.asset : ''; history.replaceState(null, '', u.href.replace(/#$/, '')); };
 const card = () => {
   $('pull').hidden = !picked; if (!picked) return;
-  label($('name'), picked); $('tri').textContent = picked.tri; $('size').textContent = picked.size; $('get').href = file(picked); $('get').download = picked.asset + '.glb';
+  for (const p of ['', 'b']) { label($(p + 'name'), picked); $(p + 'tri').textContent = picked.tri; $(p + 'size').textContent = picked.size; $(p + 'get').href = file(picked); $(p + 'get').download = picked.asset + '.glb'; }
 };
 const pick = x => { picked = picked === x ? null : x; card(); if (picked) view(picked).catch(() => {}); for (const b of $('grid').children) b.setAttribute('aria-pressed', b.dataset.a === picked?.asset); save(); };
 const draw = () => {
@@ -179,8 +203,8 @@ const draw = () => {
 const run = () => { page = 0; hits = search(cat ? items.filter(x => x.group === cat) : items, $('q').value); draw(); save(); };
 const words = () => {
   document.documentElement.lang = codes[L]; document.title = 'simready-lowpoly ' + T.ttl[L];
-  $('ttl').textContent = T.ttl[L]; $('about').textContent = T.about[L]; $('q').placeholder = T.find[L]; $('copy').textContent = T.copy[L]; $('get').textContent = T.get[L]; $('lt').textContent = T.tri[L]; $('ls').textContent = T.size[L]; $('again').textContent = T.again[L];
-  for (const [id, k] of [['q', 'find'], ['clear', 'clear'], ['prev', 'prev'], ['next', 'next'], ['shut', 'shut']]) $(id).setAttribute('aria-label', T[k][L]);
+  $('ttl').textContent = T.ttl[L]; $('about').textContent = T.about[L]; $('q').placeholder = T.find[L]; $('copy').textContent = T.copy[L]; for (const i of ['get', 'bget']) $(i).textContent = T.get[L]; for (const i of ['lt', 'blt']) $(i).textContent = T.tri[L]; for (const i of ['ls', 'bls']) $(i).textContent = T.size[L]; $('again').textContent = T.again[L];
+  for (const [id, k] of [['q', 'find'], ['clear', 'clear'], ['prev', 'prev'], ['next', 'next'], ['shut', 'shut'], ['less', 'shut'], ['wide', 'wide']]) { $(id).setAttribute('aria-label', T[k][L]); if (k === 'wide') $(id).title = T[k][L]; }
   $('tabs').replaceChildren(...Object.entries(CATS).map(([k, n]) => { const b = document.createElement('button'); b.textContent = n[L]; b.setAttribute('aria-pressed', k === cat); b.onclick = () => { cat = k; words(); run(); }; return b; }));
   $('lang').replaceChildren(...LANGS.map(([k, n], i) => { const b = document.createElement('button'); b.textContent = n; b.lang = k; b.setAttribute('aria-pressed', i === L); b.onclick = () => { L = i; store.set('lang', k); { const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.set('lang', k); history.replaceState(null, '', u); } } words(); draw(); card(); }; return b; }));
 };
@@ -196,8 +220,9 @@ const load = async () => {
 $('q').oninput = () => { if (cat) { cat = ''; words(); } run(); };
 $('clear').onclick = () => { $('q').value = ''; run(); $('q').focus(); };
 $('prev').onclick = () => flip(-1); $('next').onclick = () => flip(1); $('shut').onclick = () => picked && pick(picked); $('again').onclick = load;
+$('wide').onclick = () => { $('big').showModal(); mode(true); $('less').blur(); }; $('less').onclick = () => $('big').close(); $('big').addEventListener('close', () => mode(false));
 $('copy').onclick = async () => { try { await navigator.clipboard.writeText($('credit').textContent.trim()); $('copy').textContent = T.copied[L]; setTimeout(() => { $('copy').textContent = T.copy[L]; }, 1800); } catch { getSelection().selectAllChildren($('credit')); } };
-addEventListener('keydown', e => { if (e.target === $('q') || e.target === $('view')) return; if (e.key === 'ArrowLeft') flip(-1); if (e.key === 'ArrowRight') flip(1); if (e.key === 'Escape' && picked) pick(picked); });
+addEventListener('keydown', e => { if ($('big').open || e.target === $('q') || e.target === $('view')) return; if (e.key === 'ArrowLeft') flip(-1); if (e.key === 'ArrowRight') flip(1); if (e.key === 'Escape' && picked) pick(picked); });
 words(); load();
 </script>
 </body>
